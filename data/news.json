@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 28799,
+      "slug": "proshchavayte-khmary-yak-povnistyu-pozbutysya-zalezhnosti-vid-goo",
+      "title": "Прощавайте, хмари: як повністю позбутися залежності від Google Drive та OneDrive",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-11-29T14:48:01Z",
+      "date_formatted": "29 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/using-syncthing-to-share-files-between-windows-mac-android.jpg",
+      "image_caption": "Матеріали XDA Developers / Офіційний реліз",
+      "summary": "Відмова від традиційних хмарних сховищ заради повної приватності та локального контролю над файлами стає все популярнішою серед користувачів, які втомилися від лімітів та регулярних підписок.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 28802,
       "slug": "lantsyuzhok-postachannya-pid-udarom-samsung-vidmovylasya-znyzhuva",
       "title": "Ланцюжок постачання під ударом: Samsung відмовилася знижувати ціни для Apple",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Компанія Apple зіткнулася з серйозними труднощами на переговорах із ключовими постачальниками на тлі глобального подорожчання пам'яті.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Віртуальний діджитал-світ GTA VI отримав власний клон соціальної мережі Snapmatic, який пропонує неймовірно деталізовану сатиру на сучасні платформи.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/6/7/335655/67bf038c54477f196ec3dc85ef3bbc31.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Головного фігуранта гучної справи щодо зламу ігрового гіганта засуджено, але через особливості судової практики та час, проведений під вартою, він продовжить відбувати покарання поза межами колонії.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 25792,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-aparatni-klaviatury-z-alhorytmom-t9",
-      "title": "Технології, які ми втратили: Апаратні клавіатури з алгоритмом T9",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-24T12:50:28Z",
-      "date_formatted": "24 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "Золота доба мобілок подарувала нам інженерне диво — Т9. Алгоритм перетворював звичайне багаторазове натискання кнопок на швидкий інтелектуальний набір.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

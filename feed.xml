@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:41:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:48:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Прощавайте, хмари: як повністю позбутися залежності від Google Drive та OneDrive</title>
+      <link>https://yomaxxxi.github.io/news/proshchavayte-khmary-yak-povnistyu-pozbutysya-zalezhnosti-vid-goo/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/proshchavayte-khmary-yak-povnistyu-pozbutysya-zalezhnosti-vid-goo/</guid>
+      <pubDate>Sun, 29 Nov 2026 14:48:01 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Відмова від традиційних хмарних сховищ заради повної приватності та локального контролю над файлами стає все популярнішою серед користувачів, які втомилися від лімітів та регулярних підписок.</description>
+    </item>
     <item>
       <title>Ланцюжок постачання під ударом: Samsung відмовилася знижувати ціни для Apple</title>
       <link>https://yomaxxxi.github.io/news/lantsyuzhok-postachannya-pid-udarom-samsung-vidmovylasya-znyzhuva/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 08:19:39 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Питання цифрового суверенітету та пошуку локальних програмних рішень усе частіше турбує європейських користувачів та бізнес. Залежність від монопольних американських платформ створює чимало ризиків, проте знайти якісні та прозорі аналоги буває непросто. Новий проєкт пропонує не просто каталог, а принципово інший підхід до ранжування програмного забезпечення на основі доказів, а не рекламних бюджетів.</description>
-    </item>
-    <item>
-      <title>SpaceX отримала дозвіл на мільйон супутників для космічних датацентрів</title>
-      <link>https://yomaxxxi.github.io/news/spacex-otrymala-dozvil-na-milyon-suputnykiv-dlya-kosmichnykh-data/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/spacex-otrymala-dozvil-na-milyon-suputnykiv-dlya-kosmichnykh-data/</guid>
-      <pubDate>Fri, 27 Nov 2026 07:48:21 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Федеральна комісія зі зв’язку США схвалила історичний запит компанії на створення масштабної мережі Starmind для обробки даних на орбіті.</description>
     </item>
   </channel>
 </rss>
