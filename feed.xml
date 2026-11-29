@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:25:04 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Цифровий дурник чи геніальна фішка: чому вбудований Instagram у GTA VI затягує не на жарт</title>
+      <link>https://yomaxxxi.github.io/news/tsyfrovyy-durnyk-chy-henialna-fishka-chomu-vbudovanyy-instagram-u/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tsyfrovyy-durnyk-chy-henialna-fishka-chomu-vbudovanyy-instagram-u/</guid>
+      <pubDate>Sun, 29 Nov 2026 12:25:04 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Віртуальний діджитал-світ GTA VI отримав власний клон соціальної мережі Snapmatic, який пропонує неймовірно деталізовану сатиру на сучасні платформи.</description>
+    </item>
     <item>
       <title>Колапс у світі фанфіків: чому головний архів інтернету лежав майже три тижні</title>
       <link>https://yomaxxxi.github.io/news/kolaps-u-sviti-fanfikiv-chomu-holovnyy-arkhiv-internetu-lezhav-ma/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 04:23:44 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Samsung активно готує наступника нинішнього покоління пристроїв, і новий Samsung Galaxy A38 вже встиг пройти тестування продуктивності в бенчмарку.</description>
-    </item>
-    <item>
-      <title>Apple готує чергове масштабне оновлення сповіщень у майбутній iOS 28</title>
-      <link>https://yomaxxxi.github.io/news/apple-hotuye-cherhove-masshtabne-onovlennya-spovishchen-u-maybutn/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-hotuye-cherhove-masshtabne-onovlennya-spovishchen-u-maybutn/</guid>
-      <pubDate>Thu, 26 Nov 2026 14:59:44 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Apple планує суттєво переробити систему сповіщень та Центр сповіщень в операційній системі iOS 28, анонс якої очікується на конференції WWDC наступного року.</description>
     </item>
   </channel>
 </rss>

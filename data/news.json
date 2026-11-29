@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 28771,
+      "slug": "tsyfrovyy-durnyk-chy-henialna-fishka-chomu-vbudovanyy-instagram-u",
+      "title": "Цифровий дурник чи геніальна фішка: чому вбудований Instagram у GTA VI затягує не на жарт",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-11-29T12:25:04Z",
+      "date_formatted": "29 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Віртуальний діджитал-світ GTA VI отримав власний клон соціальної мережі Snapmatic, який пропонує неймовірно деталізовану сатиру на сучасні платформи.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 28742,
       "slug": "kolaps-u-sviti-fanfikiv-chomu-holovnyy-arkhiv-internetu-lezhav-ma",
       "title": "Колапс у світі фанфіків: чому головний архів інтернету лежав майже три тижні",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Масштабний збій платформи Archive of Our Own (AO3) залишив мільйони читачів та авторів без улюблених історій на довгих 17 днів, спричинивши паніку та безпрецедентний пошук обхідних шляхів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Бренд готує до релізу свій перший Ultra-смартфон у номерній серії, який вражає потужним залізом та незвичними геймерськими фішками.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Driverless-Image-2.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Масштабний альянс переходить до наступного етапу: компанії прибирають людей-операторів із позашляховиків та готуються до комерційного запуску.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 25630,
-      "slug": "huawei-mate-x8-novyy-flahmanskyy-skladanyy-smartfon-kydaye-vyklyk",
-      "title": "HUAWEI Mate X8: новий флагманський складаний смартфон кидає виклик конкурентам",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-24T10:04:16Z",
-      "date_formatted": "24 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/HUAWEI-Mate-X8-purple-variant.jpeg",
-      "image_caption": "Матеріали Android Authority / Офіційний реліз",
-      "summary": "Компанія HUAWEI офіційно представила в Китаї свій новий складаний пристрій, який пропонує передові характеристики та обійде за багатьма параметрами рішення від Samsung і Google.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
