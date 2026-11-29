@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 28599,
+      "slug": "holovni-parametry-bezpeky-icloud-yaki-varto-uvimknuty-prosto-zara",
+      "title": "Головні параметри безпеки iCloud, які варто увімкнути просто зараз",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-11-29T06:37:10Z",
+      "date_formatted": "29 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.engadget.com/img/gallery/the-important-icloud-security-settings-you-should-be-using/l-intro-1795196347.jpg",
+      "image_caption": "Матеріали Engadget / Офіційний реліз",
+      "summary": "Цифрове життя кожного власника пристроїв Apple безпосередньо залежить від захищеності облікового запису. Розбираємо ключові налаштування, які допоможуть убезпечити ваші дані від зломів та крадіжок.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 28464,
       "slug": "amazon-echo-show-top-5-prykhovanykh-fishok-rozumnykh-ekraniv",
       "title": "Amazon Echo Show: топ-5 прихованих фішок розумних екранів",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Багато власників використовують розумні дисплеї лише як кухонний годинник чи таймер, але ці пристрої приховують набагато більше корисних можливостей.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "У золоту епоху інженерних експериментів Apple подарувала нам магію, яку ми досі згадуємо з сумом. 3D Touch дозволяв екрану відчувати, наскільки сильно ви на нього тиснете, відкриваючи абсолютно новий шар взаємодії.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 25193,
-      "slug": "github-perlyna-dnya-zhouxiaokaautoclip-potuzhnyy-open-source-desk",
-      "title": "GitHub-перлина дня: zhouxiaoka/autoclip — потужний open-source десктопний інструмент для автоматичного монтажу та перепрофілювання довгих відео за допомогою AI",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-11-23T15:50:02Z",
-      "date_formatted": "23 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/zhouxiaoka/autoclip",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Монтаж довгих подкастів, інтерв'ю чи лекцій у короткі вірусні ролки для TikTok, Reels та YouTube Shorts забирає години ручної праці. Проєкт AutoClip закриває цей біль, автоматично перетворюючи лонгріди на серію якісних вертикальних відео згенерованими субтитрами, обкладинками та готовими описами.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/zhouxiaoka/autoclip",
-      "github_repo": "zhouxiaoka/autoclip"
     }
   ]
 }
