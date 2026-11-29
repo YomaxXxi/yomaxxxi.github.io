@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:41:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ланцюжок постачання під ударом: Samsung відмовилася знижувати ціни для Apple</title>
+      <link>https://yomaxxxi.github.io/news/lantsyuzhok-postachannya-pid-udarom-samsung-vidmovylasya-znyzhuva/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/lantsyuzhok-postachannya-pid-udarom-samsung-vidmovylasya-znyzhuva/</guid>
+      <pubDate>Sun, 29 Nov 2026 13:41:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Apple зіткнулася з серйозними труднощами на переговорах із ключовими постачальниками на тлі глобального подорожчання пам&#x27;яті.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Фізичні QWERTY-клавіатури у смартфонах</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-fizychni-qwerty-klaviatury-u-smartf/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 07:48:21 +0000</pubDate>
       <category>Техніка</category>
       <description>Федеральна комісія зі зв’язку США схвалила історичний запит компанії на створення масштабної мережі Starmind для обробки даних на орбіті.</description>
-    </item>
-    <item>
-      <title>Прорив від TCL CSOT: представлено технологію друкованих OLED-екранів IJP OLED</title>
-      <link>https://yomaxxxi.github.io/news/proryv-vid-tcl-csot-predstavleno-tekhnolohiyu-drukovanykh-oled-ek/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/proryv-vid-tcl-csot-predstavleno-tekhnolohiyu-drukovanykh-oled-ek/</guid>
-      <pubDate>Fri, 27 Nov 2026 06:39:30 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія TCL CSOT на конференції DTC 2026 продемонструвала інноваційну технологію виробництва дисплеїв методом струменевого друку, яка знижує витрати на створення панелей та робить їх доступнішими для масового ринку.</description>
     </item>
   </channel>
 </rss>
