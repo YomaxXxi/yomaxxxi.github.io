@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:08:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:15:00 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Колапс у світі фанфіків: чому головний архів інтернету лежав майже три тижні</title>
+      <link>https://yomaxxxi.github.io/news/kolaps-u-sviti-fanfikiv-chomu-holovnyy-arkhiv-internetu-lezhav-ma/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/kolaps-u-sviti-fanfikiv-chomu-holovnyy-arkhiv-internetu-lezhav-ma/</guid>
+      <pubDate>Sun, 29 Nov 2026 11:15:00 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Масштабний збій платформи Archive of Our Own (AO3) залишив мільйони читачів та авторів без улюблених історій на довгих 17 днів, спричинивши паніку та безпрецедентний пошук обхідних шляхів.</description>
+    </item>
     <item>
       <title>Апаратне забезпечення за $400 000: як працюють інженери «заліза» в епоху ШІ</title>
       <link>https://yomaxxxi.github.io/news/aparatne-zabezpechennya-za-400-000-yak-pratsyuyut-inzhenery-zaliz/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 26 Nov 2026 14:59:44 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Apple планує суттєво переробити систему сповіщень та Центр сповіщень в операційній системі iOS 28, анонс якої очікується на конференції WWDC наступного року.</description>
-    </item>
-    <item>
-      <title>Як звільнити гігабайти пам&#x27;яті на iPhone через чистку кешу Telegram</title>
-      <link>https://yomaxxxi.github.io/news/yak-zvilnyty-hihabayty-pamyati-na-iphone-cherez-chystku-keshu-tel/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-zvilnyty-hihabayty-pamyati-na-iphone-cherez-chystku-keshu-tel/</guid>
-      <pubDate>Thu, 26 Nov 2026 14:23:00 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Активне використання месенджерів часто забиває пам&#x27;ять смартфона гігабайтами непотрібних файлів. У цьому гайді розберемося, як швидко та безпечно очистити кеш Telegram на iPhone і налаштувати автовидалення, щоб більше не стикатися з попередженнями про брак місця.</description>
     </item>
   </channel>
 </rss>

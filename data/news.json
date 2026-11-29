@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 28742,
+      "slug": "kolaps-u-sviti-fanfikiv-chomu-holovnyy-arkhiv-internetu-lezhav-ma",
+      "title": "Колапс у світі фанфіків: чому головний архів інтернету лежав майже три тижні",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-11-29T11:15:00Z",
+      "date_formatted": "29 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Stepback_ao3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Масштабний збій платформи Archive of Our Own (AO3) залишив мільйони читачів та авторів без улюблених історій на довгих 17 днів, спричинивши паніку та безпрецедентний пошук обхідних шляхів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 28719,
       "slug": "aparatne-zabezpechennya-za-400-000-yak-pratsyuyut-inzhenery-zaliz",
       "title": "Апаратне забезпечення за $400 000: як працюють інженери «заліза» в епоху ШІ",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Поки штучний інтелект активно транслює розробку програмного забезпечення, робота фахівців із фізичних компонентів стає лише складнішою та критичнішою для всієї індустрії.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Оновлення iOS 27 додає корисну, але іноді набридливу функцію автоматичної генерації субтитрів до відео. Система самостійно виводить текст у випадках, коли вимкнено звук, під час перемотування назад або якщо мова відео не збігається з налаштуваннями iPhone.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 25612,
-      "slug": "github-perlyna-dnya-google-labs-codestitch-skills-biblioteka-ahen",
-      "title": "GitHub-перлина дня: google-labs-code/stitch-skills — бібліотека агентських скілів для інтеграції з MCP-сервером Stitch",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-11-24T09:20:01Z",
-      "date_formatted": "24 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/google-labs-code/stitch-skills",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Сучасні AI-агенти пишуть код, але часто діють наосліп без стандартизованого розуміння дизайну та бізнес-логіки. Проєкт закриває цей біль, надаючи стандартизовані Agent Skills для Claude Code, Cursor та Gemini CLI.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/google-labs-code/stitch-skills",
-      "github_repo": "google-labs-code/stitch-skills"
     }
   ]
 }
