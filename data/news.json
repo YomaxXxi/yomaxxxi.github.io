@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 28695,
+      "slug": "show-hn-dnote-spilna-pamyat-mizh-vamy-ta-shtuchnym-intelektom",
+      "title": "Show HN: Dnote – спільна пам'ять між вами та штучним інтелектом",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-11-29T07:34:21Z",
+      "date_formatted": "29 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://repository-images.githubusercontent.com/86756976/ab885280-4699-11ea-95fa-33d903271fad",
+      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
+      "summary": "Сучасні розробники все частіше залучають автономних агентів до написання коду, проте комунікація з ними часто страждає від відсутності єдиного контексту. Інструменти штучного інтелекту забувають попередні домовленості, а розробникам доводиться щоразу пояснювати одні й ті самі проєктні нюанси, архітектурні патерни чи специфічні вимоги до проєкту. Проєкт Dnote пропонує радикально переосмислити цей процес, створюючи єдиний шар спільної пам'яті для людини та її цифрових асистентів.",
+      "reading_time": "3 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/dnote/dnote",
+      "github_repo": "dnote/dnote"
+    },
+    {
       "id": 28599,
       "slug": "holovni-parametry-bezpeky-icloud-yaki-varto-uvimknuty-prosto-zara",
       "title": "Головні параметри безпеки iCloud, які варто увімкнути просто зараз",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Цифрове життя кожного власника пристроїв Apple безпосередньо залежить від захищеності облікового запису. Розбираємо ключові налаштування, які допоможуть убезпечити ваші дані від зломів та крадіжок.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Скандал навколо обходу експортного контролю: у дата-центрі Шанхаю помічено новітнє обладнання NVIDIA, пов'язане з мільйонними кредитами та підозрами у шпигунстві.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://blog.etherpk.com/assets/table-grid-tour.d1dfbfd4.gif",
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Робота з таблицями в розмітці Markdown завжди супроводжувалася певними незручностями. Традиційно редактори перемикалися в сітку лише тоді, коли ви не редагували документ, а при кліку перетворювали таблицю на суцільний блок коду з вертикальними рисками та дефісами. Тепер розробники EtherPK додали повноцінне редагування таблиць безпосередньо всередині документа, суттєво спрощуючи взаємодію з даними.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 25368,
-      "slug": "apskeyl-starykh-dvd-do-4k-yak-nvidia-rtx-gpu-vdykhaye-nove-zhytty",
-      "title": "Апскейл старих DVD до 4K: як Nvidia RTX GPU вдихає нове життя в архівні фільми",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-24T06:30:06Z",
-      "date_formatted": "24 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/charlies-angels-dvd-rip-main-screen.jpg",
-      "image_caption": "Матеріали XDA Developers / Офіційний реліз",
-      "summary": "Якщо у вас залишилася колекція старих фільмів на DVD-носіях, запускати їх на сучасному 4K-телевізорі зазвичай боляче через розмите 480p зображення та артефакти стиснення. Проте сучасні технології дозволяють вирішити цю проблему без купівлі нових ремастерів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

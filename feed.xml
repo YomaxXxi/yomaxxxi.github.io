@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:37:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:34:21 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Show HN: Dnote – спільна пам&#x27;ять між вами та штучним інтелектом</title>
+      <link>https://yomaxxxi.github.io/news/show-hn-dnote-spilna-pamyat-mizh-vamy-ta-shtuchnym-intelektom/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/show-hn-dnote-spilna-pamyat-mizh-vamy-ta-shtuchnym-intelektom/</guid>
+      <pubDate>Sun, 29 Nov 2026 07:34:21 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Сучасні розробники все частіше залучають автономних агентів до написання коду, проте комунікація з ними часто страждає від відсутності єдиного контексту. Інструменти штучного інтелекту забувають попередні домовленості, а розробникам доводиться щоразу пояснювати одні й ті самі проєктні нюанси, архітектурні патерни чи специфічні вимоги до проєкту. Проєкт Dnote пропонує радикально переосмислити цей процес, створюючи єдиний шар спільної пам&#x27;яті для людини та її цифрових асистентів.</description>
+    </item>
     <item>
       <title>Головні параметри безпеки iCloud, які варто увімкнути просто зараз</title>
       <link>https://yomaxxxi.github.io/news/holovni-parametry-bezpeky-icloud-yaki-varto-uvimknuty-prosto-zara/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 26 Nov 2026 12:31:35 +0000</pubDate>
       <category>Геймінг</category>
       <description>Черговий четвер у хмарі Nvidia присвячений геймерам, контент-креаторам та амбасадорам, які перетворюють кожну ігрову сесію на спільну подію.</description>
-    </item>
-    <item>
-      <title>Заборонені сервери Nvidia Blackwell B300 вільно продаються в Китаї за ціною до $3.4 мільйона</title>
-      <link>https://yomaxxxi.github.io/news/zaboroneni-servery-nvidia-blackwell-b300-vilno-prodayutsya-v-kyta/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/zaboroneni-servery-nvidia-blackwell-b300-vilno-prodayutsya-v-kyta/</guid>
-      <pubDate>Thu, 26 Nov 2026 11:11:55 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Попри жорсткі експортні обмеження США, найпотужніші чіпи Nvidia Blackwell B300 можна без проблем придбати на ринку Хуацянбей у Шеньчжені з п&#x27;ятикратною націнкою.</description>
     </item>
   </channel>
 </rss>
