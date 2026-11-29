@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:34:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:48:15 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>iOS 27: як вимкнути автоматичні субтитри в системі</title>
+      <link>https://yomaxxxi.github.io/news/ios-27-yak-vymknuty-avtomatychni-subtytry-v-systemi/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ios-27-yak-vymknuty-avtomatychni-subtytry-v-systemi/</guid>
+      <pubDate>Sun, 29 Nov 2026 07:48:15 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Оновлення iOS 27 додає корисну, але іноді набридливу функцію автоматичної генерації субтитрів до відео. Система самостійно виводить текст у випадках, коли вимкнено звук, під час перемотування назад або якщо мова відео не збігається з налаштуваннями iPhone.</description>
+    </item>
     <item>
       <title>Show HN: Dnote – спільна пам&#x27;ять між вами та штучним інтелектом</title>
       <link>https://yomaxxxi.github.io/news/show-hn-dnote-spilna-pamyat-mizh-vamy-ta-shtuchnym-intelektom/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 26 Nov 2026 12:50:29 +0000</pubDate>
       <category>Техніка</category>
       <description>Це була справжня мрія епохи інженерної романтики — смартфон як LEGO. Ви могли самостійно збирати девайс під власні потреби, замінюючи лише те, що реально застаріло, замість покупки нового флагмана.</description>
-    </item>
-    <item>
-      <title>Come for the Games, Stay for the Community With GeForce NOW</title>
-      <link>https://yomaxxxi.github.io/news/come-for-the-games-stay-for-the-community-with-geforce-now/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/come-for-the-games-stay-for-the-community-with-geforce-now/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:31:35 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Черговий четвер у хмарі Nvidia присвячений геймерам, контент-креаторам та амбасадорам, які перетворюють кожну ігрову сесію на спільну подію.</description>
     </item>
   </channel>
 </rss>
