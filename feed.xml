@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:25:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:50:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Фізичні QWERTY-клавіатури у смартфонах</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-fizychni-qwerty-klaviatury-u-smartf/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-fizychni-qwerty-klaviatury-u-smartf/</guid>
+      <pubDate>Sun, 29 Nov 2026 12:50:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Пам&#x27;ятаєте той незрівнянний звук та відчуття клацання справжніх кнопок на Nokia N900 чи HTC Desire Z? Це була золота доба мобільної інженерії, коли листування, написання пошти чи навіть кодинг на ходу відбувалися наосліп. Палець безпомилково знаходив кожну опуклу клавішу.</description>
+    </item>
     <item>
       <title>Цифровий дурник чи геніальна фішка: чому вбудований Instagram у GTA VI затягує не на жарт</title>
       <link>https://yomaxxxi.github.io/news/tsyfrovyy-durnyk-chy-henialna-fishka-chomu-vbudovanyy-instagram-u/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 06:39:30 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія TCL CSOT на конференції DTC 2026 продемонструвала інноваційну технологію виробництва дисплеїв методом струменевого друку, яка знижує витрати на створення панелей та робить їх доступнішими для масового ринку.</description>
-    </item>
-    <item>
-      <title>Samsung Galaxy A38 засвітився у Geekbench: що відомо про новий середньобюджетник</title>
-      <link>https://yomaxxxi.github.io/news/samsung-galaxy-a38-zasvityvsya-u-geekbench-shcho-vidomo-pro-novyy/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/samsung-galaxy-a38-zasvityvsya-u-geekbench-shcho-vidomo-pro-novyy/</guid>
-      <pubDate>Fri, 27 Nov 2026 04:23:44 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Samsung активно готує наступника нинішнього покоління пристроїв, і новий Samsung Galaxy A38 вже встиг пройти тестування продуктивності в бенчмарку.</description>
     </item>
   </channel>
 </rss>

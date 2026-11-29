@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 28785,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-fizychni-qwerty-klaviatury-u-smartf",
+      "title": "Технології, які ми втратили: Фізичні QWERTY-клавіатури у смартфонах",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-11-29T12:50:28Z",
+      "date_formatted": "29 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/HTC_Desire_Z_-_Front_%28Open%29.jpg",
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Пам'ятаєте той незрівнянний звук та відчуття клацання справжніх кнопок на Nokia N900 чи HTC Desire Z? Це була золота доба мобільної інженерії, коли листування, написання пошти чи навіть кодинг на ходу відбувалися наосліп. Палець безпомилково знаходив кожну опуклу клавішу.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 28771,
       "slug": "tsyfrovyy-durnyk-chy-henialna-fishka-chomu-vbudovanyy-instagram-u",
       "title": "Цифровий дурник чи геніальна фішка: чому вбудований Instagram у GTA VI затягує не на жарт",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Віртуальний діджитал-світ GTA VI отримав власний клон соціальної мережі Snapmatic, який пропонує неймовірно деталізовану сатиру на сучасні платформи.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Поки штучний інтелект активно транслює розробку програмного забезпечення, робота фахівців із фізичних компонентів стає лише складнішою та критичнішою для всієї індустрії.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/93/16/49/31/derived/5ee77aac935d2b6b6c61a515903e2774.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Ринок штучного інтелекту шукає шляхи виходу з глобального дефіциту заліза.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 25681,
-      "slug": "uber-nuro-ta-lucid-zapuskayut-testy-robotaksi-bez-vodiyiv",
-      "title": "Uber, Nuro та Lucid запускають тести роботаксі без водіїв",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-24T11:05:33Z",
-      "date_formatted": "24 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Driverless-Image-2.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "image_caption": "Матеріали The Verge / Офіційний реліз",
-      "summary": "Масштабний альянс переходить до наступного етапу: компанії прибирають людей-операторів із позашляховиків та готуються до комерційного запуску.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
