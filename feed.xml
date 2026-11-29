@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:48:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:59:20 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Realme 17 Ultra: з&#x27;явилися перші характеристики та зображення майбутнього флагмана</title>
+      <link>https://yomaxxxi.github.io/news/realme-17-ultra-zyavylysya-pershi-kharakterystyky-ta-zobrazhennya/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/realme-17-ultra-zyavylysya-pershi-kharakterystyky-ta-zobrazhennya/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:59:20 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Бренд готує до релізу свій перший Ultra-смартфон у номерній серії, який вражає потужним залізом та незвичними геймерськими фішками.</description>
+    </item>
     <item>
       <title>iOS 27: як вимкнути автоматичні субтитри в системі</title>
       <link>https://yomaxxxi.github.io/news/ios-27-yak-vymknuty-avtomatychni-subtytry-v-systemi/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 26 Nov 2026 13:42:06 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Технології генеративного штучного інтелекту продовжують знаходити незвичне і водночас незаконне застосування в Україні.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Модульні смартфони (Project Ara)</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-modulni-smartfony-project-ara/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-modulni-smartfony-project-ara/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:50:29 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Це була справжня мрія епохи інженерної романтики — смартфон як LEGO. Ви могли самостійно збирати девайс під власні потреби, замінюючи лише те, що реально застаріло, замість покупки нового флагмана.</description>
     </item>
   </channel>
 </rss>
