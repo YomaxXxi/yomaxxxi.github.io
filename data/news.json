@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29023,
+      "slug": "blokuvannya-akauntiv-google-chomu-rozrobnyky-zlyakalysya-za-svoyi",
+      "title": "Блокування акаунтів Google: чому розробники злякалися за свої дані",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-11-30T05:17:06Z",
+      "date_formatted": "30 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/IMG_0027-scaled.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Вірусний інцидент із раптовим блокуванням облікового запису розробника під час тестування інструментів змусив усю техно-спільноту обговорювати ризики використання екосистеми Google.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 28799,
       "slug": "proshchavayte-khmary-yak-povnistyu-pozbutysya-zalezhnosti-vid-goo",
       "title": "Прощавайте, хмари: як повністю позбутися залежності від Google Drive та OneDrive",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали XDA Developers / Офіційний реліз",
       "summary": "Відмова від традиційних хмарних сховищ заради повної приватності та локального контролю над файлами стає все популярнішою серед користувачів, які втомилися від лімітів та регулярних підписок.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Пам'ятаєте той незрівнянний звук та відчуття клацання справжніх кнопок на Nokia N900 чи HTC Desire Z? Це була золота доба мобільної інженерії, коли листування, написання пошти чи навіть кодинг на ходу відбувалися наосліп. Палець безпомилково знаходив кожну опуклу клавішу.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": null,
       "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
       "summary": "Цей інструмент допоможе прибрати зайвих людей, випадкові предмети чи недоліки з кадру за кілька секунд. Для цього не потрібно завантажувати сторонні редактори чи купувати підписки — усе вже є у вашому смартфоні.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 25800,
-      "slug": "vyrok-khakeru-za-vytik-gta-6-sim-rokiv-uvyaznennya-ta-nehayne-zvi",
-      "title": "Вирок хакеру за витік GTA 6: сім років ув'язнення та негайне звільнення",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-11-24T13:41:27Z",
-      "date_formatted": "24 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/6/7/335655/67bf038c54477f196ec3dc85ef3bbc31.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Головного фігуранта гучної справи щодо зламу ігрового гіганта засуджено, але через особливості судової практики та час, проведений під вартою, він продовжить відбувати покарання поза межами колонії.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

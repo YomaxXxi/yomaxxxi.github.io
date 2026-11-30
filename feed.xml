@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:48:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:17:06 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Блокування акаунтів Google: чому розробники злякалися за свої дані</title>
+      <link>https://yomaxxxi.github.io/news/blokuvannya-akauntiv-google-chomu-rozrobnyky-zlyakalysya-za-svoyi/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/blokuvannya-akauntiv-google-chomu-rozrobnyky-zlyakalysya-za-svoyi/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:17:06 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Вірусний інцидент із раптовим блокуванням облікового запису розробника під час тестування інструментів змусив усю техно-спільноту обговорювати ризики використання екосистеми Google.</description>
+    </item>
     <item>
       <title>Прощавайте, хмари: як повністю позбутися залежності від Google Drive та OneDrive</title>
       <link>https://yomaxxxi.github.io/news/proshchavayte-khmary-yak-povnistyu-pozbutysya-zalezhnosti-vid-goo/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 08:52:44 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Активіст Елліот Каллендер розпочав голодування через використання технології рекурсивного самовдосконалення штучного інтелекту.</description>
-    </item>
-    <item>
-      <title>Show HN: Europe Instead — пошук європейських альтернатив звичним сервісам</title>
-      <link>https://yomaxxxi.github.io/news/show-hn-europe-instead-poshuk-yevropeyskykh-alternatyv-zvychnym-s/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/show-hn-europe-instead-poshuk-yevropeyskykh-alternatyv-zvychnym-s/</guid>
-      <pubDate>Fri, 27 Nov 2026 08:19:39 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Питання цифрового суверенітету та пошуку локальних програмних рішень усе частіше турбує європейських користувачів та бізнес. Залежність від монопольних американських платформ створює чимало ризиків, проте знайти якісні та прозорі аналоги буває непросто. Новий проєкт пропонує не просто каталог, а принципово інший підхід до ранжування програмного забезпечення на основі доказів, а не рекламних бюджетів.</description>
     </item>
   </channel>
 </rss>
