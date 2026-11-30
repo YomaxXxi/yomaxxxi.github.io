@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29069,
+      "slug": "astrolabe-studio-ukrayinskyy-instrument-dlya-keruvannya-seansamy-",
+      "title": "Astrolabe Studio: український інструмент для керування сеансами Claude Code",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-11-30T06:38:01Z",
+      "date_formatted": "30 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/81/06/95/14/derived/c1fe6df3240dc9d62c2e8041c1c6b619.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Український розробник Богдан Крупко представив настільний застосунок Astrolabe Studio, призначений для зручного запуску, моніторингу та візуального рев'ю інтерфейсів при роботі з ШІ-агентами.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29023,
       "slug": "blokuvannya-akauntiv-google-chomu-rozrobnyky-zlyakalysya-za-svoyi",
       "title": "Блокування акаунтів Google: чому розробники злякалися за свої дані",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Вірусний інцидент із раптовим блокуванням облікового запису розробника під час тестування інструментів змусив усю техно-спільноту обговорювати ризики використання екосистеми Google.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія Apple зіткнулася з серйозними труднощами на переговорах із ключовими постачальниками на тлі глобального подорожчання пам'яті.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/Apple-again-supporting-World-Aids-Day.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Компанія Apple готує чергове поповнення лінійки пристроїв спеціальної серії, присвяченої Всесвітньому дню боротьби зі СНІДом.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 25863,
-      "slug": "shparhalka-hayd-yak-shvydko-vydalyty-obyekt-iz-foto-na-telefoni-b",
-      "title": "Шпаргалка / Гайд: Як швидко видалити об'єкт із фото на телефоні без сторонніх програм",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-24T14:22:59Z",
-      "date_formatted": "24 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
-      "summary": "Цей інструмент допоможе прибрати зайвих людей, випадкові предмети чи недоліки з кадру за кілька секунд. Для цього не потрібно завантажувати сторонні редактори чи купувати підписки — усе вже є у вашому смартфоні.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
