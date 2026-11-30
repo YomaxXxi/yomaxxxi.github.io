@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:34:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:50:41 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google переглядає правила Play Store щодо персональних даних розробників</title>
+      <link>https://yomaxxxi.github.io/news/google-perehlyadaye-pravyla-play-store-shchodo-personalnykh-danyk/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-perehlyadaye-pravyla-play-store-shchodo-personalnykh-danyk/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:50:41 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія може пом&#x27;якшити вимоги до публікації домашніх адрес, відреагувавши на масову критику з боку спільноти.</description>
+    </item>
     <item>
       <title>Knarra — нова self-hosted Laravel комерція з міграцією в один клік із Shopify</title>
       <link>https://yomaxxxi.github.io/news/knarra-nova-self-hosted-laravel-komertsiya-z-mihratsiyeyu-v-odyn-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 14:49:22 +0000</pubDate>
       <category>Техніка</category>
       <description>Минув рік із моменту релізу навушників AirPods Pro 3, і за цей час вони довели статус чи не найвигіднішого покупця у світі персонального аудіо, особливо на тлі поточного зниження ціни.</description>
-    </item>
-    <item>
-      <title>Повна українізація Orca: український розробник створив відкритий мовний пакет для ШІ-агента</title>
-      <link>https://yomaxxxi.github.io/news/povna-ukrayinizatsiya-orca-ukrayinskyy-rozrobnyk-stvoryv-vidkryty/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/povna-ukrayinizatsiya-orca-ukrayinskyy-rozrobnyk-stvoryv-vidkryty/</guid>
-      <pubDate>Fri, 27 Nov 2026 13:33:20 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Український айтівець Олег Оліяр розробив і опублікував на GitHub безплатний мовний пакет-плагін, який повністю перекладає інтерфейс популярної платформи для роботи з ШІ-агентами Orca.</description>
     </item>
   </channel>
 </rss>
