@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:01:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:21:37 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Реєстрація Starlink в «Дії»: з&#x27;явився новий спосіб додавання терміналів до білого списку</title>
+      <link>https://yomaxxxi.github.io/news/reyestratsiya-starlink-v-diyi-zyavyvsya-novyy-sposib-dodavannya-t/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/reyestratsiya-starlink-v-diyi-zyavyvsya-novyy-sposib-dodavannya-t/</guid>
+      <pubDate>Mon, 30 Nov 2026 11:21:37 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Процедура верифікації супутникових терміналів стала значно гнучкішою для користувачів в Україні.</description>
+    </item>
     <item>
       <title>Суд у США тимчасово перейшов на паперовий документообіг через кібератаку</title>
       <link>https://yomaxxxi.github.io/news/sud-u-ssha-tymchasovo-pereyshov-na-paperovyy-dokumentoobih-cherez/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 16:20:24 +0000</pubDate>
       <category>Open Source</category>
       <description>У чому суть проєкту та який біль закриває? Розробники щодня витрачають години на реверс-інжиніринг чужого коду, вивчення інтерфейсів та написання прототипів з нуля. Craft Anything повністю змінює правила гри. Ви вказуєте на будь-який сайт, додаток, гру чи файл, ставите задачу — і потужний AI-агент сканує оригінал, розбирає його архітектуру та збирає власний чистий аналог у потрібному стеку.</description>
-    </item>
-    <item>
-      <title>Keychron G6 HE: потенційний вбивця Logitech чи черговий компроміс?</title>
-      <link>https://yomaxxxi.github.io/news/keychron-g6-he-potentsiynyy-vbyvtsya-logitech-chy-cherhovyy-kompr/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/keychron-g6-he-potentsiynyy-vbyvtsya-logitech-chy-cherhovyy-kompr/</guid>
-      <pubDate>Fri, 27 Nov 2026 15:50:58 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Компанія Keychron випустила нову геймерську мишу Keychron G6 HE, яка використовує магнітні перемикачі, подібні до технології у мишах Logitech Superstrike, але з однією помітною проблемою в ергономіці кліків.</description>
     </item>
   </channel>
 </rss>
