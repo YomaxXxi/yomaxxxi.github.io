@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29094,
+      "slug": "knarra-nova-self-hosted-laravel-komertsiya-z-mihratsiyeyu-v-odyn-",
+      "title": "Knarra — нова self-hosted Laravel комерція з міграцією в один клік із Shopify",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-11-30T07:34:41Z",
+      "date_formatted": "30 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://knarra.com/images/og-share.png",
+      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
+      "summary": "Ринок е-коммерції переповнений розрізненими SaaS-платформами та десятками сторонніх плагінів, які щомісяця витягують з бюджету сотні доларів за базові функції. Розробники представили Knarra — повноцінну платформу для інтернет-магазинів на базі Laravel, яка об'єднує всі необхідні інструменти в єдиному ядрі. Проєкт позиціонується як власний рушій із можливістю повного контролю над даними, що усуває потребу в громіздких екосистемах із підписною платою.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29069,
       "slug": "astrolabe-studio-ukrayinskyy-instrument-dlya-keruvannya-seansamy-",
       "title": "Astrolabe Studio: український інструмент для керування сеансами Claude Code",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Український розробник Богдан Крупко представив настільний застосунок Astrolabe Studio, призначений для зручного запуску, моніторингу та візуального рев'ю інтерфейсів при роботі з ШІ-агентами.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Відмова від традиційних хмарних сховищ заради повної приватності та локального контролю над файлами стає все популярнішою серед користувачів, які втомилися від лімітів та регулярних підписок.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/openvinotoolkit/openvino",
       "github_repo": "openvinotoolkit/openvino"
-    },
-    {
-      "id": 25931,
-      "slug": "spetsialnyy-reliz-apple-hotuyutsya-novi-prystroyi-u-kolori-produc",
-      "title": "Спеціальний реліз Apple: готуються нові пристрої у кольорі Product(RED)",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-24T14:55:28Z",
-      "date_formatted": "24 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/Apple-again-supporting-World-Aids-Day.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Компанія Apple готує чергове поповнення лінійки пристроїв спеціальної серії, присвяченої Всесвітньому дню боротьби зі СНІДом.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }

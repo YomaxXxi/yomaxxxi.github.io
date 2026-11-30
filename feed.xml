@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:38:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:34:41 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Knarra — нова self-hosted Laravel комерція з міграцією в один клік із Shopify</title>
+      <link>https://yomaxxxi.github.io/news/knarra-nova-self-hosted-laravel-komertsiya-z-mihratsiyeyu-v-odyn-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/knarra-nova-self-hosted-laravel-komertsiya-z-mihratsiyeyu-v-odyn-/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:34:41 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Ринок е-коммерції переповнений розрізненими SaaS-платформами та десятками сторонніх плагінів, які щомісяця витягують з бюджету сотні доларів за базові функції. Розробники представили Knarra — повноцінну платформу для інтернет-магазинів на базі Laravel, яка об&#x27;єднує всі необхідні інструменти в єдиному ядрі. Проєкт позиціонується як власний рушій із можливістю повного контролю над даними, що усуває потребу в громіздких екосистемах із підписною платою.</description>
+    </item>
     <item>
       <title>Astrolabe Studio: український інструмент для керування сеансами Claude Code</title>
       <link>https://yomaxxxi.github.io/news/astrolabe-studio-ukrayinskyy-instrument-dlya-keruvannya-seansamy-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 13:33:20 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Український айтівець Олег Оліяр розробив і опублікував на GitHub безплатний мовний пакет-плагін, який повністю перекладає інтерфейс популярної платформи для роботи з ШІ-агентами Orca.</description>
-    </item>
-    <item>
-      <title>Djinni інтегрує ШІ: до платформи тепер можна підключити Claude або ChatGPT через MCP</title>
-      <link>https://yomaxxxi.github.io/news/djinni-intehruye-shi-do-platformy-teper-mozhna-pidklyuchyty-claud/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/djinni-intehruye-shi-do-platformy-teper-mozhna-pidklyuchyty-claud/</guid>
-      <pubDate>Fri, 27 Nov 2026 09:57:45 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Сервіс анонімного пошуку роботи Djinni офіційно додав підтримку зовнішніх ШІ-асистентів через передовий протокол Model Context Protocol.</description>
     </item>
   </channel>
 </rss>
