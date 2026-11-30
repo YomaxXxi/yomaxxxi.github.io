@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29307,
+      "slug": "amerykanets-delehuvav-poshuk-kokhannya-shi-claude-buduvav-hrafiky",
+      "title": "Американець делегував пошук кохання ШІ: Claude будував графіки «хімії», а ChatGPT фліртував",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-11-30T12:37:30Z",
+      "date_formatted": "30 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/11/93/69/11/derived/78e6dd08c5256900992e59b9c880a825.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Нью-йоркський фінансист Кайл вирішив використати штучний інтелект для побудови особистого життя, сходивши на понад 150 побачень із більш ніж 80 жінками за рік.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29226,
       "slug": "reyestratsiya-starlink-v-diyi-zyavyvsya-novyy-sposib-dodavannya-t",
       "title": "Реєстрація Starlink в «Дії»: з'явився новий спосіб додавання терміналів до білого списку",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Процедура верифікації супутникових терміналів стала значно гнучкішою для користувачів в Україні.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Співзасновник OpenAI та дослідник Anthropic Андрей Карпати провів експеримент із автономної розробки за допомогою агента Claude Code.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 26353,
-      "slug": "checkwash-instrument-dlya-perevirky-git-diff-na-znyzhennya-yakost",
-      "title": "Checkwash: інструмент для перевірки Git diff на зниження якості тестів",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-11-25T07:34:28Z",
-      "date_formatted": "25 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/6ca792e6f58e65667fdf7f5c2a39c1b8d226fea6e8825b4bb7c83c6fb96d1ae2/taipei49314/checkwash",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Сучасні розробники та ШІ-асистенти часто пишуть код швидко, але при цьому іноді «мовчки» послаблюють чи відключають тести заради успішного білду. Утиліта checkwash створена саме для того, щоб перевіряти Git diff на наявність відомих патернів, які роблять тести слабшими або взагалі марними.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/taipei49314/checkwash",
-      "github_repo": "taipei49314/checkwash"
     }
   ]
 }

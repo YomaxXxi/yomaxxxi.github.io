@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:21:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:37:30 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Американець делегував пошук кохання ШІ: Claude будував графіки «хімії», а ChatGPT фліртував</title>
+      <link>https://yomaxxxi.github.io/news/amerykanets-delehuvav-poshuk-kokhannya-shi-claude-buduvav-hrafiky/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/amerykanets-delehuvav-poshuk-kokhannya-shi-claude-buduvav-hrafiky/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:37:30 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Нью-йоркський фінансист Кайл вирішив використати штучний інтелект для побудови особистого життя, сходивши на понад 150 побачень із більш ніж 80 жінками за рік.</description>
+    </item>
     <item>
       <title>Реєстрація Starlink в «Дії»: з&#x27;явився новий спосіб додавання терміналів до білого списку</title>
       <link>https://yomaxxxi.github.io/news/reyestratsiya-starlink-v-diyi-zyavyvsya-novyy-sposib-dodavannya-t/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 04:14:02 +0000</pubDate>
       <category>Техніка</category>
       <description>Попри жорсткі санкції та заборони, придбати найсучасніше та найпродуктивніше обладнання NVIDIA на китайському ринку виявляється напрочуд просто. Головними умовами є наявність необхідної величезної суми грошей та вихід на потрібних постачальників.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: storytold/craft-anything — Open-source рушій на Rust, що сканує будь-який софт чи гру та створює їхню копію за допомогою AI, замінюючи дорогі послуги архітекторів та реверс-інженерів</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-storytoldcraft-anything-open-source-rushiy-na/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-storytoldcraft-anything-open-source-rushiy-na/</guid>
-      <pubDate>Fri, 27 Nov 2026 16:20:24 +0000</pubDate>
-      <category>Open Source</category>
-      <description>У чому суть проєкту та який біль закриває? Розробники щодня витрачають години на реверс-інжиніринг чужого коду, вивчення інтерфейсів та написання прототипів з нуля. Craft Anything повністю змінює правила гри. Ви вказуєте на будь-який сайт, додаток, гру чи файл, ставите задачу — і потужний AI-агент сканує оригінал, розбирає його архітектуру та збирає власний чистий аналог у потрібному стеку.</description>
     </item>
   </channel>
 </rss>
