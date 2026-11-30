@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29479,
+      "slug": "mikro-shi-dnya-yogurt-pryvatni-notatky-iz-zustrichey-bez-botiv-u-",
+      "title": "Мікро-ШІ дня: Yogurt — приватні нотатки із зустрічей без ботів у Zoom",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-11-30T14:50:57Z",
+      "date_formatted": "30 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://repository-images.githubusercontent.com/1453132706/355ef15b-b53b-4211-bd76-47cdaad9ef5b",
+      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
+      "summary": "Перетворити довгі робочі розмови на чисті структуровані конспекти раніше вимагало дорогих платних підписок та сторонніх ботів-непрохачів на мітингах, які дратують клієнтів. Yogurt повністю замінює Granola, роблячи всю магію прямо на вашому девайсі без передачі даних у хмару.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/FrigadeHQ/yogurt",
+      "github_repo": "FrigadeHQ/yogurt"
+    },
+    {
       "id": 29384,
       "slug": "apple-music-replay-26-onovlenyy-khaylayt-ril-ta-perehlyad-istoriy",
       "title": "Apple Music Replay ’26: оновлений хайлайт-ріл та перегляд історії за весь час",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Apple Newsroom / Офіційний реліз",
       "summary": "Сервіс Apple Music презентував масштабне оновлення Replay ’26, яке принесло перероблений дизайн підсумків року та нову функцію Replay All Time для аналізу музичних вподобань за весь час.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Нью-йоркський фінансист Кайл вирішив використати штучний інтелект для побудови особистого життя, сходивши на понад 150 побачень із більш ніж 80 жінками за рік.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Microsoft-declares-a-Code-Red-in-response-to-worst-ever-outage.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Компанія зіткнулася з безпрецедентною кризою в роботі хмарних сервісів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 26429,
-      "slug": "nul-vidpovidi-telegram-ne-reahuye-na-ofitsiyni-zvernennya-tspd-pr",
-      "title": "«Нуль відповіді»: Telegram не реагує на офіційні звернення ЦПД при РНБО",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-25T09:58:11Z",
-      "date_formatted": "25 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/10/56/56/83/derived/1c07214926179e2f84a84e8f5b34556c.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Державні структури України успішно взаємодіють з більшістю міжнародних технологічних платформ, проте комунікація з популярним месенджером залишається заблокованою.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

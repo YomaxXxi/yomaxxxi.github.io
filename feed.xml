@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:51:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:50:57 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Мікро-ШІ дня: Yogurt — приватні нотатки із зустрічей без ботів у Zoom</title>
+      <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-yogurt-pryvatni-notatky-iz-zustrichey-bez-botiv-u-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mikro-shi-dnya-yogurt-pryvatni-notatky-iz-zustrichey-bez-botiv-u-/</guid>
+      <pubDate>Mon, 30 Nov 2026 14:50:57 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Перетворити довгі робочі розмови на чисті структуровані конспекти раніше вимагало дорогих платних підписок та сторонніх ботів-непрохачів на мітингах, які дратують клієнтів. Yogurt повністю замінює Granola, роблячи всю магію прямо на вашому девайсі без передачі даних у хмару.</description>
+    </item>
     <item>
       <title>Apple Music Replay ’26: оновлений хайлайт-ріл та перегляд історії за весь час</title>
       <link>https://yomaxxxi.github.io/news/apple-music-replay-26-onovlenyy-khaylayt-ril-ta-perehlyad-istoriy/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 07:34:07 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Сучасні розробники все частіше стикаються з проблемою, коли один локальний інструмент перетворюється на цілу екосистему серверів, ноутбуків та хмарних вузлів. Коли ви запускаєте кілька сесій ШІ на різних машинах, починається класичний хаос: помилки доступу до артефактів, ізольовані сесії, які не бачать одна одну, та постійна потреба перемикатися між акаунтами в браузері. Проєкт Fleetlayer створений спеціально для того, щоб об&#x27;єднати цей розрізнений парк інструментів в єдину керовану систему.</description>
-    </item>
-    <item>
-      <title>Telegram попередив про масові злами iPhone: для атаки достатньо відкрити сайт</title>
-      <link>https://yomaxxxi.github.io/news/telegram-poperedyv-pro-masovi-zlamy-iphone-dlya-ataky-dostatno-vi/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/telegram-poperedyv-pro-masovi-zlamy-iphone-dlya-ataky-dostatno-vi/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:55:45 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Засновник Telegram Павло Дуров зробив тривожну заяву про те, що власники iPhone зі старими версіями операційної системи стикаються з масовими атаками.</description>
     </item>
   </channel>
 </rss>
