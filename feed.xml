@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:56:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:01:15 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Суд у США тимчасово перейшов на паперовий документообіг через кібератаку</title>
+      <link>https://yomaxxxi.github.io/news/sud-u-ssha-tymchasovo-pereyshov-na-paperovyy-dokumentoobih-cherez/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/sud-u-ssha-tymchasovo-pereyshov-na-paperovyy-dokumentoobih-cherez/</guid>
+      <pubDate>Mon, 30 Nov 2026 10:01:15 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Черговий інцидент безпеки змусив державну установу повернутися до класичних паперових процесів.</description>
+    </item>
     <item>
       <title>Андрей Карпати запустив Claude Code на сім годин: ШІ написав 45 000 рядків коду</title>
       <link>https://yomaxxxi.github.io/news/andrey-karpaty-zapustyv-claude-code-na-sim-hodyn-shi-napysav-45-0/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 15:50:58 +0000</pubDate>
       <category>Геймінг</category>
       <description>Компанія Keychron випустила нову геймерську мишу Keychron G6 HE, яка використовує магнітні перемикачі, подібні до технології у мишах Logitech Superstrike, але з однією помітною проблемою в ергономіці кліків.</description>
-    </item>
-    <item>
-      <title>Мікро-ШІ дня: Suno AI — генерація повноцінних пісень з вокалом та музикою за хвилину</title>
-      <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-suno-ai-heneratsiya-povnotsinnykh-pisen-z-vokalom-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mikro-shi-dnya-suno-ai-heneratsiya-povnotsinnykh-pisen-z-vokalom-/</guid>
-      <pubDate>Fri, 27 Nov 2026 14:50:57 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Створюйте музику професійної якості без студій та музичної освіти.</description>
     </item>
   </channel>
 </rss>

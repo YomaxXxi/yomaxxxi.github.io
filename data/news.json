@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29143,
+      "slug": "sud-u-ssha-tymchasovo-pereyshov-na-paperovyy-dokumentoobih-cherez",
+      "title": "Суд у США тимчасово перейшов на паперовий документообіг через кібератаку",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-11-30T10:01:15Z",
+      "date_formatted": "30 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Черговий інцидент безпеки змусив державну установу повернутися до класичних паперових процесів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29124,
       "slug": "andrey-karpaty-zapustyv-claude-code-na-sim-hodyn-shi-napysav-45-0",
       "title": "Андрей Карпати запустив Claude Code на сім годин: ШІ написав 45 000 рядків коду",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Співзасновник OpenAI та дослідник Anthropic Андрей Карпати провів експеримент із автономної розробки за допомогою агента Claude Code.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Ринок е-коммерції переповнений розрізненими SaaS-платформами та десятками сторонніх плагінів, які щомісяця витягують з бюджету сотні доларів за базові функції. Розробники представили Knarra — повноцінну платформу для інтернет-магазинів на базі Laravel, яка об'єднує всі необхідні інструменти в єдиному ядрі. Проєкт позиціонується як власний рушій із можливістю повного контролю над даними, що усуває потребу в громіздких екосистемах із підписною платою.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://cdn4.telesco.pe/file/bC9LITKrNq8Ue8XQrCXRFCMyfmyGX_jYjej8SMXGGaNYJdKHAlNS44Fo7HK_0_JRTdEx4bwongJyVUhrUjuXPcKusx_yxZO3WI_rSmcXhS_AHkBANjTvAomgmvuGXAr9gGr4N3Ku9muY1CMGTwldH4zlU-ZtWny-H5Sq2IYLekb-VhpA_1uMyju5H8SEXAFMmXtAaGvvOKCue0qv6CIFkIQJTXlAPdFh4UpPaWPWNaZxrWBO8nHU5zakj8usKDMHDxl9gIx2j0eljYAuIYKA0b2MZlML5jhJ2RP7JQTnLd_qXdIAz8GR6S-0_XFT1pHMRT8FavBp5Ohl9QQqxV-c2Q.jpg",
       "image_caption": "Матеріали ITC.ua (TG) (Telegram) / Офіційний реліз",
       "summary": "Компанія BYD офіційно вивела на ринок третє покоління свого флагманського електрокросовера Tang, який націлений прямо на конкуренцію із західними преміум-брендами.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 26277,
-      "slug": "samsung-galaxy-fit4-rozkryto-yevropeysku-tsinu-fitnes-trekera",
-      "title": "Samsung Galaxy Fit4: розкрито європейську ціну фітнес-трекера",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-25T06:17:55Z",
-      "date_formatted": "25 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-fit4-eu-price/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Стало відомо, скільки доведеться заплатити за наступне покоління популярного фітнес-браслета від Samsung.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
