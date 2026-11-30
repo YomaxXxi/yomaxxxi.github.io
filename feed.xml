@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:51:18 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apple Music Replay ’26: оновлений хайлайт-ріл та перегляд історії за весь час</title>
+      <link>https://yomaxxxi.github.io/news/apple-music-replay-26-onovlenyy-khaylayt-ril-ta-perehlyad-istoriy/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-music-replay-26-onovlenyy-khaylayt-ril-ta-perehlyad-istoriy/</guid>
+      <pubDate>Mon, 30 Nov 2026 13:51:18 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Сервіс Apple Music презентував масштабне оновлення Replay ’26, яке принесло перероблений дизайн підсумків року та нову функцію Replay All Time для аналізу музичних вподобань за весь час.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Виділений аудіофільський Quad DAC і 3.5 мм аудіоджек</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vydilenyy-audiofilskyy-quad-dac-i-3/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 06:55:45 +0000</pubDate>
       <category>Техніка</category>
       <description>Засновник Telegram Павло Дуров зробив тривожну заяву про те, що власники iPhone зі старими версіями операційної системи стикаються з масовими атаками.</description>
-    </item>
-    <item>
-      <title>Galaxy S27 Ultra: інсайди про нічну зйомку та камери</title>
-      <link>https://yomaxxxi.github.io/news/galaxy-s27-ultra-insaydy-pro-nichnu-zyomku-ta-kamery/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/galaxy-s27-ultra-insaydy-pro-nichnu-zyomku-ta-kamery/</guid>
-      <pubDate>Sat, 28 Nov 2026 05:48:53 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Нові витоки розкривають деталі майбутнього флагмана Samsung, роблячи головний акцент на покращенні фотоможливостей.</description>
     </item>
   </channel>
 </rss>
