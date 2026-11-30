@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29124,
+      "slug": "andrey-karpaty-zapustyv-claude-code-na-sim-hodyn-shi-napysav-45-0",
+      "title": "Андрей Карпати запустив Claude Code на сім годин: ШІ написав 45 000 рядків коду",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-11-30T08:56:58Z",
+      "date_formatted": "30 листопада 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/37/59/46/21/derived/4e93fcb4179c925692bd869df8f2695f.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Співзасновник OpenAI та дослідник Anthropic Андрей Карпати провів експеримент із автономної розробки за допомогою агента Claude Code.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29105,
       "slug": "google-perehlyadaye-pravyla-play-store-shchodo-personalnykh-danyk",
       "title": "Google переглядає правила Play Store щодо персональних даних розробників",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Компанія може пом'якшити вимоги до публікації домашніх адрес, відреагувавши на масову критику з боку спільноти.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Український розробник Богдан Крупко представив настільний застосунок Astrolabe Studio, призначений для зручного запуску, моніторингу та візуального рев'ю інтерфейсів при роботі з ШІ-агентами.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-fit4-eu-price/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Стало відомо, скільки доведеться заплатити за наступне покоління популярного фітнес-браслета від Samsung.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 26284,
-      "slug": "zbiy-v-android-auto-google-maps-peretvoryuyetsya-na-chornyy-ekran",
-      "title": "Збій в Android Auto: Google Maps перетворюється на чорний екран",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-25T04:52:06Z",
-      "date_formatted": "25 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.androidauthority.com/wp-content/uploads/2024/10/Android-Auto-2024.jpg",
-      "image_caption": "Матеріали Android Authority / Офіційний реліз",
-      "summary": "Водії зіткнулися з неприємною проблемою: під час запуску навігації замість карти з'являється повністю чорний екран або дратівлива чорна смуга.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
