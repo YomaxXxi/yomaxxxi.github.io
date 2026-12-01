@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:41:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:23:00 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Як швидко перенести вкладки з телефону на ноутбук</title>
+      <link>https://yomaxxxi.github.io/news/yak-shvydko-perenesty-vkladky-z-telefonu-na-noutbuk/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-shvydko-perenesty-vkladky-z-telefonu-na-noutbuk/</guid>
+      <pubDate>Tue, 01 Dec 2026 14:23:00 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Часто буває потрібно відкрити цікаву статтю чи документ з телефону на великому екрані комп&#x27;ютера. Розповідаємо, як зробити це за одну хвилину без зайвих розширень та складних налаштувань за допомогою вбудованого функціоналу браузерів та Telegram.</description>
+    </item>
     <item>
       <title>Insta360 Ace Pro 3: екшн-камера з 8K, автофокусом та змінними об’єктивами</title>
       <link>https://yomaxxxi.github.io/news/insta360-ace-pro-3-ekshn-kamera-z-8k-avtofokusom-ta-zminnymy-obye/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 07:48:15 +0000</pubDate>
       <category>Техніка</category>
       <description>Оновлення iOS 27 додає корисну, але іноді набридливу функцію автоматичної генерації субтитрів до відео. Система самостійно виводить текст у випадках, коли вимкнено звук, під час перемотування назад або якщо мова відео не збігається з налаштуваннями iPhone.</description>
-    </item>
-    <item>
-      <title>Show HN: Dnote – спільна пам&#x27;ять між вами та штучним інтелектом</title>
-      <link>https://yomaxxxi.github.io/news/show-hn-dnote-spilna-pamyat-mizh-vamy-ta-shtuchnym-intelektom/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/show-hn-dnote-spilna-pamyat-mizh-vamy-ta-shtuchnym-intelektom/</guid>
-      <pubDate>Sun, 29 Nov 2026 07:34:21 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Сучасні розробники все частіше залучають автономних агентів до написання коду, проте комунікація з ними часто страждає від відсутності єдиного контексту. Інструменти штучного інтелекту забувають попередні домовленості, а розробникам доводиться щоразу пояснювати одні й ті самі проєктні нюанси, архітектурні патерни чи специфічні вимоги до проєкту. Проєкт Dnote пропонує радикально переосмислити цей процес, створюючи єдиний шар спільної пам&#x27;яті для людини та її цифрових асистентів.</description>
     </item>
   </channel>
 </rss>

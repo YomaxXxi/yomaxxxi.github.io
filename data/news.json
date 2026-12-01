@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30309,
+      "slug": "yak-shvydko-perenesty-vkladky-z-telefonu-na-noutbuk",
+      "title": "Як швидко перенести вкладки з телефону на ноутбук",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-01T14:23:00Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
+      "summary": "Часто буває потрібно відкрити цікаву статтю чи документ з телефону на великому екрані комп'ютера. Розповідаємо, як зробити це за одну хвилину без зайвих розширень та складних налаштувань за допомогою вбудованого функціоналу браузерів та Telegram.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 30220,
       "slug": "insta360-ace-pro-3-ekshn-kamera-z-8k-avtofokusom-ta-zminnymy-obye",
       "title": "Insta360 Ace Pro 3: екшн-камера з 8K, автофокусом та змінними об’єктивами",
@@ -1233,27 +1254,6 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/GFN_Thursday-November_26.jpg",
       "image_caption": "Матеріали Nvidia Newsroom / Офіційний реліз",
       "summary": "Черговий четвер у хмарі Nvidia присвячений геймерам, контент-креаторам та амбасадорам, які перетворюють кожну ігрову сесію на спільну подію.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27222,
-      "slug": "zaboroneni-servery-nvidia-blackwell-b300-vilno-prodayutsya-v-kyta",
-      "title": "Заборонені сервери Nvidia Blackwell B300 вільно продаються в Китаї за ціною до $3.4 мільйона",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-26T11:11:55Z",
-      "date_formatted": "26 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.mos.cms.futurecdn.net/iPmrEtNmpAx79TNibeBMXb-1920-80.jpg",
-      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
-      "summary": "Попри жорсткі експортні обмеження США, найпотужніші чіпи Nvidia Blackwell B300 можна без проблем придбати на ринку Хуацянбей у Шеньчжені з п'ятикратною націнкою.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
