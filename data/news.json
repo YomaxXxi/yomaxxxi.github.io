@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29863,
+      "slug": "problema-z-google-authenticator-chomu-onovlennya-krashche-propust",
+      "title": "Проблема з Google Authenticator: чому оновлення краще пропустити",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-01T04:58:18Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/google-authenticator.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Користувачі iPhone та iPad зіткнулися з масовими збоями в роботі популярного застосунку для двофакторної автентифікації.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29479,
       "slug": "mikro-shi-dnya-yogurt-pryvatni-notatky-iz-zustrichey-bez-botiv-u-",
       "title": "Мікро-ШІ дня: Yogurt — приватні нотатки із зустрічей без ботів у Zoom",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
       "summary": "Перетворити довгі робочі розмови на чисті структуровані конспекти раніше вимагало дорогих платних підписок та сторонніх ботів-непрохачів на мітингах, які дратують клієнтів. Yogurt повністю замінює Granola, роблячи всю магію прямо на вашому девайсі без передачі даних у хмару.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/FrigadeHQ/yogurt",
       "github_repo": "FrigadeHQ/yogurt"
@@ -59,7 +80,7 @@
       "summary": "Пара флагманів LG серії V та G колись змушувала ридати від щастя всіх меломанів. Усередині тонкого корпусу ховався справжній аудіофільський монстр — чотириканальний цифро-аналоговий перетворювач ESS Sabre, який перетворював звичайний смартфон на портативну студію.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/11/apple-product-red-homepod-mini-2-airpods-max-2-report/-952x498w6/gsmarena_00.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Apple планує розширити свою лінійку благодійних пристроїв до Всесвітнього дня боротьби зі СНІДом, який відзначається 1 грудня.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 26467,
-      "slug": "microsoft-oholoshuye-code-red-cherez-naymasshtabnishyy-zbiy-v-ist",
-      "title": "Microsoft оголошує Code Red через наймасштабніший збій в історії",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-25T11:17:26Z",
-      "date_formatted": "25 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Microsoft-declares-a-Code-Red-in-response-to-worst-ever-outage.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Компанія зіткнулася з безпрецедентною кризою в роботі хмарних сервісів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

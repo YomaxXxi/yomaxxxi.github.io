@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:50:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:58:18 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Проблема з Google Authenticator: чому оновлення краще пропустити</title>
+      <link>https://yomaxxxi.github.io/news/problema-z-google-authenticator-chomu-onovlennya-krashche-propust/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/problema-z-google-authenticator-chomu-onovlennya-krashche-propust/</guid>
+      <pubDate>Tue, 01 Dec 2026 04:58:18 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Користувачі iPhone та iPad зіткнулися з масовими збоями в роботі популярного застосунку для двофакторної автентифікації.</description>
+    </item>
     <item>
       <title>Мікро-ШІ дня: Yogurt — приватні нотатки із зустрічей без ботів у Zoom</title>
       <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-yogurt-pryvatni-notatky-iz-zustrichey-bez-botiv-u-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 08:11:44 +0000</pubDate>
       <category>Техніка</category>
       <description>Українська команда запустила нову платформу для новин і тематичних спільнот, де дописи відбирають самі читачі за допомогою жеребкування, а не шкідливі алгоритми.</description>
-    </item>
-    <item>
-      <title>Fleetlayer: новий фреймворк для масштабного керування ШІ-агентами на різних пристроях</title>
-      <link>https://yomaxxxi.github.io/news/fleetlayer-novyy-freymvork-dlya-masshtabnoho-keruvannya-shi-ahent/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/fleetlayer-novyy-freymvork-dlya-masshtabnoho-keruvannya-shi-ahent/</guid>
-      <pubDate>Sat, 28 Nov 2026 07:34:07 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Сучасні розробники все частіше стикаються з проблемою, коли один локальний інструмент перетворюється на цілу екосистему серверів, ноутбуків та хмарних вузлів. Коли ви запускаєте кілька сесій ШІ на різних машинах, починається класичний хаос: помилки доступу до артефактів, ізольовані сесії, які не бачать одна одну, та постійна потреба перемикатися між акаунтами в браузері. Проєкт Fleetlayer створений спеціально для того, щоб об&#x27;єднати цей розрізнений парк інструментів в єдину керовану систему.</description>
     </item>
   </channel>
 </rss>
