@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30032,
+      "slug": "nvidia-hotuye-proryv-predstavleno-superkompyuter-kyber-galaxy-dly",
+      "title": "NVIDIA готує прорив: представлено суперкомп'ютер Kyber Galaxy для орбіти",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-01T09:53:54Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/6/6/336608/664f4aacc8b743a6cc077950122b102a.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Компанія NVIDIA розробила спеціалізовану обчислювальну систему Kyber Galaxy, призначену для роботи безпосередньо у космічних дата-центрах.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29993,
       "slug": "apple-proty-openai-novyy-vytok-huchnoho-skandalu",
       "title": "Apple проти OpenAI: новий виток гучного скандалу",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Корпорація Apple заявила у федеральному суді США, що ідентифікувала щонайменше 481 комерційну таємницю, які були незаконно привласнені. У Купертіно назвали цю цифру лише «верхівкою айсберга» у масштабній справі про переманювання ключових інженерів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Платформа Strava опублікувала традиційний звіт Year in Sport, який розкриває глобальні спортивні звички понад 250 мільйонів користувачів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/11/redmi-k100-ultra-camera-details-leak/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Інсайдер Digital Chat Station поділився характеристиками нового інженерного зразка майбутнього флагмана Redmi, який обіцяє суттєвий апгрейд порівняно з попереднім поколінням.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27065,
-      "slug": "nothing-predstavyla-ear-note-navushnyky-z-vbudovanym-sht-asystent",
-      "title": "Nothing представила Ear (note): навушники з вбудованим ШT-асистентом",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-26T06:27:12Z",
-      "date_formatted": "26 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/nothing-ear-note/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Компанія Nothing готується змінити підхід до запису нотаток за допомогою свого першого ШІ-гаджета.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

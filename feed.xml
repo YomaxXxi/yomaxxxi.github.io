@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:49:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:53:54 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NVIDIA готує прорив: представлено суперкомп&#x27;ютер Kyber Galaxy для орбіти</title>
+      <link>https://yomaxxxi.github.io/news/nvidia-hotuye-proryv-predstavleno-superkompyuter-kyber-galaxy-dly/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nvidia-hotuye-proryv-predstavleno-superkompyuter-kyber-galaxy-dly/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:53:54 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія NVIDIA розробила спеціалізовану обчислювальну систему Kyber Galaxy, призначену для роботи безпосередньо у космічних дата-центрах.</description>
+    </item>
     <item>
       <title>Apple проти OpenAI: новий виток гучного скандалу</title>
       <link>https://yomaxxxi.github.io/news/apple-proty-openai-novyy-vytok-huchnoho-skandalu/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 13:41:35 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Скандал навколо обходу експортного контролю: у дата-центрі Шанхаю помічено новітнє обладнання NVIDIA, пов&#x27;язане з мільйонними кредитами та підозрами у шпигунстві.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: 3D Touch в iPhone</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-3d-touch-v-iphone/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-3d-touch-v-iphone/</guid>
-      <pubDate>Sat, 28 Nov 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>У золоту епоху інженерних експериментів Apple подарувала нам магію, яку ми досі згадуємо з сумом. 3D Touch дозволяв екрану відчувати, наскільки сильно ви на нього тиснете, відкриваючи абсолютно новий шар взаємодії.</description>
     </item>
   </channel>
 </rss>
