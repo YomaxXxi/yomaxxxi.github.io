@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:49:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:49:46 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apple проти OpenAI: новий виток гучного скандалу</title>
+      <link>https://yomaxxxi.github.io/news/apple-proty-openai-novyy-vytok-huchnoho-skandalu/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-proty-openai-novyy-vytok-huchnoho-skandalu/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:49:46 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Корпорація Apple заявила у федеральному суді США, що ідентифікувала щонайменше 481 комерційну таємницю, які були незаконно привласнені. У Купертіно назвали цю цифру лише «верхівкою айсберга» у масштабній справі про переманювання ключових інженерів.</description>
+    </item>
     <item>
       <title>Швидкі інструменти для розробників прямо в браузері без завантаження на сервер</title>
       <link>https://yomaxxxi.github.io/news/shvydki-instrumenty-dlya-rozrobnykiv-pryamo-v-brauzeri-bez-zavant/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 12:50:28 +0000</pubDate>
       <category>Техніка</category>
       <description>У золоту епоху інженерних експериментів Apple подарувала нам магію, яку ми досі згадуємо з сумом. 3D Touch дозволяв екрану відчувати, наскільки сильно ви на нього тиснете, відкриваючи абсолютно новий шар взаємодії.</description>
-    </item>
-    <item>
-      <title>Новий український сервіс «Збіг»: як четверо розробників створили платформу для пошуку попутників</title>
-      <link>https://yomaxxxi.github.io/news/novyy-ukrayinskyy-servis-zbih-yak-chetvero-rozrobnykiv-stvoryly-p/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/novyy-ukrayinskyy-servis-zbih-yak-chetvero-rozrobnykiv-stvoryly-p/</guid>
-      <pubDate>Sat, 28 Nov 2026 11:48:14 +0000</pubDate>
-      <category>Техніка</category>
-      <description>За тиждень та власним коштом команда розробників запустила сервіс, який допомагає водіям і пасажирам із Києва знаходити попутників зі схожими маршрутами.</description>
     </item>
   </channel>
 </rss>

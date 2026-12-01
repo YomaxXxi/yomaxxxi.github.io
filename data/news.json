@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29993,
+      "slug": "apple-proty-openai-novyy-vytok-huchnoho-skandalu",
+      "title": "Apple проти OpenAI: новий виток гучного скандалу",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-01T08:49:46Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/40/13/91/08/derived/d67c0d43b4684deddea215665b06d2c7.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Корпорація Apple заявила у федеральному суді США, що ідентифікувала щонайменше 481 комерційну таємницю, які були незаконно привласнені. У Купертіно назвали цю цифру лише «верхівкою айсберга» у масштабній справі про переманювання ключових інженерів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29961,
       "slug": "shvydki-instrumenty-dlya-rozrobnykiv-pryamo-v-brauzeri-bez-zavant",
       "title": "Швидкі інструменти для розробників прямо в браузері без завантаження на сервер",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Сучасні розробники щодня стикаються з рутинними завданнями: конвертацією даних, валідацією схем, роботою з форматами чи декодуванням токенів. Найчастіше для цього доводиться використовувати випадкові сторонні сайти в мережі, що створює потенційні ризики безпеки та витоку конфіденційної інформації. Проєкт вирішує цю проблему за допомогою унікального підходу, де вся обробка даних виконується виключно на стороні клієнта у вкладці браузера, гарантуючи повну конфіденційність без передачі інформації на зовнішні сервери.",
       "reading_time": "3 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Google випустила черговий пакет системних оновлень для екосистеми Android, детально описавши зміни у сервісах та додатках.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/11/nothing-ear-note/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Nothing готується змінити підхід до запису нотаток за допомогою свого першого ШІ-гаджета.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 26702,
-      "slug": "mikro-shi-dnya-perplexity-ai-rozumnyy-poshuk-z-dzherelamy-za-60-s",
-      "title": "Мікро-ШІ дня: Perplexity AI — розумний пошук з джерелами за 60 секунд",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-25T14:50:57Z",
-      "date_formatted": "25 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://frontend-cdn.perplexity.ai/_agi_assets/og/perplexity-default-v1.jpg",
-      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
-      "summary": "Замість того, щоб годинами перегортати десятки рекламних сайтів та сторінок у Google у пошуках точної відповіді, цей ШІ-пошуковик миттєво аналізує мережу та видає чіткий структурований текст із реальними посиланнями на джерела.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
