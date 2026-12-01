@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:53:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:10:44 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apple запалює Battersea Power Station за допомогою британських користувачів iPad</title>
+      <link>https://yomaxxxi.github.io/news/apple-zapalyuye-battersea-power-station-za-dopomohoyu-brytanskykh/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-zapalyuye-battersea-power-station-za-dopomohoyu-brytanskykh/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:10:44 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Apple відновлює святкову традицію та запрошує мешканців Великої Британії долучитися до створення масштабного різдвяного світлового шоу на фасаді лондонської електростанції Battersea.</description>
+    </item>
     <item>
       <title>NVIDIA готує прорив: представлено суперкомп&#x27;ютер Kyber Galaxy для орбіти</title>
       <link>https://yomaxxxi.github.io/news/nvidia-hotuye-proryv-predstavleno-superkompyuter-kyber-galaxy-dly/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 14:23:02 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Більше не доведеться витрачати час на рекламні пропозиції та шахраїв. За кілька хвилин ви налаштуєте вбудовані функції смартфона і підключите захист від мобільних операторів.</description>
-    </item>
-    <item>
-      <title>Заборонені AI-стійки NVIDIA Blackwell виявили в Китаї</title>
-      <link>https://yomaxxxi.github.io/news/zaboroneni-ai-stiyky-nvidia-blackwell-vyyavyly-v-kytayi/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/zaboroneni-ai-stiyky-nvidia-blackwell-vyyavyly-v-kytayi/</guid>
-      <pubDate>Sat, 28 Nov 2026 13:41:35 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Скандал навколо обходу експортного контролю: у дата-центрі Шанхаю помічено новітнє обладнання NVIDIA, пов&#x27;язане з мільйонними кредитами та підозрами у шпигунстві.</description>
     </item>
   </channel>
 </rss>

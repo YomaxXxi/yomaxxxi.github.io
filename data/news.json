@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30078,
+      "slug": "apple-zapalyuye-battersea-power-station-za-dopomohoyu-brytanskykh",
+      "title": "Apple запалює Battersea Power Station за допомогою британських користувачів iPad",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-01T11:10:44Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-will-again-light-up-Battersea-Power-Station-for-Christmas-with-help-from-UK-iPad-users.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Компанія Apple відновлює святкову традицію та запрошує мешканців Великої Британії долучитися до створення масштабного різдвяного світлового шоу на фасаді лондонської електростанції Battersea.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 30032,
       "slug": "nvidia-hotuye-proryv-predstavleno-superkompyuter-kyber-galaxy-dly",
       "title": "NVIDIA готує прорив: представлено суперкомп'ютер Kyber Galaxy для орбіти",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Компанія NVIDIA розробила спеціалізовану обчислювальну систему Kyber Galaxy, призначену для роботи безпосередньо у космічних дата-центрах.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Сучасні розробники щодня стикаються з рутинними завданнями: конвертацією даних, валідацією схем, роботою з форматами чи декодуванням токенів. Найчастіше для цього доводиться використовувати випадкові сторонні сайти в мережі, що створює потенційні ризики безпеки та витоку конфіденційної інформації. Проєкт вирішує цю проблему за допомогою унікального підходу, де вся обробка даних виконується виключно на стороні клієнта у вкладці браузера, гарантуючи повну конфіденційність без передачі інформації на зовнішні сервери.",
       "reading_time": "3 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/Tthanh2k6/turbo-desktop",
       "github_repo": "Tthanh2k6/turbo-desktop"
-    },
-    {
-      "id": 27082,
-      "slug": "redmi-k100-ultra-zyavylysya-pershi-podrobytsi-pro-potuzhnu-kamery",
-      "title": "Redmi K100 Ultra: з'явилися перші подробиці про потужну камери майбутньої новинки",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-26T07:34:11Z",
-      "date_formatted": "26 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/redmi-k100-ultra-camera-details-leak/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Інсайдер Digital Chat Station поділився характеристиками нового інженерного зразка майбутнього флагмана Redmi, який обіцяє суттєвий апгрейд порівняно з попереднім поколінням.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
