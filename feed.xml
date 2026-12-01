@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:58:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:17:59 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Оновлення Android: вийшли листопадові Google System Updates</title>
+      <link>https://yomaxxxi.github.io/news/onovlennya-android-vyyshly-lystopadovi-google-system-updates/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/onovlennya-android-vyyshly-lystopadovi-google-system-updates/</guid>
+      <pubDate>Tue, 01 Dec 2026 06:17:59 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Google випустила черговий пакет системних оновлень для екосистеми Android, детально описавши зміни у сервісах та додатках.</description>
+    </item>
     <item>
       <title>Проблема з Google Authenticator: чому оновлення краще пропустити</title>
       <link>https://yomaxxxi.github.io/news/problema-z-google-authenticator-chomu-onovlennya-krashche-propust/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 09:12:48 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Маркетолог Максим Кірієнко розробив безкоштовний сервіс Eugene Stitch для вишивання хрестиком, який за перші 10 днів зібрав понад 900 користувачів завдяки можливостям ШІ.</description>
-    </item>
-    <item>
-      <title>Європейська стрічка новин від українців: як працює Veridonia без алгоритмів</title>
-      <link>https://yomaxxxi.github.io/news/yevropeyska-strichka-novyn-vid-ukrayintsiv-yak-pratsyuye-veridoni/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yevropeyska-strichka-novyn-vid-ukrayintsiv-yak-pratsyuye-veridoni/</guid>
-      <pubDate>Sat, 28 Nov 2026 08:11:44 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Українська команда запустила нову платформу для новин і тематичних спільнот, де дописи відбирають самі читачі за допомогою жеребкування, а не шкідливі алгоритми.</description>
     </item>
   </channel>
 </rss>
