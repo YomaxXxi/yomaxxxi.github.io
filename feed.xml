@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:21:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:50:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Знімні акумулятори</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-znimni-akumulyatory/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-znimni-akumulyatory/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:50:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>У золоту епоху мобільних технологій ми мали абсолютну свободу: ніяких павербанків, важких дротів та пошуків розетки в місті. У кишені куртки просто лежала запасна тонка батарейка вагою всього 40 грамів. Телефон розрядився в нуль? Десять секунд — і у вас знову стовідсотковий заряд без очікування біля розетки.</description>
+    </item>
     <item>
       <title>Український експорт IT-послуг сягнув $560 млн у жовтні</title>
       <link>https://yomaxxxi.github.io/news/ukrayinskyy-eksport-it-posluh-syahnuv-560-mln-u-zhovtni/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 06:37:10 +0000</pubDate>
       <category>Техніка</category>
       <description>Цифрове життя кожного власника пристроїв Apple безпосередньо залежить від захищеності облікового запису. Розбираємо ключові налаштування, які допоможуть убезпечити ваші дані від зломів та крадіжок.</description>
-    </item>
-    <item>
-      <title>Amazon Echo Show: топ-5 прихованих фішок розумних екранів</title>
-      <link>https://yomaxxxi.github.io/news/amazon-echo-show-top-5-prykhovanykh-fishok-rozumnykh-ekraniv/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/amazon-echo-show-top-5-prykhovanykh-fishok-rozumnykh-ekraniv/</guid>
-      <pubDate>Sat, 28 Nov 2026 14:50:55 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Багато власників використовують розумні дисплеї лише як кухонний годинник чи таймер, але ці пристрої приховують набагато більше корисних можливостей.</description>
     </item>
   </channel>
 </rss>

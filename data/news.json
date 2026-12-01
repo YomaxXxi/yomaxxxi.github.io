@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30187,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-znimni-akumulyatory",
+      "title": "Технології, які ми втратили: Знімні акумулятори",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-01T12:50:28Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/LG_Friends.jpg",
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "У золоту епоху мобільних технологій ми мали абсолютну свободу: ніяких павербанків, важких дротів та пошуків розетки в місті. У кишені куртки просто лежала запасна тонка батарейка вагою всього 40 грамів. Телефон розрядився в нуль? Десять секунд — і у вас знову стовідсотковий заряд без очікування біля розетки.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 30142,
       "slug": "ukrayinskyy-eksport-it-posluh-syahnuv-560-mln-u-zhovtni",
       "title": "Український експорт IT-послуг сягнув $560 млн у жовтні",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Згідно з новими даними Національного банку України, вітчизняний ІТ-сектор демонструє стабільні показники попри всі виклики.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія NVIDIA розробила спеціалізовану обчислювальну систему Kyber Galaxy, призначену для роботи безпосередньо у космічних дата-центрах.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/11/vivo-x500-series-india-pricing/-952x498w6/gsmarena_00.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Моделі вже доступні для попереднього замовлення, а відкриті продажі стартують 3 грудня.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27120,
-      "slug": "huawei-hotuye-do-relizu-bazovyy-smartfon-osta-o1-iz-protsesorom-k",
-      "title": "Huawei готує до релізу базовий смартфон Osta O1 із процесором Kirin",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-26T08:44:56Z",
-      "date_formatted": "26 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/huawei-osta-o1-rumor/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Інсайдер Digital Chat Station поділився першими характеристиками базової моделі Huawei Osta O1, яка стане продовженням розвитку нового суббренда компанії після нещодавнього анонсу Osta O1 Pro.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
