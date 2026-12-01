@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:17:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:35:26 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Звіт Strava за 2026 рік: силові тренування захоплюють світ і тренди</title>
+      <link>https://yomaxxxi.github.io/news/zvit-strava-za-2026-rik-sylovi-trenuvannya-zakhoplyuyut-svit-i-tr/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/zvit-strava-za-2026-rik-sylovi-trenuvannya-zakhoplyuyut-svit-i-tr/</guid>
+      <pubDate>Tue, 01 Dec 2026 07:35:26 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Платформа Strava опублікувала традиційний звіт Year in Sport, який розкриває глобальні спортивні звички понад 250 мільйонів користувачів.</description>
+    </item>
     <item>
       <title>Оновлення Android: вийшли листопадові Google System Updates</title>
       <link>https://yomaxxxi.github.io/news/onovlennya-android-vyyshly-lystopadovi-google-system-updates/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 10:28:44 +0000</pubDate>
       <category>Техніка</category>
       <description>Розробник створив унікальну асемблерну систему для запуску мовних моделей, яка завантажується за мить і працює швидше за звичні ОС.</description>
-    </item>
-    <item>
-      <title>Сила штучного інтелекту: маркетолог створив застосунок для вишивання за 5 днів за допомогою Claude Code</title>
-      <link>https://yomaxxxi.github.io/news/syla-shtuchnoho-intelektu-marketoloh-stvoryv-zastosunok-dlya-vysh/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/syla-shtuchnoho-intelektu-marketoloh-stvoryv-zastosunok-dlya-vysh/</guid>
-      <pubDate>Sat, 28 Nov 2026 09:12:48 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Маркетолог Максим Кірієнко розробив безкоштовний сервіс Eugene Stitch для вишивання хрестиком, який за перші 10 днів зібрав понад 900 користувачів завдяки можливостям ШІ.</description>
     </item>
   </channel>
 </rss>

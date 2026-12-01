@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29951,
+      "slug": "zvit-strava-za-2026-rik-sylovi-trenuvannya-zakhoplyuyut-svit-i-tr",
+      "title": "Звіт Strava за 2026 рік: силові тренування захоплюють світ і тренди",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-01T07:35:26Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/strava-2026.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Платформа Strava опублікувала традиційний звіт Year in Sport, який розкриває глобальні спортивні звички понад 250 мільйонів користувачів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29853,
       "slug": "onovlennya-android-vyyshly-lystopadovi-google-system-updates",
       "title": "Оновлення Android: вийшли листопадові Google System Updates",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
       "summary": "Google випустила черговий пакет системних оновлень для екосистеми Android, детально описавши зміни у сервісах та додатках.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Перетворити довгі робочі розмови на чисті структуровані конспекти раніше вимагало дорогих платних підписок та сторонніх ботів-непрохачів на мітингах, які дратують клієнтів. Yogurt повністю замінює Granola, роблячи всю магію прямо на вашому девайсі без передачі даних у хмару.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/FrigadeHQ/yogurt",
       "github_repo": "FrigadeHQ/yogurt"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/229FoESMtHATGsTaPQxpLj-1920-80.jpg",
       "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
       "summary": "Мережа отримала нові дані про десктопні процесори наступного покоління від Intel, які пропонують від 22 до 28 ядер та підтримку найшвидшої пам'яті.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 26589,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-aparatni-dok-stantsiyi-dlya-noutbuk",
-      "title": "Технології, які ми втратили: Апаратні док-станції для ноутбуків",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-25T12:50:28Z",
-      "date_formatted": "25 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "Прийшли на робоче місце, легкий рух — і ноутбук зі смачним механічним «клац» сідає на масивну базу. Жодних дротів, що плутаються під руками. Миттєво оживають три монітори, гігабітний Ethernet, периферія та зарядка.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
