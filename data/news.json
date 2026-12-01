@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 29961,
+      "slug": "shvydki-instrumenty-dlya-rozrobnykiv-pryamo-v-brauzeri-bez-zavant",
+      "title": "Швидкі інструменти для розробників прямо в браузері без завантаження на сервер",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-01T07:49:37Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://xutil.in/og.png",
+      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
+      "summary": "Сучасні розробники щодня стикаються з рутинними завданнями: конвертацією даних, валідацією схем, роботою з форматами чи декодуванням токенів. Найчастіше для цього доводиться використовувати випадкові сторонні сайти в мережі, що створює потенційні ризики безпеки та витоку конфіденційної інформації. Проєкт вирішує цю проблему за допомогою унікального підходу, де вся обробка даних виконується виключно на стороні клієнта у вкладці браузера, гарантуючи повну конфіденційність без передачі інформації на зовнішні сервери.",
+      "reading_time": "3 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 29951,
       "slug": "zvit-strava-za-2026-rik-sylovi-trenuvannya-zakhoplyuyut-svit-i-tr",
       "title": "Звіт Strava за 2026 рік: силові тренування захоплюють світ і тренди",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Платформа Strava опублікувала традиційний звіт Year in Sport, який розкриває глобальні спортивні звички понад 250 мільйонів користувачів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Користувачі iPhone та iPad зіткнулися з масовими збоями в роботі популярного застосунку для двофакторної автентифікації.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://frontend-cdn.perplexity.ai/_agi_assets/og/perplexity-default-v1.jpg",
       "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
       "summary": "Замість того, щоб годинами перегортати десятки рекламних сайтів та сторінок у Google у пошуках точної відповіді, цей ШІ-пошуковик миттєво аналізує мережу та видає чіткий структурований текст із реальними посиланнями на джерела.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 26627,
-      "slug": "novi-protsesory-intel-nova-lake-s-detali-pro-sim-modeley-seriyi-c",
-      "title": "Нові процесори Intel Nova Lake-S: деталі про сім моделей серії Core Ultra",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-25T13:41:09Z",
-      "date_formatted": "25 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.mos.cms.futurecdn.net/229FoESMtHATGsTaPQxpLj-1920-80.jpg",
-      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
-      "summary": "Мережа отримала нові дані про десктопні процесори наступного покоління від Intel, які пропонують від 22 до 28 ядер та підтримку найшвидшої пам'яті.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
