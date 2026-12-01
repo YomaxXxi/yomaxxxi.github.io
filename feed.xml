@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:23:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:49:10 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google випустила термінове виправлення для Google Authenticator на iOS</title>
+      <link>https://yomaxxxi.github.io/news/google-vypustyla-terminove-vypravlennya-dlya-google-authenticator/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-vypustyla-terminove-vypravlennya-dlya-google-authenticator/</guid>
+      <pubDate>Tue, 01 Dec 2026 14:49:10 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія оперативно усунула критичний збій, який блокував доступ користувачів до важливих онлайн-сервісів через неможливість запустити застосунок.</description>
+    </item>
     <item>
       <title>Як швидко перенести вкладки з телефону на ноутбук</title>
       <link>https://yomaxxxi.github.io/news/yak-shvydko-perenesty-vkladky-z-telefonu-na-noutbuk/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 08:59:20 +0000</pubDate>
       <category>Геймінг</category>
       <description>Бренд готує до релізу свій перший Ultra-смартфон у номерній серії, який вражає потужним залізом та незвичними геймерськими фішками.</description>
-    </item>
-    <item>
-      <title>iOS 27: як вимкнути автоматичні субтитри в системі</title>
-      <link>https://yomaxxxi.github.io/news/ios-27-yak-vymknuty-avtomatychni-subtytry-v-systemi/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ios-27-yak-vymknuty-avtomatychni-subtytry-v-systemi/</guid>
-      <pubDate>Sun, 29 Nov 2026 07:48:15 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Оновлення iOS 27 додає корисну, але іноді набридливу функцію автоматичної генерації субтитрів до відео. Система самостійно виводить текст у випадках, коли вимкнено звук, під час перемотування назад або якщо мова відео не збігається з налаштуваннями iPhone.</description>
     </item>
   </channel>
 </rss>

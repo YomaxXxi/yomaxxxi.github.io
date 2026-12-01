@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30328,
+      "slug": "google-vypustyla-terminove-vypravlennya-dlya-google-authenticator",
+      "title": "Google випустила термінове виправлення для Google Authenticator на iOS",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-01T14:49:10Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://techcrunch.com/wp-content/uploads/2023/04/google-authenticator-2023.jpg",
+      "image_caption": "Матеріали TechCrunch / Офіційний реліз",
+      "summary": "Компанія оперативно усунула критичний збій, який блокував доступ користувачів до важливих онлайн-сервісів через неможливість запустити застосунок.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 30309,
       "slug": "yak-shvydko-perenesty-vkladky-z-telefonu-na-noutbuk",
       "title": "Як швидко перенести вкладки з телефону на ноутбук",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Компанія Insta360 представила нову флагманську екшн-камеру Ace Pro 3, яка отримала серйозні апаратні оновлення для зйомки як динамічного відео, так і високоякісних фото.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Згідно з новими даними Національного банку України, вітчизняний ІТ-сектор демонструє стабільні показники попри всі виклики.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Project_Ara_Spiral_2_Prototype_%2816130905989%29.jpg",
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "Це була справжня мрія епохи інженерної романтики — смартфон як LEGO. Ви могли самостійно збирати девайс під власні потреби, замінюючи лише те, що реально застаріло, замість покупки нового флагмана.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27284,
-      "slug": "come-for-the-games-stay-for-the-community-with-geforce-now",
-      "title": "Come for the Games, Stay for the Community With GeForce NOW",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-11-26T12:31:35Z",
-      "date_formatted": "26 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/GFN_Thursday-November_26.jpg",
-      "image_caption": "Матеріали Nvidia Newsroom / Офіційний реліз",
-      "summary": "Черговий четвер у хмарі Nvidia присвячений геймерам, контент-креаторам та амбасадорам, які перетворюють кожну ігрову сесію на спільну подію.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
