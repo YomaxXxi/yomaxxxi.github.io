@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:41:07 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Insta360 Ace Pro 3: екшн-камера з 8K, автофокусом та змінними об’єктивами</title>
+      <link>https://yomaxxxi.github.io/news/insta360-ace-pro-3-ekshn-kamera-z-8k-avtofokusom-ta-zminnymy-obye/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/insta360-ace-pro-3-ekshn-kamera-z-8k-avtofokusom-ta-zminnymy-obye/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:41:07 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Insta360 представила нову флагманську екшн-камеру Ace Pro 3, яка отримала серйозні апаратні оновлення для зйомки як динамічного відео, так і високоякісних фото.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Знімні акумулятори</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-znimni-akumulyatory/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 07:34:21 +0000</pubDate>
       <category>Open Source</category>
       <description>Сучасні розробники все частіше залучають автономних агентів до написання коду, проте комунікація з ними часто страждає від відсутності єдиного контексту. Інструменти штучного інтелекту забувають попередні домовленості, а розробникам доводиться щоразу пояснювати одні й ті самі проєктні нюанси, архітектурні патерни чи специфічні вимоги до проєкту. Проєкт Dnote пропонує радикально переосмислити цей процес, створюючи єдиний шар спільної пам&#x27;яті для людини та її цифрових асистентів.</description>
-    </item>
-    <item>
-      <title>Головні параметри безпеки iCloud, які варто увімкнути просто зараз</title>
-      <link>https://yomaxxxi.github.io/news/holovni-parametry-bezpeky-icloud-yaki-varto-uvimknuty-prosto-zara/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/holovni-parametry-bezpeky-icloud-yaki-varto-uvimknuty-prosto-zara/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:37:10 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Цифрове життя кожного власника пристроїв Apple безпосередньо залежить від захищеності облікового запису. Розбираємо ключові налаштування, які допоможуть убезпечити ваші дані від зломів та крадіжок.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30220,
+      "slug": "insta360-ace-pro-3-ekshn-kamera-z-8k-avtofokusom-ta-zminnymy-obye",
+      "title": "Insta360 Ace Pro 3: екшн-камера з 8K, автофокусом та змінними об’єктивами",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-01T13:41:07Z",
+      "date_formatted": "1 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/acepro1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Компанія Insta360 представила нову флагманську екшн-камеру Ace Pro 3, яка отримала серйозні апаратні оновлення для зйомки як динамічного відео, так і високоякісних фото.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 30187,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-znimni-akumulyatory",
       "title": "Технології, які ми втратили: Знімні акумулятори",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "У золоту епоху мобільних технологій ми мали абсолютну свободу: ніяких павербанків, важких дротів та пошуків розетки в місті. У кишені куртки просто лежала запасна тонка батарейка вагою всього 40 грамів. Телефон розрядився в нуль? Десять секунд — і у вас знову стовідсотковий заряд без очікування біля розетки.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія Apple відновлює святкову традицію та запрошує мешканців Великої Британії долучитися до створення масштабного різдвяного світлового шоу на фасаді лондонської електростанції Battersea.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/iPmrEtNmpAx79TNibeBMXb-1920-80.jpg",
       "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
       "summary": "Попри жорсткі експортні обмеження США, найпотужніші чіпи Nvidia Blackwell B300 можна без проблем придбати на ринку Хуацянбей у Шеньчжені з п'ятикратною націнкою.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27141,
-      "slug": "flahmanska-seriya-vivo-x500-debyutuye-v-indiyi-oholosheno-ofitsiy",
-      "title": "Флагманська серія vivo X500 дебютує в Індії: оголошено офіційні ціни",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-26T10:05:22Z",
-      "date_formatted": "26 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/vivo-x500-series-india-pricing/-952x498w6/gsmarena_00.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Моделі вже доступні для попереднього замовлення, а відкриті продажі стартують 3 грудня.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
