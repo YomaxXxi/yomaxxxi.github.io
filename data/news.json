@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30807,
+      "slug": "xbox-nablyzhayetsya-do-prodazhu-arkane-lyon-marvels-blade-perenes",
+      "title": "XBOX наближається до продажу Arkane Lyon: Marvel's Blade перенесли на 2028 рік",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-02T09:30:38Z",
+      "date_formatted": "2 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/c/7/336663/c726ce6bf15d99743f78e95d2a5b7fb2.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Корпорація Microsoft активно веде переговори про продаж французької студії Arkane Lyon невідомому покупцеві, через що реліз амбітного екшену довелося суттєво зрушити у часі.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 30803,
       "slug": "u-viber-zyavylasya-mozhlyvist-vystavlyaty-rakhunky-ta-pryymaty-op",
       "title": "У Viber з’явилася можливість виставляти рахунки та приймати оплату прямо в чатах",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Українські підприємці тепер можуть суттєво спростити розрахунки з клієнтами безпосередньо в месенджері.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Корпорація Amazon презентувала Ergo — свою дебютну модель із відкритими вагами, створену спеціально для бізнесу та складних багаторівневих завдань.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://cdn.ain.ua/ua/articles/2026-11-26/iwBdSw4K3i5kFfpiB3J2qgzz57HKRRqkPx1bZJui.webp",
       "image_caption": "Матеріали AIN.ua / Офіційний реліз",
       "summary": "Федеральна комісія зі зв’язку США схвалила історичний запит компанії на створення масштабної мережі Starmind для обробки даних на орбіті.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27645,
-      "slug": "proryv-vid-tcl-csot-predstavleno-tekhnolohiyu-drukovanykh-oled-ek",
-      "title": "Прорив від TCL CSOT: представлено технологію друкованих OLED-екранів IJP OLED",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-27T06:39:30Z",
-      "date_formatted": "27 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/tcl-csot-featured.jpg",
-      "image_caption": "Матеріали Android Authority / Офіційний реліз",
-      "summary": "Компанія TCL CSOT на конференції DTC 2026 продемонструвала інноваційну технологію виробництва дисплеїв методом струменевого друку, яка знижує витрати на створення панелей та робить їх доступнішими для масового ринку.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

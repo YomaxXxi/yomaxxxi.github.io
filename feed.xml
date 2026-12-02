@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:25:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:30:38 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>XBOX наближається до продажу Arkane Lyon: Marvel&#x27;s Blade перенесли на 2028 рік</title>
+      <link>https://yomaxxxi.github.io/news/xbox-nablyzhayetsya-do-prodazhu-arkane-lyon-marvels-blade-perenes/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xbox-nablyzhayetsya-do-prodazhu-arkane-lyon-marvels-blade-perenes/</guid>
+      <pubDate>Wed, 02 Dec 2026 09:30:38 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Корпорація Microsoft активно веде переговори про продаж французької студії Arkane Lyon невідомому покупцеві, через що реліз амбітного екшену довелося суттєво зрушити у часі.</description>
+    </item>
     <item>
       <title>У Viber з’явилася можливість виставляти рахунки та приймати оплату прямо в чатах</title>
       <link>https://yomaxxxi.github.io/news/u-viber-zyavylasya-mozhlyvist-vystavlyaty-rakhunky-ta-pryymaty-op/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 14:48:01 +0000</pubDate>
       <category>Техніка</category>
       <description>Відмова від традиційних хмарних сховищ заради повної приватності та локального контролю над файлами стає все популярнішою серед користувачів, які втомилися від лімітів та регулярних підписок.</description>
-    </item>
-    <item>
-      <title>Ланцюжок постачання під ударом: Samsung відмовилася знижувати ціни для Apple</title>
-      <link>https://yomaxxxi.github.io/news/lantsyuzhok-postachannya-pid-udarom-samsung-vidmovylasya-znyzhuva/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/lantsyuzhok-postachannya-pid-udarom-samsung-vidmovylasya-znyzhuva/</guid>
-      <pubDate>Sun, 29 Nov 2026 13:41:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Apple зіткнулася з серйозними труднощами на переговорах із ключовими постачальниками на тлі глобального подорожчання пам&#x27;яті.</description>
     </item>
   </channel>
 </rss>
