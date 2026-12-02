@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 31143,
+      "slug": "mikro-shi-dnya-hob-lokalna-ta-povnistyu-pryvatna-alternatyva-chat",
+      "title": "Мікро-ШІ дня: Hob — локальна та повністю приватна альтернатива ChatGPT",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-02T14:51:41Z",
+      "date_formatted": "2 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://repository-images.githubusercontent.com/1419901875/bef3a5ac-8f6b-4f29-8f2a-30f31c1771d7",
+      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
+      "summary": "Захистити свої дані під час роботи зі штучним інтелектом тепер можна без складного налаштування термінала. Hob повністю замінює хмарний ChatGPT, запускаючи відкриті моделі прямо на вашому комп'ютері без відправки будь-якої інформації у сторонні хмари.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/FrigadeHQ/hob",
+      "github_repo": "FrigadeHQ/hob"
+    },
+    {
       "id": 31030,
       "slug": "hlobalne-onovlennya-google-predstavleno-hrudnevyy-android-drop-iz",
       "title": "Глобальне оновлення Google: представлено грудневий Android Drop із сімома новими функціями",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Google випустила чергове масштабне оновлення для мобільної ОС, яке додає низку довгоочікуваних інструментів та покращень безпеки для користувачів по всьому світу.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Колишній дослідник компанії Шая Заркеш опублікував гучний відкритий лист, у якому заявив, що прагнення забезпечити безпеку штучного інтелекту перетворилося для Anthropic на моральне виправдання участі в глобальних перегонах технологій.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/AirPods-Pro-3-review0004.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Минув рік із моменту релізу навушників AirPods Pro 3, і за цей час вони довели статус чи не найвигіднішого покупця у світі персонального аудіо, особливо на тлі поточного зниження ціни.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27792,
-      "slug": "povna-ukrayinizatsiya-orca-ukrayinskyy-rozrobnyk-stvoryv-vidkryty",
-      "title": "Повна українізація Orca: український розробник створив відкритий мовний пакет для ШІ-агента",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-27T13:33:20Z",
-      "date_formatted": "27 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/15/50/02/82/derived/3bf455981be64fb2a0161d4ca6f13e62.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Український айтівець Олег Оліяр розробив і опублікував на GitHub безплатний мовний пакет-плагін, який повністю перекладає інтерфейс популярної платформи для роботи з ШІ-агентами Orca.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
