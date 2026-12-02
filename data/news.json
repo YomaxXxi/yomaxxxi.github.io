@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30738,
+      "slug": "shtuchnyy-kod-proty-korporatsiy-yak-entuziast-vaybkodyv-pc-port-g",
+      "title": "Штучний код проти корпорацій: як ентузіаст вайбкодив PC-порт GTA 6 за допомогою Claude Code",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-02T06:15:41Z",
+      "date_formatted": "2 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/47/63/22/81/derived/da6ae85baad5bb10272cad032e40dab1.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Неочікувана драма розгорнулася навколо створення неофіційного порту гри для Windows завдяки ШІ-агентам.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 30723,
       "slug": "naskilky-tochni-trekery-snu-vsya-pravda-pro-apple-watch-fitbit-ta",
       "title": "Наскільки точні трекери сну: вся правда про Apple Watch, Fitbit та інші пристрої",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Дослідження показують, що популярні гаджети для моніторингу сну набагато надійніші, ніж прийнято вважати, хоча й мають свої обмеження.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Компанія Insta360 представила нову флагманську екшн-камеру Ace Pro 3, яка отримала серйозні апаратні оновлення для зйомки як динамічного відео, так і високоякісних фото.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": null,
       "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
       "summary": "Активне використання месенджерів часто забиває пам'ять смартфона гігабайтами непотрібних файлів. У цьому гайді розберемося, як швидко та безпечно очистити кеш Telegram на iPhone і налаштувати автовидалення, щоб більше не стикатися з попередженнями про брак місця.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27311,
-      "slug": "chatgpt-na-sluzhbi-u-shakhrayiv-na-odeshchyni-cholovik-pidrobyv-p",
-      "title": "ChatGPT на службі у шахраїв: на Одещині чоловік підробив пенсійне посвідчення",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-26T13:42:06Z",
-      "date_formatted": "26 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/17/52/23/58/derived/bfbabc16882c3a1861ee0882acd78e52.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Технології генеративного штучного інтелекту продовжують знаходити незвичне і водночас незаконне застосування в Україні.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
