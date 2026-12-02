@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:49:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:21:53 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Наскільки точні трекери сну: вся правда про Apple Watch, Fitbit та інші пристрої</title>
+      <link>https://yomaxxxi.github.io/news/naskilky-tochni-trekery-snu-vsya-pravda-pro-apple-watch-fitbit-ta/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/naskilky-tochni-trekery-snu-vsya-pravda-pro-apple-watch-fitbit-ta/</guid>
+      <pubDate>Wed, 02 Dec 2026 04:21:53 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Дослідження показують, що популярні гаджети для моніторингу сну набагато надійніші, ніж прийнято вважати, хоча й мають свої обмеження.</description>
+    </item>
     <item>
       <title>Google випустила термінове виправлення для Google Authenticator на iOS</title>
       <link>https://yomaxxxi.github.io/news/google-vypustyla-terminove-vypravlennya-dlya-google-authenticator/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 10:08:06 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Поки штучний інтелект активно транслює розробку програмного забезпечення, робота фахівців із фізичних компонентів стає лише складнішою та критичнішою для всієї індустрії.</description>
-    </item>
-    <item>
-      <title>Realme 17 Ultra: з&#x27;явилися перші характеристики та зображення майбутнього флагмана</title>
-      <link>https://yomaxxxi.github.io/news/realme-17-ultra-zyavylysya-pershi-kharakterystyky-ta-zobrazhennya/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/realme-17-ultra-zyavylysya-pershi-kharakterystyky-ta-zobrazhennya/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:59:20 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Бренд готує до релізу свій перший Ultra-смартфон у номерній серії, який вражає потужним залізом та незвичними геймерськими фішками.</description>
     </item>
   </channel>
 </rss>
