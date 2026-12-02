@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:15:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:22:31 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amazon представила свою першу ШІ-модель із відкритими вагами, яка має захистити корпоративні дані</title>
+      <link>https://yomaxxxi.github.io/news/amazon-predstavyla-svoyu-pershu-shi-model-iz-vidkrytymy-vahamy-ya/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/amazon-predstavyla-svoyu-pershu-shi-model-iz-vidkrytymy-vahamy-ya/</guid>
+      <pubDate>Wed, 02 Dec 2026 07:22:31 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Корпорація Amazon презентувала Ergo — свою дебютну модель із відкритими вагами, створену спеціально для бізнесу та складних багаторівневих завдань.</description>
+    </item>
     <item>
       <title>Штучний код проти корпорацій: як ентузіаст вайбкодив PC-порт GTA 6 за допомогою Claude Code</title>
       <link>https://yomaxxxi.github.io/news/shtuchnyy-kod-proty-korporatsiy-yak-entuziast-vaybkodyv-pc-port-g/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 12:25:04 +0000</pubDate>
       <category>Геймінг</category>
       <description>Віртуальний діджитал-світ GTA VI отримав власний клон соціальної мережі Snapmatic, який пропонує неймовірно деталізовану сатиру на сучасні платформи.</description>
-    </item>
-    <item>
-      <title>Колапс у світі фанфіків: чому головний архів інтернету лежав майже три тижні</title>
-      <link>https://yomaxxxi.github.io/news/kolaps-u-sviti-fanfikiv-chomu-holovnyy-arkhiv-internetu-lezhav-ma/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/kolaps-u-sviti-fanfikiv-chomu-holovnyy-arkhiv-internetu-lezhav-ma/</guid>
-      <pubDate>Sun, 29 Nov 2026 11:15:00 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Масштабний збій платформи Archive of Our Own (AO3) залишив мільйони читачів та авторів без улюблених історій на довгих 17 днів, спричинивши паніку та безпрецедентний пошук обхідних шляхів.</description>
     </item>
   </channel>
 </rss>
