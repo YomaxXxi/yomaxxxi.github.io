@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:34:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:51:36 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Spotify Wrapped 2026: головний музичний підсумок року вже доступний</title>
+      <link>https://yomaxxxi.github.io/news/spotify-wrapped-2026-holovnyy-muzychnyy-pidsumok-roku-vzhe-dostup/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/spotify-wrapped-2026-holovnyy-muzychnyy-pidsumok-roku-vzhe-dostup/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:51:36 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Сервіс випустив щорічне масштабне оновлення статистики, яке пропонує ще більше аналітики про ваші слухацькі звички.</description>
+    </item>
     <item>
       <title>Anthropic під вогнем критики: колишній співробітник звинуватив компанію в прискоренні небезпечних перегонів ШІ</title>
       <link>https://yomaxxxi.github.io/news/anthropic-pid-vohnem-krytyky-kolyshniy-spivrobitnyk-zvynuvatyv-ko/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 06:38:01 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Український розробник Богдан Крупко представив настільний застосунок Astrolabe Studio, призначений для зручного запуску, моніторингу та візуального рев&#x27;ю інтерфейсів при роботі з ШІ-агентами.</description>
-    </item>
-    <item>
-      <title>Блокування акаунтів Google: чому розробники злякалися за свої дані</title>
-      <link>https://yomaxxxi.github.io/news/blokuvannya-akauntiv-google-chomu-rozrobnyky-zlyakalysya-za-svoyi/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/blokuvannya-akauntiv-google-chomu-rozrobnyky-zlyakalysya-za-svoyi/</guid>
-      <pubDate>Mon, 30 Nov 2026 05:17:06 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Вірусний інцидент із раптовим блокуванням облікового запису розробника під час тестування інструментів змусив усю техно-спільноту обговорювати ризики використання екосистеми Google.</description>
     </item>
   </channel>
 </rss>
