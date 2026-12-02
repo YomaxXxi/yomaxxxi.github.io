@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 31004,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-rgb-indykator-spovishchen",
+      "title": "Технології, які ми втратили: RGB-індикатор сповіщень",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-02T12:50:28Z",
+      "date_formatted": "2 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Ця крихітна лампочка під екраном дарувала повний контроль над життям без жодного дотику до смартфона. Ви просто кидали погляд на стіл і чітко знали: зелений пульс — це робочий чат, синій — месенджер, а червоний кричить про сілу батарею.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 30950,
       "slug": "spotify-wrapped-2026-holovnyy-muzychnyy-pidsumok-roku-vzhe-dostup",
       "title": "Spotify Wrapped 2026: головний музичний підсумок року вже доступний",
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/50/00/54/02/derived/21e0c01e540b1692a143767d50f3e57f.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Сервіс анонімного пошуку роботи Djinni офіційно додав підтримку зовнішніх ШІ-асистентів через передовий протокол Model Context Protocol.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27713,
-      "slug": "protesty-proty-shi-aktyvisty-oholosyly-holoduvannya-bilya-shtab-k",
-      "title": "Протести проти ШІ: активісти оголосили голодування біля штаб-квартири Anthropic",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-27T08:52:44Z",
-      "date_formatted": "27 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.mos.cms.futurecdn.net/WajiaySxDXQ9zLYDDsZvPg-985-80.png",
-      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
-      "summary": "Активіст Елліот Каллендер розпочав голодування через використання технології рекурсивного самовдосконалення штучного інтелекту.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:51:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:50:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: RGB-індикатор сповіщень</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-rgb-indykator-spovishchen/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-rgb-indykator-spovishchen/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:50:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Ця крихітна лампочка під екраном дарувала повний контроль над життям без жодного дотику до смартфона. Ви просто кидали погляд на стіл і чітко знали: зелений пульс — це робочий чат, синій — месенджер, а червоний кричить про сілу батарею.</description>
+    </item>
     <item>
       <title>Spotify Wrapped 2026: головний музичний підсумок року вже доступний</title>
       <link>https://yomaxxxi.github.io/news/spotify-wrapped-2026-holovnyy-muzychnyy-pidsumok-roku-vzhe-dostup/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 07:34:41 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Ринок е-коммерції переповнений розрізненими SaaS-платформами та десятками сторонніх плагінів, які щомісяця витягують з бюджету сотні доларів за базові функції. Розробники представили Knarra — повноцінну платформу для інтернет-магазинів на базі Laravel, яка об&#x27;єднує всі необхідні інструменти в єдиному ядрі. Проєкт позиціонується як власний рушій із можливістю повного контролю над даними, що усуває потребу в громіздких екосистемах із підписною платою.</description>
-    </item>
-    <item>
-      <title>Astrolabe Studio: український інструмент для керування сеансами Claude Code</title>
-      <link>https://yomaxxxi.github.io/news/astrolabe-studio-ukrayinskyy-instrument-dlya-keruvannya-seansamy-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/astrolabe-studio-ukrayinskyy-instrument-dlya-keruvannya-seansamy-/</guid>
-      <pubDate>Mon, 30 Nov 2026 06:38:01 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Український розробник Богдан Крупко представив настільний застосунок Astrolabe Studio, призначений для зручного запуску, моніторингу та візуального рев&#x27;ю інтерфейсів при роботі з ШІ-агентами.</description>
     </item>
   </channel>
 </rss>
