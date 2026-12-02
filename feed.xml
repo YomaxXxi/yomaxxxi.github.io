@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:22:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:04:35 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Troupekit: новий фреймворк на Rust для LLM-агентів із підтримкою відновлення після збоїв</title>
+      <link>https://yomaxxxi.github.io/news/troupekit-novyy-freymvork-na-rust-dlya-llm-ahentiv-iz-pidtrymkoyu/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/troupekit-novyy-freymvork-na-rust-dlya-llm-ahentiv-iz-pidtrymkoyu/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:04:35 +0000</pubDate>
+      <category>Open Source</category>
+      <description>У світі розробки інтелектуальних систем тривалий час домінував Python, проте екосистема мови Rust стрімко розширює свої позиції у сфері ШІ. Поява відкритих інструментів для створення автономних агентів без важких сторонніх рунтайтів відкриває нові можливості для інженерів, які прагнуть максимальної продуктивності, надійності та безпеки пам&#x27;яті у своїх продакшн-системах.</description>
+    </item>
     <item>
       <title>Amazon представила свою першу ШІ-модель із відкритими вагами, яка має захистити корпоративні дані</title>
       <link>https://yomaxxxi.github.io/news/amazon-predstavyla-svoyu-pershu-shi-model-iz-vidkrytymy-vahamy-ya/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 12:50:28 +0000</pubDate>
       <category>Техніка</category>
       <description>Пам&#x27;ятаєте той незрівнянний звук та відчуття клацання справжніх кнопок на Nokia N900 чи HTC Desire Z? Це була золота доба мобільної інженерії, коли листування, написання пошти чи навіть кодинг на ходу відбувалися наосліп. Палець безпомилково знаходив кожну опуклу клавішу.</description>
-    </item>
-    <item>
-      <title>Цифровий дурник чи геніальна фішка: чому вбудований Instagram у GTA VI затягує не на жарт</title>
-      <link>https://yomaxxxi.github.io/news/tsyfrovyy-durnyk-chy-henialna-fishka-chomu-vbudovanyy-instagram-u/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tsyfrovyy-durnyk-chy-henialna-fishka-chomu-vbudovanyy-instagram-u/</guid>
-      <pubDate>Sun, 29 Nov 2026 12:25:04 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Віртуальний діджитал-світ GTA VI отримав власний клон соціальної мережі Snapmatic, який пропонує неймовірно деталізовану сатиру на сучасні платформи.</description>
     </item>
   </channel>
 </rss>

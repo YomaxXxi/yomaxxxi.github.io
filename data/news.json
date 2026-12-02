@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30801,
+      "slug": "troupekit-novyy-freymvork-na-rust-dlya-llm-ahentiv-iz-pidtrymkoyu",
+      "title": "Troupekit: новий фреймворк на Rust для LLM-агентів із підтримкою відновлення після збоїв",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-02T08:04:35Z",
+      "date_formatted": "2 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://repository-images.githubusercontent.com/1469519977/0319257c-af63-4988-980b-f331bf82e59b",
+      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
+      "summary": "У світі розробки інтелектуальних систем тривалий час домінував Python, проте екосистема мови Rust стрімко розширює свої позиції у сфері ШІ. Поява відкритих інструментів для створення автономних агентів без важких сторонніх рунтайтів відкриває нові можливості для інженерів, які прагнуть максимальної продуктивності, надійності та безпеки пам'яті у своїх продакшн-системах.",
+      "reading_time": "3 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/ChaoticQubit/troupekit",
+      "github_repo": "ChaoticQubit/troupekit"
+    },
+    {
       "id": 30772,
       "slug": "amazon-predstavyla-svoyu-pershu-shi-model-iz-vidkrytymy-vahamy-ya",
       "title": "Amazon представила свою першу ШІ-модель із відкритими вагами, яка має захистити корпоративні дані",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Корпорація Amazon презентувала Ergo — свою дебютну модель із відкритими вагами, створену спеціально для бізнесу та складних багаторівневих завдань.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Дослідження показують, що популярні гаджети для моніторингу сну набагато надійніші, ніж прийнято вважати, хоча й мають свої обмеження.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-a38-geekbench/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Samsung активно готує наступника нинішнього покоління пристроїв, і новий Samsung Galaxy A38 вже встиг пройти тестування продуктивності в бенчмарку.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27399,
-      "slug": "apple-hotuye-cherhove-masshtabne-onovlennya-spovishchen-u-maybutn",
-      "title": "Apple готує чергове масштабне оновлення сповіщень у майбутній iOS 28",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-26T14:59:44Z",
-      "date_formatted": "26 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/ios-28-revamped-notifications-rumor/-952x498w6/gsmarena_00.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Компанія Apple планує суттєво переробити систему сповіщень та Центр сповіщень в операційній системі iOS 28, анонс якої очікується на конференції WWDC наступного року.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
