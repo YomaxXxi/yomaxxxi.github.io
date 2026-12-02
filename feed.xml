@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:34:34 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic під вогнем критики: колишній співробітник звинуватив компанію в прискоренні небезпечних перегонів ШІ</title>
+      <link>https://yomaxxxi.github.io/news/anthropic-pid-vohnem-krytyky-kolyshniy-spivrobitnyk-zvynuvatyv-ko/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/anthropic-pid-vohnem-krytyky-kolyshniy-spivrobitnyk-zvynuvatyv-ko/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:34:34 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Колишній дослідник компанії Шая Заркеш опублікував гучний відкритий лист, у якому заявив, що прагнення забезпечити безпеку штучного інтелекту перетворилося для Anthropic на моральне виправдання участі в глобальних перегонах технологій.</description>
+    </item>
     <item>
       <title>XBOX наближається до продажу Arkane Lyon: Marvel&#x27;s Blade перенесли на 2028 рік</title>
       <link>https://yomaxxxi.github.io/news/xbox-nablyzhayetsya-do-prodazhu-arkane-lyon-marvels-blade-perenes/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 05:17:06 +0000</pubDate>
       <category>Техніка</category>
       <description>Вірусний інцидент із раптовим блокуванням облікового запису розробника під час тестування інструментів змусив усю техно-спільноту обговорювати ризики використання екосистеми Google.</description>
-    </item>
-    <item>
-      <title>Прощавайте, хмари: як повністю позбутися залежності від Google Drive та OneDrive</title>
-      <link>https://yomaxxxi.github.io/news/proshchavayte-khmary-yak-povnistyu-pozbutysya-zalezhnosti-vid-goo/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/proshchavayte-khmary-yak-povnistyu-pozbutysya-zalezhnosti-vid-goo/</guid>
-      <pubDate>Sun, 29 Nov 2026 14:48:01 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Відмова від традиційних хмарних сховищ заради повної приватності та локального контролю над файлами стає все популярнішою серед користувачів, які втомилися від лімітів та регулярних підписок.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 30872,
+      "slug": "anthropic-pid-vohnem-krytyky-kolyshniy-spivrobitnyk-zvynuvatyv-ko",
+      "title": "Anthropic під вогнем критики: колишній співробітник звинуватив компанію в прискоренні небезпечних перегонів ШІ",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-02T10:34:34Z",
+      "date_formatted": "2 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/5/a/336665/5a7dda2cd1391ca8bf346af2f5f46324.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Колишній дослідник компанії Шая Заркеш опублікував гучний відкритий лист, у якому заявив, що прагнення забезпечити безпеку штучного інтелекту перетворилося для Anthropic на моральне виправдання участі в глобальних перегонах технологій.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 30807,
       "slug": "xbox-nablyzhayetsya-do-prodazhu-arkane-lyon-marvels-blade-perenes",
       "title": "XBOX наближається до продажу Arkane Lyon: Marvel's Blade перенесли на 2028 рік",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Корпорація Microsoft активно веде переговори про продаж французької студії Arkane Lyon невідомому покупцеві, через що реліз амбітного екшену довелося суттєво зрушити у часі.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "У світі розробки інтелектуальних систем тривалий час домінував Python, проте екосистема мови Rust стрімко розширює свої позиції у сфері ШІ. Поява відкритих інструментів для створення автономних агентів без важких сторонніх рунтайтів відкриває нові можливості для інженерів, які прагнуть максимальної продуктивності, надійності та безпеки пам'яті у своїх продакшн-системах.",
       "reading_time": "3 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/ChaoticQubit/troupekit",
       "github_repo": "ChaoticQubit/troupekit"
     },
@@ -1234,27 +1255,6 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Питання цифрового суверенітету та пошуку локальних програмних рішень усе частіше турбує європейських користувачів та бізнес. Залежність від монопольних американських платформ створює чимало ризиків, проте знайти якісні та прозорі аналоги буває непросто. Новий проєкт пропонує не просто каталог, а принципово інший підхід до ранжування програмного забезпечення на основі доказів, а не рекламних бюджетів.",
       "reading_time": "3 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27684,
-      "slug": "spacex-otrymala-dozvil-na-milyon-suputnykiv-dlya-kosmichnykh-data",
-      "title": "SpaceX отримала дозвіл на мільйон супутників для космічних датацентрів",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-27T07:48:21Z",
-      "date_formatted": "27 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.ain.ua/ua/articles/2026-11-26/iwBdSw4K3i5kFfpiB3J2qgzz57HKRRqkPx1bZJui.webp",
-      "image_caption": "Матеріали AIN.ua / Офіційний реліз",
-      "summary": "Федеральна комісія зі зв’язку США схвалила історичний запит компанії на створення масштабної мережі Starmind для обробки даних на орбіті.",
-      "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
       "github_url": null,
