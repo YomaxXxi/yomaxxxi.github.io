@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:51:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:06:12 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Тіт Теттер проти Дженсена Хуайна: чому генеральний юрист Nvidia змусив CEO виглядати ще гірше в очах Конгресу</title>
+      <link>https://yomaxxxi.github.io/news/tit-tetter-proty-dzhensena-khuayna-chomu-heneralnyy-yuryst-nvidia/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tit-tetter-proty-dzhensena-khuayna-chomu-heneralnyy-yuryst-nvidia/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:06:12 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Нещодавнє 11-годинне спілкування керівництва Nvidia з комітетом Палати представників США обернулося новими запитаннями до техногіганта.</description>
+    </item>
     <item>
       <title>Мікро-ШІ дня: Hob — локальна та повністю приватна альтернатива ChatGPT</title>
       <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-hob-lokalna-ta-povnistyu-pryvatna-alternatyva-chat/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 10:01:15 +0000</pubDate>
       <category>Техніка</category>
       <description>Черговий інцидент безпеки змусив державну установу повернутися до класичних паперових процесів.</description>
-    </item>
-    <item>
-      <title>Андрей Карпати запустив Claude Code на сім годин: ШІ написав 45 000 рядків коду</title>
-      <link>https://yomaxxxi.github.io/news/andrey-karpaty-zapustyv-claude-code-na-sim-hodyn-shi-napysav-45-0/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/andrey-karpaty-zapustyv-claude-code-na-sim-hodyn-shi-napysav-45-0/</guid>
-      <pubDate>Mon, 30 Nov 2026 08:56:58 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Співзасновник OpenAI та дослідник Anthropic Андрей Карпати провів експеримент із автономної розробки за допомогою агента Claude Code.</description>
     </item>
   </channel>
 </rss>

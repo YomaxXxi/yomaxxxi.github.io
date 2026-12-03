@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 31443,
+      "slug": "tit-tetter-proty-dzhensena-khuayna-chomu-heneralnyy-yuryst-nvidia",
+      "title": "Тіт Теттер проти Дженсена Хуайна: чому генеральний юрист Nvidia змусив CEO виглядати ще гірше в очах Конгресу",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-03T06:06:12Z",
+      "date_formatted": "3 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Нещодавнє 11-годинне спілкування керівництва Nvidia з комітетом Палати представників США обернулося новими запитаннями до техногіганта.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 31143,
       "slug": "mikro-shi-dnya-hob-lokalna-ta-povnistyu-pryvatna-alternatyva-chat",
       "title": "Мікро-ШІ дня: Hob — локальна та повністю приватна альтернатива ChatGPT",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
       "summary": "Захистити свої дані під час роботи зі штучним інтелектом тепер можна без складного налаштування термінала. Hob повністю замінює хмарний ChatGPT, запускаючи відкриті моделі прямо на вашому комп'ютері без відправки будь-якої інформації у сторонні хмари.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/FrigadeHQ/hob",
       "github_repo": "FrigadeHQ/hob"
@@ -80,7 +101,7 @@
       "summary": "Сервіс випустив щорічне масштабне оновлення статистики, яке пропонує ще більше аналітики про ваші слухацькі звички.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://cdn-o.suno.com/meta-preview.jpg",
       "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
       "summary": "Створюйте музику професійної якості без студій та музичної освіти.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 27978,
-      "slug": "airpods-pro-3-rik-potomu-chomu-tse-naykrashcha-investytsiya-v-eko",
-      "title": "AirPods Pro 3 рік потому: чому це найкраща інвестиція в екосистему Apple",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-27T14:49:22Z",
-      "date_formatted": "27 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/AirPods-Pro-3-review0004.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Минув рік із моменту релізу навушників AirPods Pro 3, і за цей час вони довели статус чи не найвигіднішого покупця у світі персонального аудіо, особливо на тлі поточного зниження ціни.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
