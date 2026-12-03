@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:32:27 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nikon Z70: новий флагман серед APS-C камер із сенсором на 41 Мп та підтримкою 8K</title>
+      <link>https://yomaxxxi.github.io/news/nikon-z70-novyy-flahman-sered-aps-c-kamer-iz-sensorom-na-41-mp-ta/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nikon-z70-novyy-flahman-sered-aps-c-kamer-iz-sensorom-na-41-mp-ta/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:32:27 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Nikon офіційно представила беззеркальну камеру Z70 формату DX, яка очолює лінійку APS-C пристроїв та пропонує безкомпромісні можливості для професійних фотографів і відеографів.</description>
+    </item>
     <item>
       <title>DirectStorage 1.4: компресія Zstd та зменшення текстур на 50%</title>
       <link>https://yomaxxxi.github.io/news/directstorage-14-kompresiya-zstd-ta-zmenshennya-tekstur-na-50/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 13:51:18 +0000</pubDate>
       <category>Техніка</category>
       <description>Сервіс Apple Music презентував масштабне оновлення Replay ’26, яке принесло перероблений дизайн підсумків року та нову функцію Replay All Time для аналізу музичних вподобань за весь час.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Виділений аудіофільський Quad DAC і 3.5 мм аудіоджек</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vydilenyy-audiofilskyy-quad-dac-i-3/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vydilenyy-audiofilskyy-quad-dac-i-3/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Пара флагманів LG серії V та G колись змушувала ридати від щастя всіх меломанів. Усередині тонкого корпусу ховався справжній аудіофільський монстр — чотириканальний цифро-аналоговий перетворювач ESS Sabre, який перетворював звичайний смартфон на портативну студію.</description>
     </item>
   </channel>
 </rss>
