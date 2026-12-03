@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:34:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:30:48 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DirectStorage 1.4: компресія Zstd та зменшення текстур на 50%</title>
+      <link>https://yomaxxxi.github.io/news/directstorage-14-kompresiya-zstd-ta-zmenshennya-tekstur-na-50/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/directstorage-14-kompresiya-zstd-ta-zmenshennya-tekstur-na-50/</guid>
+      <pubDate>Thu, 03 Dec 2026 08:30:48 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Microsoft випустила оновлення DirectStorage 1.4 для ПК-гейминг екосистеми, яке приносить довгоочікуване впровадження стиснення Zstd та інструмент GACL для значного зменшення розміру ігрових активів.</description>
+    </item>
     <item>
       <title>Asak: новий кросплатформенный аудіоінструмент для термінала на Rust</title>
       <link>https://yomaxxxi.github.io/news/asak-novyy-krosplatformennyy-audioinstrument-dlya-terminala-na-ru/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 12:50:28 +0000</pubDate>
       <category>Техніка</category>
       <description>Пара флагманів LG серії V та G колись змушувала ридати від щастя всіх меломанів. Усередині тонкого корпусу ховався справжній аудіофільський монстр — чотириканальний цифро-аналоговий перетворювач ESS Sabre, який перетворював звичайний смартфон на портативну студію.</description>
-    </item>
-    <item>
-      <title>Американець делегував пошук кохання ШІ: Claude будував графіки «хімії», а ChatGPT фліртував</title>
-      <link>https://yomaxxxi.github.io/news/amerykanets-delehuvav-poshuk-kokhannya-shi-claude-buduvav-hrafiky/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/amerykanets-delehuvav-poshuk-kokhannya-shi-claude-buduvav-hrafiky/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:37:30 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Нью-йоркський фінансист Кайл вирішив використати штучний інтелект для побудови особистого життя, сходивши на понад 150 побачень із більш ніж 80 жінками за рік.</description>
     </item>
   </channel>
 </rss>
