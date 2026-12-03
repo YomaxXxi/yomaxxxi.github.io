@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:45:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:49:11 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Компанія Backbone випустила новий мобільний контролер Backbone Neo у стилістики PlayStation із симетричними стіками</title>
+      <link>https://yomaxxxi.github.io/news/kompaniya-backbone-vypustyla-novyy-mobilnyy-kontroler-backbone-ne/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/kompaniya-backbone-vypustyla-novyy-mobilnyy-kontroler-backbone-ne/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:49:11 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Популярний виробник мобільних геймпадів нарешті прислухався до фанатів Sony та випустив модель із симетричним розташуванням елементів керування, схожим на геймпади DualShock та DualSense.</description>
+    </item>
     <item>
       <title>Telegram представив алгоритмічну стрічку «Для вас» та нові функції</title>
       <link>https://yomaxxxi.github.io/news/telegram-predstavyv-alhorytmichnu-strichku-dlya-vas-ta-novi-funkt/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 06:17:59 +0000</pubDate>
       <category>Техніка</category>
       <description>Google випустила черговий пакет системних оновлень для екосистеми Android, детально описавши зміни у сервісах та додатках.</description>
-    </item>
-    <item>
-      <title>Проблема з Google Authenticator: чому оновлення краще пропустити</title>
-      <link>https://yomaxxxi.github.io/news/problema-z-google-authenticator-chomu-onovlennya-krashche-propust/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/problema-z-google-authenticator-chomu-onovlennya-krashche-propust/</guid>
-      <pubDate>Tue, 01 Dec 2026 04:58:18 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Користувачі iPhone та iPad зіткнулися з масовими збоями в роботі популярного застосунку для двофакторної автентифікації.</description>
     </item>
   </channel>
 </rss>
