@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:23:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:03:32 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Рекордний наплив: у листопаді на Steam вийшло понад 11 тисяч ігор</title>
+      <link>https://yomaxxxi.github.io/news/rekordnyy-naplyv-u-lystopadi-na-steam-vyyshlo-ponad-11-tysyach-ih/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/rekordnyy-naplyv-u-lystopadi-na-steam-vyyshlo-ponad-11-tysyach-ih/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:03:32 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Штучний інтелект зробив створення ігор доступнішим, але ринок магазину Valve зіткнувся з безпрецедентним захаращенням низькоякісними релізами.</description>
+    </item>
     <item>
       <title>Як зробити якісний скан документа без сторонніх застосунків</title>
       <link>https://yomaxxxi.github.io/news/yak-zrobyty-yakisnyy-skan-dokumenta-bez-storonnikh-zastosunkiv/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 08:49:46 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Корпорація Apple заявила у федеральному суді США, що ідентифікувала щонайменше 481 комерційну таємницю, які були незаконно привласнені. У Купертіно назвали цю цифру лише «верхівкою айсберга» у масштабній справі про переманювання ключових інженерів.</description>
-    </item>
-    <item>
-      <title>Швидкі інструменти для розробників прямо в браузері без завантаження на сервер</title>
-      <link>https://yomaxxxi.github.io/news/shvydki-instrumenty-dlya-rozrobnykiv-pryamo-v-brauzeri-bez-zavant/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/shvydki-instrumenty-dlya-rozrobnykiv-pryamo-v-brauzeri-bez-zavant/</guid>
-      <pubDate>Tue, 01 Dec 2026 07:49:37 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Сучасні розробники щодня стикаються з рутинними завданнями: конвертацією даних, валідацією схем, роботою з форматами чи декодуванням токенів. Найчастіше для цього доводиться використовувати випадкові сторонні сайти в мережі, що створює потенційні ризики безпеки та витоку конфіденційної інформації. Проєкт вирішує цю проблему за допомогою унікального підходу, де вся обробка даних виконується виключно на стороні клієнта у вкладці браузера, гарантуючи повну конфіденційність без передачі інформації на зовнішні сервери.</description>
     </item>
   </channel>
 </rss>

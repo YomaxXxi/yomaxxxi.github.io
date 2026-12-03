@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 31870,
+      "slug": "rekordnyy-naplyv-u-lystopadi-na-steam-vyyshlo-ponad-11-tysyach-ih",
+      "title": "Рекордний наплив: у листопаді на Steam вийшло понад 11 тисяч ігор",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-03T15:03:32Z",
+      "date_formatted": "3 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/f/0/336814/f0b573f89c382f3068979563ac540e99.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Штучний інтелект зробив створення ігор доступнішим, але ринок магазину Valve зіткнувся з безпрецедентним захаращенням низькоякісними релізами.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 31843,
       "slug": "yak-zrobyty-yakisnyy-skan-dokumenta-bez-storonnikh-zastosunkiv",
       "title": "Як зробити якісний скан документа без сторонніх застосунків",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Інсайдерські звіти вказують на прискорений графік виходу наступного покоління кремнію від Apple.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Популярний месенджер робить крок до екосистеми соціальних мереж, додаючи рекомендації та ШІ-інструменти.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://cdn.ain.ua/ua/articles/2026-11-27/ljKnO3RHjY9CJ2HHtOoFCmCiqDag9jW4v4iqQ0nJ.webp",
       "image_caption": "Матеріали AIN.ua / Офіційний реліз",
       "summary": "За тиждень та власним коштом команда розробників запустила сервіс, який допомагає водіям і пасажирам із Києва знаходити попутників зі схожими маршрутами.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28347,
-      "slug": "aleksey-fatyeyev-vydalyv-linux-zarady-24-kb-asemblernoho-seredovy",
-      "title": "Алексей Фатєєв видалив Linux заради 24 КБ асемблерного середовища",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-28T10:28:44Z",
-      "date_formatted": "28 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.mos.cms.futurecdn.net/Hq9boHAew6Tq3qR8Vsnd6c-1920-80.jpg",
-      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
-      "summary": "Розробник створив унікальну асемблерну систему для запуску мовних моделей, яка завантажується за мить і працює швидше за звичні ОС.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
