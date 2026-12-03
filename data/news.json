@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 31599,
+      "slug": "2026-rik-doviv-windows-ne-mozhe-buty-povnotsinnym-xbox",
+      "title": "2026 рік довів: Windows не може бути повноцінним Xbox",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-03T10:34:50Z",
+      "date_formatted": "3 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/verge-ally-x20-sean-hollister-1-7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Спроби Microsoft об'єднати ПК та консольну екосистему стикаються з новими суворими реаліями ринку.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 31564,
       "slug": "nikon-z70-novyy-flahman-sered-aps-c-kamer-iz-sensorom-na-41-mp-ta",
       "title": "Nikon Z70: новий флагман серед APS-C камер із сенсором на 41 Мп та підтримкою 8K",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Компанія Nikon офіційно представила беззеркальну камеру Z70 формату DX, яка очолює лінійку APS-C пристроїв та пропонує безкомпромісні можливості для професійних фотографів і відеографів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "В інструментарії розробників і звукорежисерів, які віддають перевагу роботі в командному рядку, з'явився цікавий новий проєкт. Утиліта asak створена спеціально для того, щоб зробити запис і відтворення звуку повністю керованими з клавіатури без необхідності тягнутися до миші.",
       "reading_time": "3 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/chaosprint/asak",
       "github_repo": "chaosprint/asak"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/50/25/30/57/derived/e924f7ab70552dc33db7e3f994d16fe2.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Засновник Telegram Павло Дуров зробив тривожну заяву про те, що власники iPhone зі старими версіями операційної системи стикаються з масовими атаками.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28242,
-      "slug": "galaxy-s27-ultra-insaydy-pro-nichnu-zyomku-ta-kamery",
-      "title": "Galaxy S27 Ultra: інсайди про нічну зйомку та камери",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-28T05:48:53Z",
-      "date_formatted": "28 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-s27-ultra-main-camera-details/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Нові витоки розкривають деталі майбутнього флагмана Samsung, роблячи головний акцент на покращенні фотоможливостей.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:32:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:34:50 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026 рік довів: Windows не може бути повноцінним Xbox</title>
+      <link>https://yomaxxxi.github.io/news/2026-rik-doviv-windows-ne-mozhe-buty-povnotsinnym-xbox/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/2026-rik-doviv-windows-ne-mozhe-buty-povnotsinnym-xbox/</guid>
+      <pubDate>Thu, 03 Dec 2026 10:34:50 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Спроби Microsoft об&#x27;єднати ПК та консольну екосистему стикаються з новими суворими реаліями ринку.</description>
+    </item>
     <item>
       <title>Nikon Z70: новий флагман серед APS-C камер із сенсором на 41 Мп та підтримкою 8K</title>
       <link>https://yomaxxxi.github.io/news/nikon-z70-novyy-flahman-sered-aps-c-kamer-iz-sensorom-na-41-mp-ta/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 14:50:57 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Перетворити довгі робочі розмови на чисті структуровані конспекти раніше вимагало дорогих платних підписок та сторонніх ботів-непрохачів на мітингах, які дратують клієнтів. Yogurt повністю замінює Granola, роблячи всю магію прямо на вашому девайсі без передачі даних у хмару.</description>
-    </item>
-    <item>
-      <title>Apple Music Replay ’26: оновлений хайлайт-ріл та перегляд історії за весь час</title>
-      <link>https://yomaxxxi.github.io/news/apple-music-replay-26-onovlenyy-khaylayt-ril-ta-perehlyad-istoriy/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-music-replay-26-onovlenyy-khaylayt-ril-ta-perehlyad-istoriy/</guid>
-      <pubDate>Mon, 30 Nov 2026 13:51:18 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Сервіс Apple Music презентував масштабне оновлення Replay ’26, яке принесло перероблений дизайн підсумків року та нову функцію Replay All Time для аналізу музичних вподобань за весь час.</description>
     </item>
   </channel>
 </rss>
