@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 31531,
+      "slug": "asak-novyy-krosplatformennyy-audioinstrument-dlya-terminala-na-ru",
+      "title": "Asak: новий кросплатформенный аудіоінструмент для термінала на Rust",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-03T07:34:35Z",
+      "date_formatted": "3 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/a3b30e390560ffc9e437674c0acf4832183b00d5b270eebd0827c82b1d67530a/chaosprint/asak",
+      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
+      "summary": "В інструментарії розробників і звукорежисерів, які віддають перевагу роботі в командному рядку, з'явився цікавий новий проєкт. Утиліта asak створена спеціально для того, щоб зробити запис і відтворення звуку повністю керованими з клавіатури без необхідності тягнутися до миші.",
+      "reading_time": "3 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/chaosprint/asak",
+      "github_repo": "chaosprint/asak"
+    },
+    {
       "id": 31516,
       "slug": "google-anonsuvala-gemini-4-live-ta-gemini-4-live-translate",
       "title": "Google анонсувала Gemini 4 Live та Gemini 4 Live Translate",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія випускає нове покоління штучного інтелекту, яке робить розмови в реальному часі та синхронний переклад миттєвими завдяки рекордній швидкості відповіді.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Захистити свої дані під час роботи зі штучним інтелектом тепер можна без складного налаштування термінала. Hob повністю замінює хмарний ChatGPT, запускаючи відкриті моделі прямо на вашому комп'ютері без відправки будь-якої інформації у сторонні хмари.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/FrigadeHQ/hob",
       "github_repo": "FrigadeHQ/hob"
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/storytold/craft-anything",
       "github_repo": "storytold/craft-anything"
-    },
-    {
-      "id": 28030,
-      "slug": "keychron-g6-he-potentsiynyy-vbyvtsya-logitech-chy-cherhovyy-kompr",
-      "title": "Keychron G6 HE: потенційний вбивця Logitech чи черговий компроміс?",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-11-27T15:50:58Z",
-      "date_formatted": "27 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268886_Keychron_G6_HE_gaming_mouse_ADiBenedetto_0008.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "image_caption": "Матеріали The Verge / Офіційний реліз",
-      "summary": "Компанія Keychron випустила нову геймерську мишу Keychron G6 HE, яка використовує магнітні перемикачі, подібні до технології у мишах Logitech Superstrike, але з однією помітною проблемою в ергономіці кліків.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
