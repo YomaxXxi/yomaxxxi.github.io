@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:34:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:45:52 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Telegram представив алгоритмічну стрічку «Для вас» та нові функції</title>
+      <link>https://yomaxxxi.github.io/news/telegram-predstavyv-alhorytmichnu-strichku-dlya-vas-ta-novi-funkt/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/telegram-predstavyv-alhorytmichnu-strichku-dlya-vas-ta-novi-funkt/</guid>
+      <pubDate>Thu, 03 Dec 2026 11:45:52 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Популярний месенджер робить крок до екосистеми соціальних мереж, додаючи рекомендації та ШІ-інструменти.</description>
+    </item>
     <item>
       <title>2026 рік довів: Windows не може бути повноцінним Xbox</title>
       <link>https://yomaxxxi.github.io/news/2026-rik-doviv-windows-ne-mozhe-buty-povnotsinnym-xbox/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 04:58:18 +0000</pubDate>
       <category>Техніка</category>
       <description>Користувачі iPhone та iPad зіткнулися з масовими збоями в роботі популярного застосунку для двофакторної автентифікації.</description>
-    </item>
-    <item>
-      <title>Мікро-ШІ дня: Yogurt — приватні нотатки із зустрічей без ботів у Zoom</title>
-      <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-yogurt-pryvatni-notatky-iz-zustrichey-bez-botiv-u-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mikro-shi-dnya-yogurt-pryvatni-notatky-iz-zustrichey-bez-botiv-u-/</guid>
-      <pubDate>Mon, 30 Nov 2026 14:50:57 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Перетворити довгі робочі розмови на чисті структуровані конспекти раніше вимагало дорогих платних підписок та сторонніх ботів-непрохачів на мітингах, які дратують клієнтів. Yogurt повністю замінює Granola, роблячи всю магію прямо на вашому девайсі без передачі даних у хмару.</description>
     </item>
   </channel>
 </rss>
