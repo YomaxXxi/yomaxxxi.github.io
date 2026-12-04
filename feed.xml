@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:03:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:19:44 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ace PQC Toolkit: міграція на постквантову криптографію</title>
+      <link>https://yomaxxxi.github.io/news/ace-pqc-toolkit-mihratsiya-na-postkvantovu-kryptohrafiyu/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ace-pqc-toolkit-mihratsiya-na-postkvantovu-kryptohrafiyu/</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:44 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Команда безпеки Chrome оголосила, що з 15 березня 2027 року браузер остаточно припинить довіряти сертифікатам центру сертифікації на базі алгоритму ECDSA P-256. Це серйозний дзвінок для всіх адміністраторів вебсайтів та інфраструктури: настав час масово переводити сервери на гібридний обмін ключами X25519MLKEM768 та готуватися до постквантової автентифікації через дерева Меркла.</description>
+    </item>
     <item>
       <title>Рекордний наплив: у листопаді на Steam вийшло понад 11 тисяч ігор</title>
       <link>https://yomaxxxi.github.io/news/rekordnyy-naplyv-u-lystopadi-na-steam-vyyshlo-ponad-11-tysyach-ih/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 09:53:54 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія NVIDIA розробила спеціалізовану обчислювальну систему Kyber Galaxy, призначену для роботи безпосередньо у космічних дата-центрах.</description>
-    </item>
-    <item>
-      <title>Apple проти OpenAI: новий виток гучного скандалу</title>
-      <link>https://yomaxxxi.github.io/news/apple-proty-openai-novyy-vytok-huchnoho-skandalu/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-proty-openai-novyy-vytok-huchnoho-skandalu/</guid>
-      <pubDate>Tue, 01 Dec 2026 08:49:46 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Корпорація Apple заявила у федеральному суді США, що ідентифікувала щонайменше 481 комерційну таємницю, які були незаконно привласнені. У Купертіно назвали цю цифру лише «верхівкою айсберга» у масштабній справі про переманювання ключових інженерів.</description>
     </item>
   </channel>
 </rss>

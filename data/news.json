@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32510,
+      "slug": "ace-pqc-toolkit-mihratsiya-na-postkvantovu-kryptohrafiyu",
+      "title": "Ace PQC Toolkit: міграція на постквантову криптографію",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-04T17:19:44Z",
+      "date_formatted": "4 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/099ce43cbd9a9b9eec23148efb62da312d19cfc1fa265c1a54fe4813bd842e39/acechain-io/ace-pqc-toolkit",
+      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
+      "summary": "Команда безпеки Chrome оголосила, що з 15 березня 2027 року браузер остаточно припинить довіряти сертифікатам центру сертифікації на базі алгоритму ECDSA P-256. Це серйозний дзвінок для всіх адміністраторів вебсайтів та інфраструктури: настав час масово переводити сервери на гібридний обмін ключами X25519MLKEM768 та готуватися до постквантової автентифікації через дерева Меркла.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/acechain-io/ace-pqc-toolkit",
+      "github_repo": "acechain-io/ace-pqc-toolkit"
+    },
+    {
       "id": 31870,
       "slug": "rekordnyy-naplyv-u-lystopadi-na-steam-vyyshlo-ponad-11-tysyach-ih",
       "title": "Рекордний наплив: у листопаді на Steam вийшло понад 11 тисяч ігор",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Штучний інтелект зробив створення ігор доступнішим, але ринок магазину Valve зіткнувся з безпрецедентним захаращенням низькоякісними релізами.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Популярний виробник мобільних геймпадів нарешті прислухався до фанатів Sony та випустив модель із симетричним розташуванням елементів керування, схожим на геймпади DualShock та DualSense.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/IPhone_6s_-_display_-_3D_Touch_sensor-7633.jpg",
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "У золоту епоху інженерних експериментів Apple подарувала нам магію, яку ми досі згадуємо з сумом. 3D Touch дозволяв екрану відчувати, наскільки сильно ви на нього тиснете, відкриваючи абсолютно новий шар взаємодії.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28368,
-      "slug": "novyy-ukrayinskyy-servis-zbih-yak-chetvero-rozrobnykiv-stvoryly-p",
-      "title": "Новий український сервіс «Збіг»: як четверо розробників створили платформу для пошуку попутників",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-28T11:48:14Z",
-      "date_formatted": "28 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.ain.ua/ua/articles/2026-11-27/ljKnO3RHjY9CJ2HHtOoFCmCiqDag9jW4v4iqQ0nJ.webp",
-      "image_caption": "Матеріали AIN.ua / Офіційний реліз",
-      "summary": "За тиждень та власним коштом команда розробників запустила сервіс, який допомагає водіям і пасажирам із Києва знаходити попутників зі схожими маршрутами.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
