@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:19:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:20:00 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: bitcoin/bitcoin — Еталонна реалізація ноди та гаманця першої криптовалюти світу</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-bitcoinbitcoin-etalonna-realizatsiya-nody-ta-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-bitcoinbitcoin-etalonna-realizatsiya-nody-ta-/</guid>
+      <pubDate>Fri, 04 Dec 2026 17:20:00 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Bitcoin Core — це офіційний клієнт та базовий інтеграційний стек мережі Bitcoin. Проєкт закриває потребу уповноваженої валідації транзакцій без довіри третім сторонам.</description>
+    </item>
     <item>
       <title>Ace PQC Toolkit: міграція на постквантову криптографію</title>
       <link>https://yomaxxxi.github.io/news/ace-pqc-toolkit-mihratsiya-na-postkvantovu-kryptohrafiyu/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 11:10:44 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Apple відновлює святкову традицію та запрошує мешканців Великої Британії долучитися до створення масштабного різдвяного світлового шоу на фасаді лондонської електростанції Battersea.</description>
-    </item>
-    <item>
-      <title>NVIDIA готує прорив: представлено суперкомп&#x27;ютер Kyber Galaxy для орбіти</title>
-      <link>https://yomaxxxi.github.io/news/nvidia-hotuye-proryv-predstavleno-superkompyuter-kyber-galaxy-dly/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nvidia-hotuye-proryv-predstavleno-superkompyuter-kyber-galaxy-dly/</guid>
-      <pubDate>Tue, 01 Dec 2026 09:53:54 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія NVIDIA розробила спеціалізовану обчислювальну систему Kyber Galaxy, призначену для роботи безпосередньо у космічних дата-центрах.</description>
     </item>
   </channel>
 </rss>

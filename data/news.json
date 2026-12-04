@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32511,
+      "slug": "github-perlyna-dnya-bitcoinbitcoin-etalonna-realizatsiya-nody-ta-",
+      "title": "GitHub-перлина дня: bitcoin/bitcoin — Еталонна реалізація ноди та гаманця першої криптовалюти світу",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-04T17:20:00Z",
+      "date_formatted": "4 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Bitcoin Core — це офіційний клієнт та базовий інтеграційний стек мережі Bitcoin. Проєкт закриває потребу уповноваженої валідації транзакцій без довіри третім сторонам.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/bitcoin/bitcoin",
+      "github_repo": "bitcoin/bitcoin"
+    },
+    {
       "id": 32510,
       "slug": "ace-pqc-toolkit-mihratsiya-na-postkvantovu-kryptohrafiyu",
       "title": "Ace PQC Toolkit: міграція на постквантову криптографію",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Команда безпеки Chrome оголосила, що з 15 березня 2027 року браузер остаточно припинить довіряти сертифікатам центру сертифікації на базі алгоритму ECDSA P-256. Це серйозний дзвінок для всіх адміністраторів вебсайтів та інфраструктури: настав час масово переводити сервери на гібридний обмін ключами X25519MLKEM768 та готуватися до постквантової автентифікації через дерева Меркла.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/acechain-io/ace-pqc-toolkit",
       "github_repo": "acechain-io/ace-pqc-toolkit"
@@ -80,7 +101,7 @@
       "summary": "Інсайдерські звіти вказують на прискорений графік виходу наступного покоління кремнію від Apple.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-2560-80.jpg",
       "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
       "summary": "Скандал навколо обходу експортного контролю: у дата-центрі Шанхаю помічено новітнє обладнання NVIDIA, пов'язане з мільйонними кредитами та підозрами у шпигунстві.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28406,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-3d-touch-v-iphone",
-      "title": "Технології, які ми втратили: 3D Touch в iPhone",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-28T12:50:28Z",
-      "date_formatted": "28 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/IPhone_6s_-_display_-_3D_Touch_sensor-7633.jpg",
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "У золоту епоху інженерних експериментів Apple подарувала нам магію, яку ми досі згадуємо з сумом. 3D Touch дозволяв екрану відчувати, наскільки сильно ви на нього тиснете, відкриваючи абсолютно новий шар взаємодії.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
