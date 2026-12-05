@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32742,
+      "slug": "nezvychaynyy-keys-vlasnyk-avto-diahnostuvav-polomku-cherez-claude",
+      "title": "Незвичайний кейс: власник авто діагностував поломку через Claude за звуком",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-05T11:23:04Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png",
+      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
+      "summary": "Штучний інтелект продовжує дивувати нестандартними сценаріями використання. Один із користувачів Reddit з ніком u/poetry_in_shm зміг знайти несправність в автомобілі за допомогою аудіозапису та AI-моделі Claude.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32730,
       "slug": "storonniy-rozrobnyk-stvoryv-alternatyvu-dlss-shcho-take-apex-neur",
       "title": "Сторонній розробник створив альтернативу DLSS: що таке Apex Neural Rendering",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали XDA Developers / Офіційний реліз",
       "summary": "Незалежний розробник кинув виклик екосистемі NVIDIA, випустивши сторонній стек генерації кадрів для ПК-ігор.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Екосистема штучного інтелекту від Google демонструє небачене зростання завдяки новій моделі.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Stepback_ao3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Масштабний збій платформи Archive of Our Own (AO3) залишив мільйони читачів та авторів без улюблених історій на довгих 17 днів, спричинивши паніку та безпрецедентний пошук обхідних шляхів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28719,
-      "slug": "aparatne-zabezpechennya-za-400-000-yak-pratsyuyut-inzhenery-zaliz",
-      "title": "Апаратне забезпечення за $400 000: як працюють інженери «заліза» в епоху ШІ",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-29T10:08:06Z",
-      "date_formatted": "29 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/44/79/71/54/derived/c7d0254cc8d46ad9d72a3b9f45a40ffd.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Поки штучний інтелект активно транслює розробку програмного забезпечення, робота фахівців із фізичних компонентів стає лише складнішою та критичнішою для всієї індустрії.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

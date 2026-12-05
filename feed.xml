@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:09:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:23:04 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Незвичайний кейс: власник авто діагностував поломку через Claude за звуком</title>
+      <link>https://yomaxxxi.github.io/news/nezvychaynyy-keys-vlasnyk-avto-diahnostuvav-polomku-cherez-claude/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nezvychaynyy-keys-vlasnyk-avto-diahnostuvav-polomku-cherez-claude/</guid>
+      <pubDate>Sat, 05 Dec 2026 11:23:04 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Штучний інтелект продовжує дивувати нестандартними сценаріями використання. Один із користувачів Reddit з ніком u/poetry_in_shm зміг знайти несправність в автомобілі за допомогою аудіозапису та AI-моделі Claude.</description>
+    </item>
     <item>
       <title>Сторонній розробник створив альтернативу DLSS: що таке Apex Neural Rendering</title>
       <link>https://yomaxxxi.github.io/news/storonniy-rozrobnyk-stvoryv-alternatyvu-dlss-shcho-take-apex-neur/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 07:22:31 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Корпорація Amazon презентувала Ergo — свою дебютну модель із відкритими вагами, створену спеціально для бізнесу та складних багаторівневих завдань.</description>
-    </item>
-    <item>
-      <title>Штучний код проти корпорацій: як ентузіаст вайбкодив PC-порт GTA 6 за допомогою Claude Code</title>
-      <link>https://yomaxxxi.github.io/news/shtuchnyy-kod-proty-korporatsiy-yak-entuziast-vaybkodyv-pc-port-g/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/shtuchnyy-kod-proty-korporatsiy-yak-entuziast-vaybkodyv-pc-port-g/</guid>
-      <pubDate>Wed, 02 Dec 2026 06:15:41 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Неочікувана драма розгорнулася навколо створення неофіційного порту гри для Windows завдяки ШІ-агентам.</description>
     </item>
   </channel>
 </rss>
