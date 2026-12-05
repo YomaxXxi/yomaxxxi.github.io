@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:50:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:46:58 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta анонсувала підтримку сторонніх групових чатів у WhatsApp для європейських користувачів</title>
+      <link>https://yomaxxxi.github.io/news/meta-anonsuvala-pidtrymku-storonnikh-hrupovykh-chativ-u-whatsapp-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/meta-anonsuvala-pidtrymku-storonnikh-hrupovykh-chativ-u-whatsapp-/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:46:58 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Meta зробила новий крок у виконанні вимог європейського закону про цифрові ринки DMA, розширивши можливості інтероперабельності у месенджері WhatsApp.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Висувні селфі-камери</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vysuvni-selfi-kamery/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 09:30:38 +0000</pubDate>
       <category>Геймінг</category>
       <description>Корпорація Microsoft активно веде переговори про продаж французької студії Arkane Lyon невідомому покупцеві, через що реліз амбітного екшену довелося суттєво зрушити у часі.</description>
-    </item>
-    <item>
-      <title>У Viber з’явилася можливість виставляти рахунки та приймати оплату прямо в чатах</title>
-      <link>https://yomaxxxi.github.io/news/u-viber-zyavylasya-mozhlyvist-vystavlyaty-rakhunky-ta-pryymaty-op/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/u-viber-zyavylasya-mozhlyvist-vystavlyaty-rakhunky-ta-pryymaty-op/</guid>
-      <pubDate>Wed, 02 Dec 2026 08:25:56 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Українські підприємці тепер можуть суттєво спростити розрахунки з клієнтами безпосередньо в месенджері.</description>
     </item>
   </channel>
 </rss>

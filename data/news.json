@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32806,
+      "slug": "meta-anonsuvala-pidtrymku-storonnikh-hrupovykh-chativ-u-whatsapp-",
+      "title": "Meta анонсувала підтримку сторонніх групових чатів у WhatsApp для європейських користувачів",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-05T13:46:58Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-third-party-group-chats-europe/-952x498w6/gsmarena_001.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Компанія Meta зробила новий крок у виконанні вимог європейського закону про цифрові ринки DMA, розширивши можливості інтероперабельності у месенджері WhatsApp.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32787,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-vysuvni-selfi-kamery",
       "title": "Технології, які ми втратили: Висувні селфі-камери",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "Пам'ятаєте той момент, коли смартфон нарешті став монолітною поверхнею для перегляду контенту? Висувні фронталки у OnePlus 7 Pro чи Xiaomi Mi 9T подарували нам справжній повноцінний екран без огидних отворів чи крапель. Магія механіки вражала щодня.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Штучний інтелект продовжує дивувати нестандартними сценаріями використання. Один із користувачів Reddit з ніком u/poetry_in_shm зміг знайти несправність в автомобілі за допомогою аудіозапису та AI-моделі Claude.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/5/9/336377/597b1e5b54fbff7d9ded7d04db7e05f3.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Компанія Apple зіткнулася з серйозними труднощами на переговорах із ключовими постачальниками на тлі глобального подорожчання пам'яті.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28785,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-fizychni-qwerty-klaviatury-u-smartf",
-      "title": "Технології, які ми втратили: Фізичні QWERTY-клавіатури у смартфонах",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-29T12:50:28Z",
-      "date_formatted": "29 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/HTC_Desire_Z_-_Front_%28Open%29.jpg",
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "Пам'ятаєте той незрівнянний звук та відчуття клацання справжніх кнопок на Nokia N900 чи HTC Desire Z? Це була золота доба мобільної інженерії, коли листування, написання пошти чи навіть кодинг на ходу відбувалися наосліп. Палець безпомилково знаходив кожну опуклу клавішу.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
