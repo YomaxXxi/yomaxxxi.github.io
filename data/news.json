@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32787,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-vysuvni-selfi-kamery",
+      "title": "Технології, які ми втратили: Висувні селфі-камери",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-05T12:50:27Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/OnePlus_7_Pro.jpg",
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Пам'ятаєте той момент, коли смартфон нарешті став монолітною поверхнею для перегляду контенту? Висувні фронталки у OnePlus 7 Pro чи Xiaomi Mi 9T подарували нам справжній повноцінний екран без огидних отворів чи крапель. Магія механіки вражала щодня.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32780,
       "slug": "claris-intehruye-ahenty-shtuchnoho-intelektu-v-platformu-filemake",
       "title": "Claris інтегрує агенти штучного інтелекту в платформу FileMaker",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Компанія Claris анонсувала випуск Agentic Development Kit для FileMaker, що дозволяє розробникам підключати передові інструменти ШІ безпосередньо до робочих процесів платформи.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Незалежний розробник кинув виклик екосистемі NVIDIA, випустивши сторонній стек генерації кадрів для ПК-ігор.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/HTC_Desire_Z_-_Front_%28Open%29.jpg",
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "Пам'ятаєте той незрівнянний звук та відчуття клацання справжніх кнопок на Nokia N900 чи HTC Desire Z? Це була золота доба мобільної інженерії, коли листування, написання пошти чи навіть кодинг на ходу відбувалися наосліп. Палець безпомилково знаходив кожну опуклу клавішу.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28771,
-      "slug": "tsyfrovyy-durnyk-chy-henialna-fishka-chomu-vbudovanyy-instagram-u",
-      "title": "Цифровий дурник чи геніальна фішка: чому вбудований Instagram у GTA VI затягує не на жарт",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-11-29T12:25:04Z",
-      "date_formatted": "29 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "image_caption": "Матеріали The Verge / Офіційний реліз",
-      "summary": "Віртуальний діджитал-світ GTA VI отримав власний клон соціальної мережі Snapmatic, який пропонує неймовірно деталізовану сатиру на сучасні платформи.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

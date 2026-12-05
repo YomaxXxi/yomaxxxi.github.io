@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:26:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:50:27 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Висувні селфі-камери</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vysuvni-selfi-kamery/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vysuvni-selfi-kamery/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:50:27 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Пам&#x27;ятаєте той момент, коли смартфон нарешті став монолітною поверхнею для перегляду контенту? Висувні фронталки у OnePlus 7 Pro чи Xiaomi Mi 9T подарували нам справжній повноцінний екран без огидних отворів чи крапель. Магія механіки вражала щодня.</description>
+    </item>
     <item>
       <title>Claris інтегрує агенти штучного інтелекту в платформу FileMaker</title>
       <link>https://yomaxxxi.github.io/news/claris-intehruye-ahenty-shtuchnoho-intelektu-v-platformu-filemake/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 08:25:56 +0000</pubDate>
       <category>Техніка</category>
       <description>Українські підприємці тепер можуть суттєво спростити розрахунки з клієнтами безпосередньо в месенджері.</description>
-    </item>
-    <item>
-      <title>Troupekit: новий фреймворк на Rust для LLM-агентів із підтримкою відновлення після збоїв</title>
-      <link>https://yomaxxxi.github.io/news/troupekit-novyy-freymvork-na-rust-dlya-llm-ahentiv-iz-pidtrymkoyu/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/troupekit-novyy-freymvork-na-rust-dlya-llm-ahentiv-iz-pidtrymkoyu/</guid>
-      <pubDate>Wed, 02 Dec 2026 08:04:35 +0000</pubDate>
-      <category>Open Source</category>
-      <description>У світі розробки інтелектуальних систем тривалий час домінував Python, проте екосистема мови Rust стрімко розширює свої позиції у сфері ШІ. Поява відкритих інструментів для створення автономних агентів без важких сторонніх рунтайтів відкриває нові можливості для інженерів, які прагнуть максимальної продуктивності, надійності та безпеки пам&#x27;яті у своїх продакшн-системах.</description>
     </item>
   </channel>
 </rss>
