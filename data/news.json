@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32725,
+      "slug": "github-perlyna-dnya-unslothaiunsloth-desktopnyy-rushiy-dlya-lokal",
+      "title": "GitHub-перлина дня: unslothai/unsloth — Десктопний рушій для локального запуску та тренування LLM, що замінює дорогі хмарні платформи та складні CLI-інструменти",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-05T09:50:01Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Розробники та дослідники постійно стикаються з болем налаштування середовищ для запуску локальних моделей: залежності CUDA, складнощі з обгортками для Python та відсутність якісного GUI. Проєкт закриває цю потребу раз і назавжди.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/unslothai/unsloth",
+      "github_repo": "unslothai/unsloth"
+    },
+    {
       "id": 32664,
       "slug": "gemini-4-neon-bye-rekordy-sundar-pichayi-zvituye-pro-istorychnyy-",
       "title": "Gemini 4 Neon б'є рекорди: Сундар Пічаї звітує про історичний пік використання",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
       "summary": "Екосистема штучного інтелекту від Google демонструє небачене зростання завдяки новій моделі.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Розробники часто стикаються з рутинною проблемою під час роботи з вебверсіями моделей: потрібно вручну збирати потрібні файли, виключати зайві директорії на кшталт node_modules, архівувати проєкт та завантажувати його. Процес зворотного перенесення змін від штучного інтелекту ще болючіший, адже доводиться вручну оновлювати кожен файл, ризикуючи затерти власні правки, зроблені паралельно. Новий інструмент вирішує цей біль у два боки без використання платних підписок чи API-ключів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/akadeepesh/contextzip",
       "github_repo": "akadeepesh/contextzip"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/11/realme-17-ultra-specs-design/-952x498w6/gsmarena_001.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Бренд готує до релізу свій перший Ultra-смартфон у номерній серії, який вражає потужним залізом та незвичними геймерськими фішками.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28694,
-      "slug": "ios-27-yak-vymknuty-avtomatychni-subtytry-v-systemi",
-      "title": "iOS 27: як вимкнути автоматичні субтитри в системі",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-29T07:48:15Z",
-      "date_formatted": "29 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.engadget.com/img/gallery/ios-27-has-automatic-subtitles-but-you-can-simply-turn-them-off/l-intro-1794833473.jpg",
-      "image_caption": "Матеріали Engadget / Офіційний реліз",
-      "summary": "Оновлення iOS 27 додає корисну, але іноді набридливу функцію автоматичної генерації субтитрів до відео. Система самостійно виводить текст у випадках, коли вимкнено звук, під час перемотування назад або якщо мова відео не збігається з налаштуваннями iPhone.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

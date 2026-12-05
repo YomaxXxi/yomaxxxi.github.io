@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:01:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:50:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: unslothai/unsloth — Десктопний рушій для локального запуску та тренування LLM, що замінює дорогі хмарні платформи та складні CLI-інструменти</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-unslothaiunsloth-desktopnyy-rushiy-dlya-lokal/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-unslothaiunsloth-desktopnyy-rushiy-dlya-lokal/</guid>
+      <pubDate>Sat, 05 Dec 2026 09:50:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Розробники та дослідники постійно стикаються з болем налаштування середовищ для запуску локальних моделей: залежності CUDA, складнощі з обгортками для Python та відсутність якісного GUI. Проєкт закриває цю потребу раз і назавжди.</description>
+    </item>
     <item>
       <title>Gemini 4 Neon б&#x27;є рекорди: Сундар Пічаї звітує про історичний пік використання</title>
       <link>https://yomaxxxi.github.io/news/gemini-4-neon-bye-rekordy-sundar-pichayi-zvituye-pro-istorychnyy-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 04:21:53 +0000</pubDate>
       <category>Техніка</category>
       <description>Дослідження показують, що популярні гаджети для моніторингу сну набагато надійніші, ніж прийнято вважати, хоча й мають свої обмеження.</description>
-    </item>
-    <item>
-      <title>Google випустила термінове виправлення для Google Authenticator на iOS</title>
-      <link>https://yomaxxxi.github.io/news/google-vypustyla-terminove-vypravlennya-dlya-google-authenticator/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-vypustyla-terminove-vypravlennya-dlya-google-authenticator/</guid>
-      <pubDate>Tue, 01 Dec 2026 14:49:10 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія оперативно усунула критичний збій, який блокував доступ користувачів до важливих онлайн-сервісів через неможливість запустити застосунок.</description>
     </item>
   </channel>
 </rss>
