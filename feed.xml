@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:52:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:36:54 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>contextzip: пакування кодової бази для безкоштовних чатів зі штучним інтелектом</title>
+      <link>https://yomaxxxi.github.io/news/contextzip-pakuvannya-kodovoyi-bazy-dlya-bezkoshtovnykh-chativ-zi/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/contextzip-pakuvannya-kodovoyi-bazy-dlya-bezkoshtovnykh-chativ-zi/</guid>
+      <pubDate>Sat, 05 Dec 2026 07:36:54 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Розробники часто стикаються з рутинною проблемою під час роботи з вебверсіями моделей: потрібно вручну збирати потрібні файли, виключати зайві директорії на кшталт node_modules, архівувати проєкт та завантажувати його. Процес зворотного перенесення змін від штучного інтелекту ще болючіший, адже доводиться вручну оновлювати кожен файл, ризикуючи затерти власні правки, зроблені паралельно. Новий інструмент вирішує цей біль у два боки без використання платних підписок чи API-ключів.</description>
+    </item>
     <item>
       <title>Успіх Apple TV: стримінг отримав 15 номінацій на Critics Choice Awards</title>
       <link>https://yomaxxxi.github.io/news/uspikh-apple-tv-stryminh-otrymav-15-nominatsiy-na-critics-choice-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 13:41:07 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Insta360 представила нову флагманську екшн-камеру Ace Pro 3, яка отримала серйозні апаратні оновлення для зйомки як динамічного відео, так і високоякісних фото.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Знімні акумулятори</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-znimni-akumulyatory/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-znimni-akumulyatory/</guid>
-      <pubDate>Tue, 01 Dec 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>У золоту епоху мобільних технологій ми мали абсолютну свободу: ніяких павербанків, важких дротів та пошуків розетки в місті. У кишені куртки просто лежала запасна тонка батарейка вагою всього 40 грамів. Телефон розрядився в нуль? Десять секунд — і у вас знову стовідсотковий заряд без очікування біля розетки.</description>
     </item>
   </channel>
 </rss>
