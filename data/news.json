@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32664,
+      "slug": "gemini-4-neon-bye-rekordy-sundar-pichayi-zvituye-pro-istorychnyy-",
+      "title": "Gemini 4 Neon б'є рекорди: Сундар Пічаї звітує про історичний пік використання",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-05T09:01:46Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/gemini-4-neon-cover.webp",
+      "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
+      "summary": "Екосистема штучного інтелекту від Google демонструє небачене зростання завдяки новій моделі.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32705,
       "slug": "oppo-find-x10-otrymaye-novyy-kolir-u-velykiy-brytaniyi",
       "title": "Oppo Find X10 отримає новий колір у Великій Британії",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Флагманський смартфон Oppo Find X10 невдовзі з'явиться на британському ринку у свіжому стильному виконанні Olive Green. Реліз запланований вже на наступний тиждень, 10 грудня.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Сервіс продовжує завойовувати визнання кінокритиків, а головною рушійною силою цього сезону стали комедійні проєкти.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 28695,
-      "slug": "show-hn-dnote-spilna-pamyat-mizh-vamy-ta-shtuchnym-intelektom",
-      "title": "Show HN: Dnote – спільна пам'ять між вами та штучним інтелектом",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-11-29T07:34:21Z",
-      "date_formatted": "29 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://repository-images.githubusercontent.com/86756976/ab885280-4699-11ea-95fa-33d903271fad",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Сучасні розробники все частіше залучають автономних агентів до написання коду, проте комунікація з ними часто страждає від відсутності єдиного контексту. Інструменти штучного інтелекту забувають попередні домовленості, а розробникам доводиться щоразу пояснювати одні й ті самі проєктні нюанси, архітектурні патерни чи специфічні вимоги до проєкту. Проєкт Dnote пропонує радикально переосмислити цей процес, створюючи єдиний шар спільної пам'яті для людини та її цифрових асистентів.",
-      "reading_time": "3 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/dnote/dnote",
-      "github_repo": "dnote/dnote"
     }
   ]
 }

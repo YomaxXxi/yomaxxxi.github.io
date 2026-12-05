@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:54:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:01:46 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gemini 4 Neon б&#x27;є рекорди: Сундар Пічаї звітує про історичний пік використання</title>
+      <link>https://yomaxxxi.github.io/news/gemini-4-neon-bye-rekordy-sundar-pichayi-zvituye-pro-istorychnyy-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/gemini-4-neon-bye-rekordy-sundar-pichayi-zvituye-pro-istorychnyy-/</guid>
+      <pubDate>Sat, 05 Dec 2026 09:01:46 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Екосистема штучного інтелекту від Google демонструє небачене зростання завдяки новій моделі.</description>
+    </item>
     <item>
       <title>Oppo Find X10 отримає новий колір у Великій Британії</title>
       <link>https://yomaxxxi.github.io/news/oppo-find-x10-otrymaye-novyy-kolir-u-velykiy-brytaniyi/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 14:49:10 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія оперативно усунула критичний збій, який блокував доступ користувачів до важливих онлайн-сервісів через неможливість запустити застосунок.</description>
-    </item>
-    <item>
-      <title>Як швидко перенести вкладки з телефону на ноутбук</title>
-      <link>https://yomaxxxi.github.io/news/yak-shvydko-perenesty-vkladky-z-telefonu-na-noutbuk/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-shvydko-perenesty-vkladky-z-telefonu-na-noutbuk/</guid>
-      <pubDate>Tue, 01 Dec 2026 14:23:00 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Часто буває потрібно відкрити цікаву статтю чи документ з телефону на великому екрані комп&#x27;ютера. Розповідаємо, як зробити це за одну хвилину без зайвих розширень та складних налаштувань за допомогою вбудованого функціоналу браузерів та Telegram.</description>
     </item>
   </channel>
 </rss>
