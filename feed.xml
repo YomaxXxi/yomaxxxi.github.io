@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:23:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:26:36 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claris інтегрує агенти штучного інтелекту в платформу FileMaker</title>
+      <link>https://yomaxxxi.github.io/news/claris-intehruye-ahenty-shtuchnoho-intelektu-v-platformu-filemake/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/claris-intehruye-ahenty-shtuchnoho-intelektu-v-platformu-filemake/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:26:36 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Компанія Claris анонсувала випуск Agentic Development Kit для FileMaker, що дозволяє розробникам підключати передові інструменти ШІ безпосередньо до робочих процесів платформи.</description>
+    </item>
     <item>
       <title>Незвичайний кейс: власник авто діагностував поломку через Claude за звуком</title>
       <link>https://yomaxxxi.github.io/news/nezvychaynyy-keys-vlasnyk-avto-diahnostuvav-polomku-cherez-claude/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 08:04:35 +0000</pubDate>
       <category>Open Source</category>
       <description>У світі розробки інтелектуальних систем тривалий час домінував Python, проте екосистема мови Rust стрімко розширює свої позиції у сфері ШІ. Поява відкритих інструментів для створення автономних агентів без важких сторонніх рунтайтів відкриває нові можливості для інженерів, які прагнуть максимальної продуктивності, надійності та безпеки пам&#x27;яті у своїх продакшн-системах.</description>
-    </item>
-    <item>
-      <title>Amazon представила свою першу ШІ-модель із відкритими вагами, яка має захистити корпоративні дані</title>
-      <link>https://yomaxxxi.github.io/news/amazon-predstavyla-svoyu-pershu-shi-model-iz-vidkrytymy-vahamy-ya/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/amazon-predstavyla-svoyu-pershu-shi-model-iz-vidkrytymy-vahamy-ya/</guid>
-      <pubDate>Wed, 02 Dec 2026 07:22:31 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Корпорація Amazon презентувала Ergo — свою дебютну модель із відкритими вагами, створену спеціально для бізнесу та складних багаторівневих завдань.</description>
     </item>
   </channel>
 </rss>
