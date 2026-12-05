@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32834,
+      "slug": "yak-vymknuty-fonovu-heolokatsiyu-i-vryatuvaty-batareyu-smartfona",
+      "title": "Як вимкнути фонову геолокацію і врятувати батарею смартфона",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-05T14:23:02Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
+      "summary": "Багато додатків тримають GPS увімкненим постійно, навіть коли ви ними не користуєтеся. Через це телефон швидко розряджається. Цей гайд допоможе знайти такі програми, обмежити доступ до геоданих і суттєво подовжити час роботи від одного заряду.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32806,
       "slug": "meta-anonsuvala-pidtrymku-storonnikh-hrupovykh-chativ-u-whatsapp-",
       "title": "Meta анонсувала підтримку сторонніх групових чатів у WhatsApp для європейських користувачів",
@@ -1233,27 +1254,6 @@
       "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/using-syncthing-to-share-files-between-windows-mac-android.jpg",
       "image_caption": "Матеріали XDA Developers / Офіційний реліз",
       "summary": "Відмова від традиційних хмарних сховищ заради повної приватності та локального контролю над файлами стає все популярнішою серед користувачів, які втомилися від лімітів та регулярних підписок.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28802,
-      "slug": "lantsyuzhok-postachannya-pid-udarom-samsung-vidmovylasya-znyzhuva",
-      "title": "Ланцюжок постачання під ударом: Samsung відмовилася знижувати ціни для Apple",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-29T13:41:28Z",
-      "date_formatted": "29 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/5/9/336377/597b1e5b54fbff7d9ded7d04db7e05f3.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Компанія Apple зіткнулася з серйозними труднощами на переговорах із ключовими постачальниками на тлі глобального подорожчання пам'яті.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

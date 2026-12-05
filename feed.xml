@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:46:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:23:02 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Як вимкнути фонову геолокацію і врятувати батарею смартфона</title>
+      <link>https://yomaxxxi.github.io/news/yak-vymknuty-fonovu-heolokatsiyu-i-vryatuvaty-batareyu-smartfona/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-vymknuty-fonovu-heolokatsiyu-i-vryatuvaty-batareyu-smartfona/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:23:02 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Багато додатків тримають GPS увімкненим постійно, навіть коли ви ними не користуєтеся. Через це телефон швидко розряджається. Цей гайд допоможе знайти такі програми, обмежити доступ до геоданих і суттєво подовжити час роботи від одного заряду.</description>
+    </item>
     <item>
       <title>Meta анонсувала підтримку сторонніх групових чатів у WhatsApp для європейських користувачів</title>
       <link>https://yomaxxxi.github.io/news/meta-anonsuvala-pidtrymku-storonnikh-hrupovykh-chativ-u-whatsapp-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 10:34:34 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Колишній дослідник компанії Шая Заркеш опублікував гучний відкритий лист, у якому заявив, що прагнення забезпечити безпеку штучного інтелекту перетворилося для Anthropic на моральне виправдання участі в глобальних перегонах технологій.</description>
-    </item>
-    <item>
-      <title>XBOX наближається до продажу Arkane Lyon: Marvel&#x27;s Blade перенесли на 2028 рік</title>
-      <link>https://yomaxxxi.github.io/news/xbox-nablyzhayetsya-do-prodazhu-arkane-lyon-marvels-blade-perenes/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xbox-nablyzhayetsya-do-prodazhu-arkane-lyon-marvels-blade-perenes/</guid>
-      <pubDate>Wed, 02 Dec 2026 09:30:38 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Корпорація Microsoft активно веде переговори про продаж французької студії Arkane Lyon невідомому покупцеві, через що реліз амбітного екшену довелося суттєво зрушити у часі.</description>
     </item>
   </channel>
 </rss>
