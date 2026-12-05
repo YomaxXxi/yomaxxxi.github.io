@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:23:41 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Samsung Galaxy S26 FE vs. Galaxy S26 Plus: битва флагманів</title>
+      <link>https://yomaxxxi.github.io/news/samsung-galaxy-s26-fe-vs-galaxy-s26-plus-bytva-flahmaniv/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/samsung-galaxy-s26-fe-vs-galaxy-s26-plus-bytva-flahmaniv/</guid>
+      <pubDate>Sat, 05 Dec 2026 05:23:41 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Порівнюємо дві популярні моделі від Samsung із 6.7&quot; екранами, щоб з&#x27;ясувати, чи варто переплачувати за старшу версію Plus чи краще обрати збалансовану Fan Edition.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: bitcoin/bitcoin — Еталонна реалізація ноди та гаманця першої криптовалюти світу</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-bitcoinbitcoin-etalonna-realizatsiya-nody-ta-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 12:21:39 +0000</pubDate>
       <category>Техніка</category>
       <description>Згідно з новими даними Національного банку України, вітчизняний ІТ-сектор демонструє стабільні показники попри всі виклики.</description>
-    </item>
-    <item>
-      <title>Apple запалює Battersea Power Station за допомогою британських користувачів iPad</title>
-      <link>https://yomaxxxi.github.io/news/apple-zapalyuye-battersea-power-station-za-dopomohoyu-brytanskykh/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-zapalyuye-battersea-power-station-za-dopomohoyu-brytanskykh/</guid>
-      <pubDate>Tue, 01 Dec 2026 11:10:44 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Apple відновлює святкову традицію та запрошує мешканців Великої Британії долучитися до створення масштабного різдвяного світлового шоу на фасаді лондонської електростанції Battersea.</description>
     </item>
   </channel>
 </rss>
