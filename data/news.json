@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32672,
+      "slug": "uspikh-apple-tv-stryminh-otrymav-15-nominatsiy-na-critics-choice-",
+      "title": "Успіх Apple TV: стримінг отримав 15 номінацій на Critics Choice Awards",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-05T06:52:51Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Сервіс продовжує завойовувати визнання кінокритиків, а головною рушійною силою цього сезону стали комедійні проєкти.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32673,
       "slug": "samsung-galaxy-s26-fe-vs-galaxy-s26-plus-bytva-flahmaniv",
       "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus: битва флагманів",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Порівнюємо дві популярні моделі від Samsung із 6.7\" екранами, щоб з'ясувати, чи варто переплачувати за старшу версію Plus чи краще обрати збалансовану Fan Edition.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Команда безпеки Chrome оголосила, що з 15 березня 2027 року браузер остаточно припинить довіряти сертифікатам центру сертифікації на базі алгоритму ECDSA P-256. Це серйозний дзвінок для всіх адміністраторів вебсайтів та інфраструктури: настав час масово переводити сервери на гібридний обмін ключами X25519MLKEM768 та готуватися до постквантової автентифікації через дерева Меркла.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/acechain-io/ace-pqc-toolkit",
       "github_repo": "acechain-io/ace-pqc-toolkit"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://www.engadget.com/img/gallery/5-cool-amazon-echo-show-features-you-shouldnt-overlook/l-intro-1795196154.jpg",
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Багато власників використовують розумні дисплеї лише як кухонний годинник чи таймер, але ці пристрої приховують набагато більше корисних можливостей.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28452,
-      "slug": "yak-nalashtuvaty-blokuvannya-spam-dzvinkiv-na-iphone-ta-android",
-      "title": "Як налаштувати блокування спам-дзвінків на iPhone та Android",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-28T14:23:02Z",
-      "date_formatted": "28 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
-      "summary": "Більше не доведеться витрачати час на рекламні пропозиції та шахраїв. За кілька хвилин ви налаштуєте вбудовані функції смартфона і підключите захист від мобільних операторів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

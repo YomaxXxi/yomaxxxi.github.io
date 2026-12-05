@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:23:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:52:51 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Успіх Apple TV: стримінг отримав 15 номінацій на Critics Choice Awards</title>
+      <link>https://yomaxxxi.github.io/news/uspikh-apple-tv-stryminh-otrymav-15-nominatsiy-na-critics-choice-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/uspikh-apple-tv-stryminh-otrymav-15-nominatsiy-na-critics-choice-/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:52:51 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Сервіс продовжує завойовувати визнання кінокритиків, а головною рушійною силою цього сезону стали комедійні проєкти.</description>
+    </item>
     <item>
       <title>Samsung Galaxy S26 FE vs. Galaxy S26 Plus: битва флагманів</title>
       <link>https://yomaxxxi.github.io/news/samsung-galaxy-s26-fe-vs-galaxy-s26-plus-bytva-flahmaniv/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 12:50:28 +0000</pubDate>
       <category>Техніка</category>
       <description>У золоту епоху мобільних технологій ми мали абсолютну свободу: ніяких павербанків, важких дротів та пошуків розетки в місті. У кишені куртки просто лежала запасна тонка батарейка вагою всього 40 грамів. Телефон розрядився в нуль? Десять секунд — і у вас знову стовідсотковий заряд без очікування біля розетки.</description>
-    </item>
-    <item>
-      <title>Український експорт IT-послуг сягнув $560 млн у жовтні</title>
-      <link>https://yomaxxxi.github.io/news/ukrayinskyy-eksport-it-posluh-syahnuv-560-mln-u-zhovtni/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ukrayinskyy-eksport-it-posluh-syahnuv-560-mln-u-zhovtni/</guid>
-      <pubDate>Tue, 01 Dec 2026 12:21:39 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Згідно з новими даними Національного банку України, вітчизняний ІТ-сектор демонструє стабільні показники попри всі виклики.</description>
     </item>
   </channel>
 </rss>
