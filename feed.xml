@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:06:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:50:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: Alishahryar1/free-claude-code — безкоштовний мультимодельний шлюз для кодингу, що замінює дорогі підписки на Anthropic Claude Pro та комерційні AI-асистенти</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-alishahryar1free-claude-code-bezkoshtovnyy-mu/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-alishahryar1free-claude-code-bezkoshtovnyy-mu/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:50:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Розробники масово стикаються з лімітами та шаленими витратами на комерційні передплати для AI-інструментів на кшталт Claude Code чи GitHub Copilot. Цей проєкт дає легальний доступ до мільярдів безкоштовних токенів через консоль, IDE чи браузер.</description>
+    </item>
     <item>
       <title>Запуск програм для macOS на Windows: випущено утиліту WSM</title>
       <link>https://yomaxxxi.github.io/news/zapusk-prohram-dlya-macos-na-windows-vypushcheno-utylitu-wsm/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 12:50:28 +0000</pubDate>
       <category>Техніка</category>
       <description>Ця крихітна лампочка під екраном дарувала повний контроль над життям без жодного дотику до смартфона. Ви просто кидали погляд на стіл і чітко знали: зелений пульс — це робочий чат, синій — месенджер, а червоний кричить про сілу батарею.</description>
-    </item>
-    <item>
-      <title>Spotify Wrapped 2026: головний музичний підсумок року вже доступний</title>
-      <link>https://yomaxxxi.github.io/news/spotify-wrapped-2026-holovnyy-muzychnyy-pidsumok-roku-vzhe-dostup/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/spotify-wrapped-2026-holovnyy-muzychnyy-pidsumok-roku-vzhe-dostup/</guid>
-      <pubDate>Wed, 02 Dec 2026 11:51:36 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Сервіс випустив щорічне масштабне оновлення статистики, яке пропонує ще більше аналітики про ваші слухацькі звички.</description>
     </item>
   </channel>
 </rss>

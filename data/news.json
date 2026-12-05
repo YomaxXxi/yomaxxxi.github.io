@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32865,
+      "slug": "github-perlyna-dnya-alishahryar1free-claude-code-bezkoshtovnyy-mu",
+      "title": "GitHub-перлина дня: Alishahryar1/free-claude-code — безкоштовний мультимодельний шлюз для кодингу, що замінює дорогі підписки на Anthropic Claude Pro та комерційні AI-асистенти",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-05T15:50:01Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/Alishahryar1/free-claude-code",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Розробники масово стикаються з лімітами та шаленими витратами на комерційні передплати для AI-інструментів на кшталт Claude Code чи GitHub Copilot. Цей проєкт дає легальний доступ до мільярдів безкоштовних токенів через консоль, IDE чи браузер.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/Alishahryar1/free-claude-code",
+      "github_repo": "Alishahryar1/free-claude-code"
+    },
+    {
       "id": 32854,
       "slug": "zapusk-prohram-dlya-macos-na-windows-vypushcheno-utylitu-wsm",
       "title": "Запуск програм для macOS на Windows: випущено утиліту WSM",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Нова розробка відкриває можливість запускати екосистемні застосунки Apple на ПК під керуванням Windows 10 та Windows 11.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Пам'ятаєте той момент, коли смартфон нарешті став монолітною поверхнею для перегляду контенту? Висувні фронталки у OnePlus 7 Pro чи Xiaomi Mi 9T подарували нам справжній повноцінний екран без огидних отворів чи крапель. Магія механіки вражала щодня.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/81/06/95/14/derived/c1fe6df3240dc9d62c2e8041c1c6b619.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Український розробник Богдан Крупко представив настільний застосунок Astrolabe Studio, призначений для зручного запуску, моніторингу та візуального рев'ю інтерфейсів при роботі з ШІ-агентами.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 29023,
-      "slug": "blokuvannya-akauntiv-google-chomu-rozrobnyky-zlyakalysya-za-svoyi",
-      "title": "Блокування акаунтів Google: чому розробники злякалися за свої дані",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-30T05:17:06Z",
-      "date_formatted": "30 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/IMG_0027-scaled.jpg",
-      "image_caption": "Матеріали Android Authority / Офіційний реліз",
-      "summary": "Вірусний інцидент із раптовим блокуванням облікового запису розробника під час тестування інструментів змусив усю техно-спільноту обговорювати ризики використання екосистеми Google.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
