@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32854,
+      "slug": "zapusk-prohram-dlya-macos-na-windows-vypushcheno-utylitu-wsm",
+      "title": "Запуск програм для macOS на Windows: випущено утиліту WSM",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-05T15:06:42Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/3/b/337342/3b9eecfaa8d733ffa71f636d2cb13516.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Нова розробка відкриває можливість запускати екосистемні застосунки Apple на ПК під керуванням Windows 10 та Windows 11.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32834,
       "slug": "yak-vymknuty-fonovu-heolokatsiyu-i-vryatuvaty-batareyu-smartfona",
       "title": "Як вимкнути фонову геолокацію і врятувати батарею смартфона",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Meta зробила новий крок у виконанні вимог європейського закону про цифрові ринки DMA, розширивши можливості інтероперабельності у месенджері WhatsApp.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Компанія Claris анонсувала випуск Agentic Development Kit для FileMaker, що дозволяє розробникам підключати передові інструменти ШІ безпосередньо до робочих процесів платформи.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/IMG_0027-scaled.jpg",
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Вірусний інцидент із раптовим блокуванням облікового запису розробника під час тестування інструментів змусив усю техно-спільноту обговорювати ризики використання екосистеми Google.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28799,
-      "slug": "proshchavayte-khmary-yak-povnistyu-pozbutysya-zalezhnosti-vid-goo",
-      "title": "Прощавайте, хмари: як повністю позбутися залежності від Google Drive та OneDrive",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-29T14:48:01Z",
-      "date_formatted": "29 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/using-syncthing-to-share-files-between-windows-mac-android.jpg",
-      "image_caption": "Матеріали XDA Developers / Офіційний реліз",
-      "summary": "Відмова від традиційних хмарних сховищ заради повної приватності та локального контролю над файлами стає все популярнішою серед користувачів, які втомилися від лімітів та регулярних підписок.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

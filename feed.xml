@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:23:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:06:42 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Запуск програм для macOS на Windows: випущено утиліту WSM</title>
+      <link>https://yomaxxxi.github.io/news/zapusk-prohram-dlya-macos-na-windows-vypushcheno-utylitu-wsm/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/zapusk-prohram-dlya-macos-na-windows-vypushcheno-utylitu-wsm/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:06:42 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Нова розробка відкриває можливість запускати екосистемні застосунки Apple на ПК під керуванням Windows 10 та Windows 11.</description>
+    </item>
     <item>
       <title>Як вимкнути фонову геолокацію і врятувати батарею смартфона</title>
       <link>https://yomaxxxi.github.io/news/yak-vymknuty-fonovu-heolokatsiyu-i-vryatuvaty-batareyu-smartfona/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 11:51:36 +0000</pubDate>
       <category>Техніка</category>
       <description>Сервіс випустив щорічне масштабне оновлення статистики, яке пропонує ще більше аналітики про ваші слухацькі звички.</description>
-    </item>
-    <item>
-      <title>Anthropic під вогнем критики: колишній співробітник звинуватив компанію в прискоренні небезпечних перегонів ШІ</title>
-      <link>https://yomaxxxi.github.io/news/anthropic-pid-vohnem-krytyky-kolyshniy-spivrobitnyk-zvynuvatyv-ko/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/anthropic-pid-vohnem-krytyky-kolyshniy-spivrobitnyk-zvynuvatyv-ko/</guid>
-      <pubDate>Wed, 02 Dec 2026 10:34:34 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Колишній дослідник компанії Шая Заркеш опублікував гучний відкритий лист, у якому заявив, що прагнення забезпечити безпеку штучного інтелекту перетворилося для Anthropic на моральне виправдання участі в глобальних перегонах технологій.</description>
     </item>
   </channel>
 </rss>
