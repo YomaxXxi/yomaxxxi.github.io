@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:36:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:54:12 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Oppo Find X10 отримає новий колір у Великій Британії</title>
+      <link>https://yomaxxxi.github.io/news/oppo-find-x10-otrymaye-novyy-kolir-u-velykiy-brytaniyi/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/oppo-find-x10-otrymaye-novyy-kolir-u-velykiy-brytaniyi/</guid>
+      <pubDate>Sat, 05 Dec 2026 07:54:12 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Флагманський смартфон Oppo Find X10 невдовзі з&#x27;явиться на британському ринку у свіжому стильному виконанні Olive Green. Реліз запланований вже на наступний тиждень, 10 грудня.</description>
+    </item>
     <item>
       <title>contextzip: пакування кодової бази для безкоштовних чатів зі штучним інтелектом</title>
       <link>https://yomaxxxi.github.io/news/contextzip-pakuvannya-kodovoyi-bazy-dlya-bezkoshtovnykh-chativ-zi/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 14:23:00 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Часто буває потрібно відкрити цікаву статтю чи документ з телефону на великому екрані комп&#x27;ютера. Розповідаємо, як зробити це за одну хвилину без зайвих розширень та складних налаштувань за допомогою вбудованого функціоналу браузерів та Telegram.</description>
-    </item>
-    <item>
-      <title>Insta360 Ace Pro 3: екшн-камера з 8K, автофокусом та змінними об’єктивами</title>
-      <link>https://yomaxxxi.github.io/news/insta360-ace-pro-3-ekshn-kamera-z-8k-avtofokusom-ta-zminnymy-obye/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/insta360-ace-pro-3-ekshn-kamera-z-8k-avtofokusom-ta-zminnymy-obye/</guid>
-      <pubDate>Tue, 01 Dec 2026 13:41:07 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Insta360 представила нову флагманську екшн-камеру Ace Pro 3, яка отримала серйозні апаратні оновлення для зйомки як динамічного відео, так і високоякісних фото.</description>
     </item>
   </channel>
 </rss>

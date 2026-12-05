@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32705,
+      "slug": "oppo-find-x10-otrymaye-novyy-kolir-u-velykiy-brytaniyi",
+      "title": "Oppo Find X10 отримає новий колір у Великій Британії",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-05T07:54:12Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oppo-find-x10-olive-green-uk-launch-date/-952x498w6/gsmarena_001.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Флагманський смартфон Oppo Find X10 невдовзі з'явиться на британському ринку у свіжому стильному виконанні Olive Green. Реліз запланований вже на наступний тиждень, 10 грудня.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32707,
       "slug": "contextzip-pakuvannya-kodovoyi-bazy-dlya-bezkoshtovnykh-chativ-zi",
       "title": "contextzip: пакування кодової бази для безкоштовних чатів зі штучним інтелектом",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Розробники часто стикаються з рутинною проблемою під час роботи з вебверсіями моделей: потрібно вручну збирати потрібні файли, виключати зайві директорії на кшталт node_modules, архівувати проєкт та завантажувати його. Процес зворотного перенесення змін від штучного інтелекту ще болючіший, адже доводиться вручну оновлювати кожен файл, ризикуючи затерти власні правки, зроблені паралельно. Новий інструмент вирішує цей біль у два боки без використання платних підписок чи API-ключів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/akadeepesh/contextzip",
       "github_repo": "akadeepesh/contextzip"
@@ -59,7 +80,7 @@
       "summary": "Порівнюємо дві популярні моделі від Samsung із 6.7\" екранами, щоб з'ясувати, чи варто переплачувати за старшу версію Plus чи краще обрати збалансовану Fan Edition.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/dnote/dnote",
       "github_repo": "dnote/dnote"
-    },
-    {
-      "id": 28599,
-      "slug": "holovni-parametry-bezpeky-icloud-yaki-varto-uvimknuty-prosto-zara",
-      "title": "Головні параметри безпеки iCloud, які варто увімкнути просто зараз",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-29T06:37:10Z",
-      "date_formatted": "29 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.engadget.com/img/gallery/the-important-icloud-security-settings-you-should-be-using/l-intro-1795196347.jpg",
-      "image_caption": "Матеріали Engadget / Офіційний реліз",
-      "summary": "Цифрове життя кожного власника пристроїв Apple безпосередньо залежить від захищеності облікового запису. Розбираємо ключові налаштування, які допоможуть убезпечити ваші дані від зломів та крадіжок.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
