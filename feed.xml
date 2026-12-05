@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:09:05 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Сторонній розробник створив альтернативу DLSS: що таке Apex Neural Rendering</title>
+      <link>https://yomaxxxi.github.io/news/storonniy-rozrobnyk-stvoryv-alternatyvu-dlss-shcho-take-apex-neur/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/storonniy-rozrobnyk-stvoryv-alternatyvu-dlss-shcho-take-apex-neur/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:09:05 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Незалежний розробник кинув виклик екосистемі NVIDIA, випустивши сторонній стек генерації кадрів для ПК-ігор.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: unslothai/unsloth — Десктопний рушій для локального запуску та тренування LLM, що замінює дорогі хмарні платформи та складні CLI-інструменти</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-unslothaiunsloth-desktopnyy-rushiy-dlya-lokal/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 06:15:41 +0000</pubDate>
       <category>Геймінг</category>
       <description>Неочікувана драма розгорнулася навколо створення неофіційного порту гри для Windows завдяки ШІ-агентам.</description>
-    </item>
-    <item>
-      <title>Наскільки точні трекери сну: вся правда про Apple Watch, Fitbit та інші пристрої</title>
-      <link>https://yomaxxxi.github.io/news/naskilky-tochni-trekery-snu-vsya-pravda-pro-apple-watch-fitbit-ta/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/naskilky-tochni-trekery-snu-vsya-pravda-pro-apple-watch-fitbit-ta/</guid>
-      <pubDate>Wed, 02 Dec 2026 04:21:53 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Дослідження показують, що популярні гаджети для моніторингу сну набагато надійніші, ніж прийнято вважати, хоча й мають свої обмеження.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 32730,
+      "slug": "storonniy-rozrobnyk-stvoryv-alternatyvu-dlss-shcho-take-apex-neur",
+      "title": "Сторонній розробник створив альтернативу DLSS: що таке Apex Neural Rendering",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-05T10:09:05Z",
+      "date_formatted": "5 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/spider-man-miles-morales-on-desktop-pc-with-nvidia-rtx-4070-ti-gpu.jpg",
+      "image_caption": "Матеріали XDA Developers / Офіційний реліз",
+      "summary": "Незалежний розробник кинув виклик екосистемі NVIDIA, випустивши сторонній стек генерації кадрів для ПК-ігор.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32725,
       "slug": "github-perlyna-dnya-unslothaiunsloth-desktopnyy-rushiy-dlya-lokal",
       "title": "GitHub-перлина дня: unslothai/unsloth — Десктопний рушій для локального запуску та тренування LLM, що замінює дорогі хмарні платформи та складні CLI-інструменти",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Розробники та дослідники постійно стикаються з болем налаштування середовищ для запуску локальних моделей: залежності CUDA, складнощі з обгортками для Python та відсутність якісного GUI. Проєкт закриває цю потребу раз і назавжди.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/unslothai/unsloth",
       "github_repo": "unslothai/unsloth"
@@ -59,7 +80,7 @@
       "summary": "Флагманський смартфон Oppo Find X10 невдовзі з'явиться на британському ринку у свіжому стильному виконанні Olive Green. Реліз запланований вже на наступний тиждень, 10 грудня.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/44/79/71/54/derived/c7d0254cc8d46ad9d72a3b9f45a40ffd.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Поки штучний інтелект активно транслює розробку програмного забезпечення, робота фахівців із фізичних компонентів стає лише складнішою та критичнішою для всієї індустрії.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 28707,
-      "slug": "realme-17-ultra-zyavylysya-pershi-kharakterystyky-ta-zobrazhennya",
-      "title": "Realme 17 Ultra: з'явилися перші характеристики та зображення майбутнього флагмана",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-11-29T08:59:20Z",
-      "date_formatted": "29 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/realme-17-ultra-specs-design/-952x498w6/gsmarena_001.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Бренд готує до релізу свій перший Ultra-смартфон у номерній серії, який вражає потужним залізом та незвичними геймерськими фішками.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
