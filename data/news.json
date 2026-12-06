@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33019,
+      "slug": "zolotyy-fond-ukrayinskoyi-animatsiyi-znakovi-multfilmy-do-1991-ro",
+      "title": "Золотий фонд української анімації: знакові мультфільми до 1991 року",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-06T07:56:23Z",
+      "date_formatted": "6 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/b/1/337329/b15d5b34946659120c3816b2211c92ab.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Історія та вплив української анімації набагато глибші, ніж здається на перший погляд. Мало хто знає, що перший український анімаційний фільм Казка про солом'яного бичка режисера В'ячеслава Левандовського був створений ще в 1927 році!",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33002,
       "slug": "coloros-17-u-hrudni-hrafik-onovlen-dlya-oppo-oneplus-ta-realme",
       "title": "ColorOS 17 у грудні: графік оновлень для Oppo, OnePlus та Realme",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Офіційний акаунт ColorOS опублікував розклад розгортання свіжої оболонки ColorOS 17 на базі Android 17 для пристроїв трьох популярних брендових екосистем на поточний місяць.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Розробники масово стикаються з лімітами та шаленими витратами на комерційні передплати для AI-інструментів на кшталт Claude Code чи GitHub Copilot. Цей проєкт дає легальний доступ до мільярдів безкоштовних токенів через консоль, IDE чи браузер.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/Alishahryar1/free-claude-code",
       "github_repo": "Alishahryar1/free-claude-code"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/37/59/46/21/derived/4e93fcb4179c925692bd869df8f2695f.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Співзасновник OpenAI та дослідник Anthropic Андрей Карпати провів експеримент із автономної розробки за допомогою агента Claude Code.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 29105,
-      "slug": "google-perehlyadaye-pravyla-play-store-shchodo-personalnykh-danyk",
-      "title": "Google переглядає правила Play Store щодо персональних даних розробників",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-11-30T07:50:41Z",
-      "date_formatted": "30 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/9/4/336433/9422c8d52eed383226dbb49825586166.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Компанія може пом'якшити вимоги до публікації домашніх адрес, відреагувавши на масову критику з боку спільноти.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
