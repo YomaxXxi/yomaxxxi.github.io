@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:44:36 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Samsung Galaxy A18 5G: стали відомі офіційні кольори майбутньої новинки</title>
+      <link>https://yomaxxxi.github.io/news/samsung-galaxy-a18-5g-staly-vidomi-ofitsiyni-kolory-maybutnoyi-no/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/samsung-galaxy-a18-5g-staly-vidomi-ofitsiyni-kolory-maybutnoyi-no/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:44:36 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Серія бюджетних пристроїв від Samsung готується до поповнення.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: 41 Мп сенсор та ксенон</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-41-mp-sensor-ta-ksenon/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 13:55:10 +0000</pubDate>
       <category>Техніка</category>
       <description>Інсайдерські звіти вказують на прискорений графік виходу наступного покоління кремнію від Apple.</description>
-    </item>
-    <item>
-      <title>Компанія Backbone випустила новий мобільний контролер Backbone Neo у стилістики PlayStation із симетричними стіками</title>
-      <link>https://yomaxxxi.github.io/news/kompaniya-backbone-vypustyla-novyy-mobilnyy-kontroler-backbone-ne/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/kompaniya-backbone-vypustyla-novyy-mobilnyy-kontroler-backbone-ne/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:49:11 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Популярний виробник мобільних геймпадів нарешті прислухався до фанатів Sony та випустив модель із симетричним розташуванням елементів керування, схожим на геймпади DualShock та DualSense.</description>
     </item>
   </channel>
 </rss>
