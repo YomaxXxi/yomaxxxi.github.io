@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:03:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:22:15 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Головні події тижня: заборона немаркованого ШІ, проблеми Samsung та нові анонси</title>
+      <link>https://yomaxxxi.github.io/news/holovni-podiyi-tyzhnya-zaborona-nemarkovanoho-shi-problemy-samsun/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/holovni-podiyi-tyzhnya-zaborona-nemarkovanoho-shi-problemy-samsun/</guid>
+      <pubDate>Sun, 06 Dec 2026 11:22:15 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Підсумковий огляд техноіндустрії демонструє чимало гучних тем: від рішень платформ Meta до судових позовів та анонсів гаджетів.</description>
+    </item>
     <item>
       <title>Приватність під загрозою: телевізори Hisense сканують ефір кожні 2.7 секунди</title>
       <link>https://yomaxxxi.github.io/news/pryvatnist-pid-zahrozoyu-televizory-hisense-skanuyut-efir-kozhni-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 10:34:50 +0000</pubDate>
       <category>Геймінг</category>
       <description>Спроби Microsoft об&#x27;єднати ПК та консольну екосистему стикаються з новими суворими реаліями ринку.</description>
-    </item>
-    <item>
-      <title>Nikon Z70: новий флагман серед APS-C камер із сенсором на 41 Мп та підтримкою 8K</title>
-      <link>https://yomaxxxi.github.io/news/nikon-z70-novyy-flahman-sered-aps-c-kamer-iz-sensorom-na-41-mp-ta/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nikon-z70-novyy-flahman-sered-aps-c-kamer-iz-sensorom-na-41-mp-ta/</guid>
-      <pubDate>Thu, 03 Dec 2026 09:32:27 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Nikon офіційно представила беззеркальну камеру Z70 формату DX, яка очолює лінійку APS-C пристроїв та пропонує безкомпромісні можливості для професійних фотографів і відеографів.</description>
     </item>
   </channel>
 </rss>
