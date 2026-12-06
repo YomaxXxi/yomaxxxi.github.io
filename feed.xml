@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:22:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:34:48 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Framework Laptop 12: модульний лептоп тепер з Fedora Linux</title>
+      <link>https://yomaxxxi.github.io/news/framework-laptop-12-modulnyy-leptop-teper-z-fedora-linux/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/framework-laptop-12-modulnyy-leptop-teper-z-fedora-linux/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:34:48 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Framework оновила свій компактний лептоп, зробивши акцент на відкритій екосистемі та покращеній автономності.</description>
+    </item>
     <item>
       <title>Головні події тижня: заборона немаркованого ШІ, проблеми Samsung та нові анонси</title>
       <link>https://yomaxxxi.github.io/news/holovni-podiyi-tyzhnya-zaborona-nemarkovanoho-shi-problemy-samsun/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 11:45:52 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Популярний месенджер робить крок до екосистеми соціальних мереж, додаючи рекомендації та ШІ-інструменти.</description>
-    </item>
-    <item>
-      <title>2026 рік довів: Windows не може бути повноцінним Xbox</title>
-      <link>https://yomaxxxi.github.io/news/2026-rik-doviv-windows-ne-mozhe-buty-povnotsinnym-xbox/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/2026-rik-doviv-windows-ne-mozhe-buty-povnotsinnym-xbox/</guid>
-      <pubDate>Thu, 03 Dec 2026 10:34:50 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Спроби Microsoft об&#x27;єднати ПК та консольну екосистему стикаються з новими суворими реаліями ринку.</description>
     </item>
   </channel>
 </rss>
