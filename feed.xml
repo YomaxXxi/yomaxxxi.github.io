@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:03:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:20:00 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: Niko1221/Strata — потужний рушій локального інференсу великих AI-моделей для будь-якого споживчого заліза, що замінює дорогі хмарні API-підписки.</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-niko1221strata-potuzhnyy-rushiy-lokalnoho-inf/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-niko1221strata-potuzhnyy-rushiy-lokalnoho-inf/</guid>
+      <pubDate>Sun, 06 Dec 2026 09:20:00 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Розробники та ентузіасти часто стикаються з обмеженнями хмарних AI-сервісів через високу вартість, загрозу конфіденційності даних та залежність від інтернету. Strata закриває цей біль, пропонуючи надійну безкоштовну self-hosted заміну комерційним SaaS-платформам для роботи з текстом, кодом та зображеннями.</description>
+    </item>
     <item>
       <title>Sigmon: новий інструмент для трекінгу ринку розробницького софту</title>
       <link>https://yomaxxxi.github.io/news/sigmon-novyy-instrument-dlya-trekinhu-rynku-rozrobnytskoho-softu/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 08:30:48 +0000</pubDate>
       <category>Геймінг</category>
       <description>Microsoft випустила оновлення DirectStorage 1.4 для ПК-гейминг екосистеми, яке приносить довгоочікуване впровадження стиснення Zstd та інструмент GACL для значного зменшення розміру ігрових активів.</description>
-    </item>
-    <item>
-      <title>Asak: новий кросплатформенный аудіоінструмент для термінала на Rust</title>
-      <link>https://yomaxxxi.github.io/news/asak-novyy-krosplatformennyy-audioinstrument-dlya-terminala-na-ru/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/asak-novyy-krosplatformennyy-audioinstrument-dlya-terminala-na-ru/</guid>
-      <pubDate>Thu, 03 Dec 2026 07:34:35 +0000</pubDate>
-      <category>Open Source</category>
-      <description>В інструментарії розробників і звукорежисерів, які віддають перевагу роботі в командному рядку, з&#x27;явився цікавий новий проєкт. Утиліта asak створена спеціально для того, щоб зробити запис і відтворення звуку повністю керованими з клавіатури без необхідності тягнутися до миші.</description>
     </item>
   </channel>
 </rss>
