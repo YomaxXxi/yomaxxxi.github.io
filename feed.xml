@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:03:34 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Приватність під загрозою: телевізори Hisense сканують ефір кожні 2.7 секунди</title>
+      <link>https://yomaxxxi.github.io/news/pryvatnist-pid-zahrozoyu-televizory-hisense-skanuyut-efir-kozhni-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/pryvatnist-pid-zahrozoyu-televizory-hisense-skanuyut-efir-kozhni-/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:03:34 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Нове дослідження показало, що смарт-телевізори бренду Hisense збирають дані про те, що саме ви дивитесь чи у що граєте, та передають їх третім особам.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: Niko1221/Strata — потужний рушій локального інференсу великих AI-моделей для будь-якого споживчого заліза, що замінює дорогі хмарні API-підписки.</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-niko1221strata-potuzhnyy-rushiy-lokalnoho-inf/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 09:32:27 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Nikon офіційно представила беззеркальну камеру Z70 формату DX, яка очолює лінійку APS-C пристроїв та пропонує безкомпромісні можливості для професійних фотографів і відеографів.</description>
-    </item>
-    <item>
-      <title>DirectStorage 1.4: компресія Zstd та зменшення текстур на 50%</title>
-      <link>https://yomaxxxi.github.io/news/directstorage-14-kompresiya-zstd-ta-zmenshennya-tekstur-na-50/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/directstorage-14-kompresiya-zstd-ta-zmenshennya-tekstur-na-50/</guid>
-      <pubDate>Thu, 03 Dec 2026 08:30:48 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Microsoft випустила оновлення DirectStorage 1.4 для ПК-гейминг екосистеми, яке приносить довгоочікуване впровадження стиснення Zstd та інструмент GACL для значного зменшення розміру ігрових активів.</description>
     </item>
   </channel>
 </rss>
