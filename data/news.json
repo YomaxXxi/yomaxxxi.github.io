@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33157,
+      "slug": "github-perlyna-dnya-infisicalinfisical-open-source-platforma-bezp",
+      "title": "GitHub-перлина дня: Infisical/infisical — Open-source платформа безпеки для управління секретами, сертифікатами та IAM, яка замінює дороговартісні HashiCorp Vault та AWS Secrets Manager",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-06T15:50:00Z",
+      "date_formatted": "6 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/Infisical/infisical",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Розробники та DevOps-інженери щодня стикаються з хаосом: API-ключі в .env файлах, паролі в месенджерах і застарілі корпоративні рішення, які коштують статки. Infisical закриває цей біль, пропонуючи єдиний самохостинговий центр керування секретами, сертифікатами та доступом ШІ-агентів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/Infisical/infisical",
+      "github_repo": "Infisical/infisical"
+    },
+    {
       "id": 33116,
       "slug": "google-photos-locked-folder-yak-nadiyno-skhovaty-pryvatni-foto-ta",
       "title": "Google Photos Locked Folder: як надійно сховати приватні фото та відео",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Функція Locked Folder у Google Photos дозволяє надійно приховати особисті знімки від сторонніх очей та інших застосунків.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Ці девайси випереджали свій час років на десять. Уявіть смартфон із чистим надвеликим сенсором майже дзеркального рівня та справжньою якісною оптикою Carl Zeiss. Це була епоха, коли інженери дарували нам чисту правду без штучного інтелекту.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1234,27 +1255,6 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Сучасні розробники щодня стикаються з рутинними завданнями: конвертацією даних, валідацією схем, роботою з форматами чи декодуванням токенів. Найчастіше для цього доводиться використовувати випадкові сторонні сайти в мережі, що створює потенційні ризики безпеки та витоку конфіденційної інформації. Проєкт вирішує цю проблему за допомогою унікального підходу, де вся обробка даних виконується виключно на стороні клієнта у вкладці браузера, гарантуючи повну конфіденційність без передачі інформації на зовнішні сервери.",
       "reading_time": "3 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 29951,
-      "slug": "zvit-strava-za-2026-rik-sylovi-trenuvannya-zakhoplyuyut-svit-i-tr",
-      "title": "Звіт Strava за 2026 рік: силові тренування захоплюють світ і тренди",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-01T07:35:26Z",
-      "date_formatted": "1 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/strava-2026.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Платформа Strava опублікувала традиційний звіт Year in Sport, який розкриває глобальні спортивні звички понад 250 мільйонів користувачів.",
-      "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
       "github_url": null,
