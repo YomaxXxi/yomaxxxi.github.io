@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:09:26 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Xiaomi Clip: розпакування та перші враження від нових кліп-наушників</title>
+      <link>https://yomaxxxi.github.io/news/xiaomi-clip-rozpakuvannya-ta-pershi-vrazhennya-vid-novykh-klip-na/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xiaomi-clip-rozpakuvannya-ta-pershi-vrazhennya-vid-novykh-klip-na/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:09:26 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Xiaomi виходить на ринок відкритих навушників з новою цікавою моделлю Xiaomi Clip, яка пропонує незвичний формфактор та чималу ціну у €150.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: Alishahryar1/free-claude-code — безкоштовний мультимодельний шлюз для кодингу, що замінює дорогі підписки на Anthropic Claude Pro та комерційні AI-асистенти</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-alishahryar1free-claude-code-bezkoshtovnyy-mu/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 13:41:24 +0000</pubDate>
       <category>Техніка</category>
       <description>Google випустила чергове масштабне оновлення для мобільної ОС, яке додає низку довгоочікуваних інструментів та покращень безпеки для користувачів по всьому світу.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: RGB-індикатор сповіщень</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-rgb-indykator-spovishchen/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-rgb-indykator-spovishchen/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Ця крихітна лампочка під екраном дарувала повний контроль над життям без жодного дотику до смартфона. Ви просто кидали погляд на стіл і чітко знали: зелений пульс — це робочий чат, синій — месенджер, а червоний кричить про сілу батарею.</description>
     </item>
   </channel>
 </rss>
