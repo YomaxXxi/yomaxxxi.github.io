@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33116,
+      "slug": "google-photos-locked-folder-yak-nadiyno-skhovaty-pryvatni-foto-ta",
+      "title": "Google Photos Locked Folder: як надійно сховати приватні фото та відео",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-06T14:59:49Z",
+      "date_formatted": "6 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.engadget.com/img/gallery/you-can-keep-your-private-pictures-hidden-with-google-photos-locked-folder/l-intro-1796231198.jpg",
+      "image_caption": "Матеріали Engadget / Офіційний реліз",
+      "summary": "Функція Locked Folder у Google Photos дозволяє надійно приховати особисті знімки від сторонніх очей та інших застосунків.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33110,
       "slug": "samsung-galaxy-a18-5g-staly-vidomi-ofitsiyni-kolory-maybutnoyi-no",
       "title": "Samsung Galaxy A18 5G: стали відомі офіційні кольори майбутньої новинки",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Серія бюджетних пристроїв від Samsung готується до поповнення.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія Framework оновила свій компактний лептоп, зробивши акцент на відкритій екосистемі та покращеній автономності.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/strava-2026.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Платформа Strava опублікувала традиційний звіт Year in Sport, який розкриває глобальні спортивні звички понад 250 мільйонів користувачів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 29853,
-      "slug": "onovlennya-android-vyyshly-lystopadovi-google-system-updates",
-      "title": "Оновлення Android: вийшли листопадові Google System Updates",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-01T06:17:59Z",
-      "date_formatted": "1 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-1.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
-      "summary": "Google випустила черговий пакет системних оновлень для екосистеми Android, детально описавши зміни у сервісах та додатках.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

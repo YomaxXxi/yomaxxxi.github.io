@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:44:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:59:49 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Photos Locked Folder: як надійно сховати приватні фото та відео</title>
+      <link>https://yomaxxxi.github.io/news/google-photos-locked-folder-yak-nadiyno-skhovaty-pryvatni-foto-ta/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-photos-locked-folder-yak-nadiyno-skhovaty-pryvatni-foto-ta/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:59:49 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Функція Locked Folder у Google Photos дозволяє надійно приховати особисті знімки від сторонніх очей та інших застосунків.</description>
+    </item>
     <item>
       <title>Samsung Galaxy A18 5G: стали відомі офіційні кольори майбутньої новинки</title>
       <link>https://yomaxxxi.github.io/news/samsung-galaxy-a18-5g-staly-vidomi-ofitsiyni-kolory-maybutnoyi-no/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 14:23:00 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Більше не потрібно завантажувати сторонні застосунки з тоннами реклами, щоб перетворити фото паспорта чи договору на чіткий PDF. Вбудовані інструменти у смартфонах роблять це за кілька секунд: прибирають тіні, вирівнюють краї та роблять текст контрастним.</description>
-    </item>
-    <item>
-      <title>Apple готує чип M7: перші інсайди про терміни релізу та пристрої</title>
-      <link>https://yomaxxxi.github.io/news/apple-hotuye-chyp-m7-pershi-insaydy-pro-terminy-relizu-ta-prystro/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-hotuye-chyp-m7-pershi-insaydy-pro-terminy-relizu-ta-prystro/</guid>
-      <pubDate>Thu, 03 Dec 2026 13:55:10 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Інсайдерські звіти вказують на прискорений графік виходу наступного покоління кремнію від Apple.</description>
     </item>
   </channel>
 </rss>
