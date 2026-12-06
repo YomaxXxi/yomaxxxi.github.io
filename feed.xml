@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:00:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:03:55 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sigmon: новий інструмент для трекінгу ринку розробницького софту</title>
+      <link>https://yomaxxxi.github.io/news/sigmon-novyy-instrument-dlya-trekinhu-rynku-rozrobnytskoho-softu/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/sigmon-novyy-instrument-dlya-trekinhu-rynku-rozrobnytskoho-softu/</guid>
+      <pubDate>Sun, 06 Dec 2026 09:03:55 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Сучасний ринок девтул-компаній змінюється настільки швидко, що відстежувати релізи, оновлення репозиторіїв та позиціонування конкурентів вручну стає практично неможливо. Щоб закрити цю потребу, на платформі Hacker News презентували новий сервіс Sigmon, створений для моніторингу активності технологічних компаній без необхідності реєструватися чи вводити дані банківських карток.</description>
+    </item>
     <item>
       <title>Як швидко перейменувати будь-який Bluetooth-пристрій на iPhone, iPad та Mac</title>
       <link>https://yomaxxxi.github.io/news/yak-shvydko-pereymenuvaty-bud-yakyy-bluetooth-prystriy-na-iphone-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 03 Dec 2026 07:34:35 +0000</pubDate>
       <category>Open Source</category>
       <description>В інструментарії розробників і звукорежисерів, які віддають перевагу роботі в командному рядку, з&#x27;явився цікавий новий проєкт. Утиліта asak створена спеціально для того, щоб зробити запис і відтворення звуку повністю керованими з клавіатури без необхідності тягнутися до миші.</description>
-    </item>
-    <item>
-      <title>Google анонсувала Gemini 4 Live та Gemini 4 Live Translate</title>
-      <link>https://yomaxxxi.github.io/news/google-anonsuvala-gemini-4-live-ta-gemini-4-live-translate/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-anonsuvala-gemini-4-live-ta-gemini-4-live-translate/</guid>
-      <pubDate>Thu, 03 Dec 2026 07:08:54 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Компанія випускає нове покоління штучного інтелекту, яке робить розмови в реальному часі та синхронний переклад миттєвими завдяки рекордній швидкості відповіді.</description>
     </item>
   </channel>
 </rss>
