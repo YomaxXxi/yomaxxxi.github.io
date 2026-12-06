@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33093,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-41-mp-sensor-ta-ksenon",
+      "title": "Технології, які ми втратили: 41 Мп сенсор та ксенон",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-06T12:50:28Z",
+      "date_formatted": "6 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Nokia_808_PureView_-_panoramio.jpg",
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Ці девайси випереджали свій час років на десять. Уявіть смартфон із чистим надвеликим сенсором майже дзеркального рівня та справжньою якісною оптикою Carl Zeiss. Це була епоха, коли інженери дарували нам чисту правду без штучного інтелекту.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33072,
       "slug": "framework-laptop-12-modulnyy-leptop-teper-z-fedora-linux",
       "title": "Framework Laptop 12: модульний лептоп тепер з Fedora Linux",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Компанія Framework оновила свій компактний лептоп, зробивши акцент на відкритій екосистемі та покращеній автономності.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Нове дослідження показало, що смарт-телевізори бренду Hisense збирають дані про те, що саме ви дивитесь чи у що граєте, та передають їх третім особам.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 29479,
-      "slug": "mikro-shi-dnya-yogurt-pryvatni-notatky-iz-zustrichey-bez-botiv-u-",
-      "title": "Мікро-ШІ дня: Yogurt — приватні нотатки із зустрічей без ботів у Zoom",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-30T14:50:57Z",
-      "date_formatted": "30 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://repository-images.githubusercontent.com/1453132706/355ef15b-b53b-4211-bd76-47cdaad9ef5b",
-      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
-      "summary": "Перетворити довгі робочі розмови на чисті структуровані конспекти раніше вимагало дорогих платних підписок та сторонніх ботів-непрохачів на мітингах, які дратують клієнтів. Yogurt повністю замінює Granola, роблячи всю магію прямо на вашому девайсі без передачі даних у хмару.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/FrigadeHQ/yogurt",
-      "github_repo": "FrigadeHQ/yogurt"
     }
   ]
 }
