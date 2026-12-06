@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33002,
+      "slug": "coloros-17-u-hrudni-hrafik-onovlen-dlya-oppo-oneplus-ta-realme",
+      "title": "ColorOS 17 у грудні: графік оновлень для Oppo, OnePlus та Realme",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-06T06:54:28Z",
+      "date_formatted": "6 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/coloros-17-december-rollout-schedule/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Офіційний акаунт ColorOS опублікував розклад розгортання свіжої оболонки ColorOS 17 на базі Android 17 для пристроїв трьох популярних брендових екосистем на поточний місяць.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 32993,
       "slug": "xiaomi-clip-rozpakuvannya-ta-pershi-vrazhennya-vid-novykh-klip-na",
       "title": "Xiaomi Clip: розпакування та перші враження від нових кліп-наушників",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Xiaomi виходить на ринок відкритих навушників з новою цікавою моделлю Xiaomi Clip, яка пропонує незвичний формфактор та чималу ціну у €150.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Нова розробка відкриває можливість запускати екосистемні застосунки Apple на ПК під керуванням Windows 10 та Windows 11.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/9/4/336433/9422c8d52eed383226dbb49825586166.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Компанія може пом'якшити вимоги до публікації домашніх адрес, відреагувавши на масову критику з боку спільноти.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 29094,
-      "slug": "knarra-nova-self-hosted-laravel-komertsiya-z-mihratsiyeyu-v-odyn-",
-      "title": "Knarra — нова self-hosted Laravel комерція з міграцією в один клік із Shopify",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-11-30T07:34:41Z",
-      "date_formatted": "30 листопада 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://knarra.com/images/og-share.png",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Ринок е-коммерції переповнений розрізненими SaaS-платформами та десятками сторонніх плагінів, які щомісяця витягують з бюджету сотні доларів за базові функції. Розробники представили Knarra — повноцінну платформу для інтернет-магазинів на базі Laravel, яка об'єднує всі необхідні інструменти в єдиному ядрі. Проєкт позиціонується як власний рушій із можливістю повного контролю над даними, що усуває потребу в громіздких екосистемах із підписною платою.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

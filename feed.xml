@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:09:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:54:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ColorOS 17 у грудні: графік оновлень для Oppo, OnePlus та Realme</title>
+      <link>https://yomaxxxi.github.io/news/coloros-17-u-hrudni-hrafik-onovlen-dlya-oppo-oneplus-ta-realme/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/coloros-17-u-hrudni-hrafik-onovlen-dlya-oppo-oneplus-ta-realme/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:54:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Офіційний акаунт ColorOS опублікував розклад розгортання свіжої оболонки ColorOS 17 на базі Android 17 для пристроїв трьох популярних брендових екосистем на поточний місяць.</description>
+    </item>
     <item>
       <title>Xiaomi Clip: розпакування та перші враження від нових кліп-наушників</title>
       <link>https://yomaxxxi.github.io/news/xiaomi-clip-rozpakuvannya-ta-pershi-vrazhennya-vid-novykh-klip-na/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 14:51:41 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Захистити свої дані під час роботи зі штучним інтелектом тепер можна без складного налаштування термінала. Hob повністю замінює хмарний ChatGPT, запускаючи відкриті моделі прямо на вашому комп&#x27;ютері без відправки будь-якої інформації у сторонні хмари.</description>
-    </item>
-    <item>
-      <title>Глобальне оновлення Google: представлено грудневий Android Drop із сімома новими функціями</title>
-      <link>https://yomaxxxi.github.io/news/hlobalne-onovlennya-google-predstavleno-hrudnevyy-android-drop-iz/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/hlobalne-onovlennya-google-predstavleno-hrudnevyy-android-drop-iz/</guid>
-      <pubDate>Wed, 02 Dec 2026 13:41:24 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Google випустила чергове масштабне оновлення для мобільної ОС, яке додає низку довгоочікуваних інструментів та покращень безпеки для користувачів по всьому світу.</description>
     </item>
   </channel>
 </rss>
