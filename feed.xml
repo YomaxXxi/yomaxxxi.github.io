@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:24:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:30:07 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Несподіваний ребрендинг: наступна флагманська лінійка Oppo отримає назву Find X20</title>
+      <link>https://yomaxxxi.github.io/news/nespodivanyy-rebrendynh-nastupna-flahmanska-liniyka-oppo-otrymaye/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nespodivanyy-rebrendynh-nastupna-flahmanska-liniyka-oppo-otrymaye/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:30:07 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Oppo готує чергове покоління своїх топових смартфонів і, схоже, готує сюрприз для шанувальників бренду.</description>
+    </item>
     <item>
       <title>Motorola Razr Flex 27 засвітився на нових рендерах: що відомо про майбутню новинку</title>
       <link>https://yomaxxxi.github.io/news/motorola-razr-flex-27-zasvityvsya-na-novykh-renderakh-shcho-vidom/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 09:50:01 +0000</pubDate>
       <category>Open Source</category>
       <description>Розробники та дослідники постійно стикаються з болем налаштування середовищ для запуску локальних моделей: залежності CUDA, складнощі з обгортками для Python та відсутність якісного GUI. Проєкт закриває цю потребу раз і назавжди.</description>
-    </item>
-    <item>
-      <title>Gemini 4 Neon б&#x27;є рекорди: Сундар Пічаї звітує про історичний пік використання</title>
-      <link>https://yomaxxxi.github.io/news/gemini-4-neon-bye-rekordy-sundar-pichayi-zvituye-pro-istorychnyy-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/gemini-4-neon-bye-rekordy-sundar-pichayi-zvituye-pro-istorychnyy-/</guid>
-      <pubDate>Sat, 05 Dec 2026 09:01:46 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Екосистема штучного інтелекту від Google демонструє небачене зростання завдяки новій моделі.</description>
     </item>
   </channel>
 </rss>
