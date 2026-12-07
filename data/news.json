@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33462,
+      "slug": "motorola-razr-flex-27-zasvityvsya-na-novykh-renderakh-shcho-vidom",
+      "title": "Motorola Razr Flex 27 засвітився на нових рендерах: що відомо про майбутню новинку",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-07T10:24:22Z",
+      "date_formatted": "7 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-leaks-new-images/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "У мережі з'явилися нові офіційні зображення майбутнього складного смартфона від Motorola, які розкривають дизайн та нові колірні рішення пристрою.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33419,
       "slug": "github-perlyna-dnya-tt-a1iarchify-peretvoryuye-bud-yakyy-kod-plan",
       "title": "GitHub-перлина дня: tt-a1i/archify — Перетворює будь-який код, план чи ідею на інтерактивні діаграми та архітектурні огляди",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "У чому суть? Архітектура великих репозиторіїв часто стає чорною скринькою для нових розробників. Archify вирішує цей біль, перетворюючи код чи ідеї на інтерактивні візуалізації, діаграми та відео-огляди за кілька секунд.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/tt-a1i/archify",
       "github_repo": "tt-a1i/archify"
@@ -59,7 +80,7 @@
       "summary": "Компанія Ugreen представила прякрекурента AirTag, який отримав унікальну функцію — вбудований екран для виведення контактних даних власника.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": null,
       "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
       "summary": "Часто буває потрібно відкрити цікаву статтю чи документ з телефону на великому екрані комп'ютера. Розповідаємо, як зробити це за одну хвилину без зайвих розширень та складних налаштувань за допомогою вбудованого функціоналу браузерів та Telegram.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30220,
-      "slug": "insta360-ace-pro-3-ekshn-kamera-z-8k-avtofokusom-ta-zminnymy-obye",
-      "title": "Insta360 Ace Pro 3: екшн-камера з 8K, автофокусом та змінними об’єктивами",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-01T13:41:07Z",
-      "date_formatted": "1 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/acepro1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "image_caption": "Матеріали The Verge / Офіційний реліз",
-      "summary": "Компанія Insta360 представила нову флагманську екшн-камеру Ace Pro 3, яка отримала серйозні апаратні оновлення для зйомки як динамічного відео, так і високоякісних фото.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

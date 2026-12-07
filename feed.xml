@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:20:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:24:22 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Motorola Razr Flex 27 засвітився на нових рендерах: що відомо про майбутню новинку</title>
+      <link>https://yomaxxxi.github.io/news/motorola-razr-flex-27-zasvityvsya-na-novykh-renderakh-shcho-vidom/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/motorola-razr-flex-27-zasvityvsya-na-novykh-renderakh-shcho-vidom/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:24:22 +0000</pubDate>
+      <category>Техніка</category>
+      <description>У мережі з&#x27;явилися нові офіційні зображення майбутнього складного смартфона від Motorola, які розкривають дизайн та нові колірні рішення пристрою.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: tt-a1i/archify — Перетворює будь-який код, план чи ідею на інтерактивні діаграми та архітектурні огляди</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-tt-a1iarchify-peretvoryuye-bud-yakyy-kod-plan/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 09:01:46 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Екосистема штучного інтелекту від Google демонструє небачене зростання завдяки новій моделі.</description>
-    </item>
-    <item>
-      <title>Oppo Find X10 отримає новий колір у Великій Британії</title>
-      <link>https://yomaxxxi.github.io/news/oppo-find-x10-otrymaye-novyy-kolir-u-velykiy-brytaniyi/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/oppo-find-x10-otrymaye-novyy-kolir-u-velykiy-brytaniyi/</guid>
-      <pubDate>Sat, 05 Dec 2026 07:54:12 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Флагманський смартфон Oppo Find X10 невдовзі з&#x27;явиться на британському ринку у свіжому стильному виконанні Olive Green. Реліз запланований вже на наступний тиждень, 10 грудня.</description>
     </item>
   </channel>
 </rss>
