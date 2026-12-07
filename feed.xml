@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:43:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:50:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Магнітні модулі Moto Mods</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-mahnitni-moduli-moto-mods/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-mahnitni-moduli-moto-mods/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:50:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Уявіть смартфон, який за секунду перетворюється на 70-дюймовий проєктор, професійну камеру з оптичним зумом чи потужну аудіоколонку. Це не фантастика, а екосистема Moto Mods від Motorola. Інженерам вдалося створити бездоганну модульну систему без громіздких чохлів чи потреби перезавантажувати гаджет.</description>
+    </item>
     <item>
       <title>Apple запускає Managed Financing: новий спосіб купівлі iPhone з обмеженнями у разі несплати</title>
       <link>https://yomaxxxi.github.io/news/apple-zapuskaye-managed-financing-novyy-sposib-kupivli-iphone-z-o/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 11:23:04 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Штучний інтелект продовжує дивувати нестандартними сценаріями використання. Один із користувачів Reddit з ніком u/poetry_in_shm зміг знайти несправність в автомобілі за допомогою аудіозапису та AI-моделі Claude.</description>
-    </item>
-    <item>
-      <title>Сторонній розробник створив альтернативу DLSS: що таке Apex Neural Rendering</title>
-      <link>https://yomaxxxi.github.io/news/storonniy-rozrobnyk-stvoryv-alternatyvu-dlss-shcho-take-apex-neur/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/storonniy-rozrobnyk-stvoryv-alternatyvu-dlss-shcho-take-apex-neur/</guid>
-      <pubDate>Sat, 05 Dec 2026 10:09:05 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Незалежний розробник кинув виклик екосистемі NVIDIA, випустивши сторонній стек генерації кадрів для ПК-ігор.</description>
     </item>
   </channel>
 </rss>

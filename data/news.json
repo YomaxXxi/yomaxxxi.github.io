@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33568,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-mahnitni-moduli-moto-mods",
+      "title": "Технології, які ми втратили: Магнітні модулі Moto Mods",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-07T12:50:28Z",
+      "date_formatted": "7 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Moto_Z_Hasselblad_True_Zoom_%2832437765910%29.jpg",
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Уявіть смартфон, який за секунду перетворюється на 70-дюймовий проєктор, професійну камеру з оптичним зумом чи потужну аудіоколонку. Це не фантастика, а екосистема Moto Mods від Motorola. Інженерам вдалося створити бездоганну модульну систему без громіздких чохлів чи потреби перезавантажувати гаджет.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33560,
       "slug": "apple-zapuskaye-managed-financing-novyy-sposib-kupivli-iphone-z-o",
       "title": "Apple запускає Managed Financing: новий спосіб купівлі iPhone з обмеженнями у разі несплати",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Компанія Apple представила альтернативний метод придбання смартфонів — програму Managed Financing, розроблену для спрощення оплати в розстрочку.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "У мережі з'явилися нові офіційні зображення майбутнього складного смартфона від Motorola, які розкривають дизайн та нові колірні рішення пристрою.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/47/63/22/81/derived/da6ae85baad5bb10272cad032e40dab1.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Неочікувана драма розгорнулася навколо створення неофіційного порту гри для Windows завдяки ШІ-агентам.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30723,
-      "slug": "naskilky-tochni-trekery-snu-vsya-pravda-pro-apple-watch-fitbit-ta",
-      "title": "Наскільки точні трекери сну: вся правда про Apple Watch, Fitbit та інші пристрої",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-02T04:21:53Z",
-      "date_formatted": "2 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.engadget.com/img/gallery/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you/l-intro-1795637185.jpg",
-      "image_caption": "Матеріали Engadget / Офіційний реліз",
-      "summary": "Дослідження показують, що популярні гаджети для моніторингу сну набагато надійніші, ніж прийнято вважати, хоча й мають свої обмеження.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
