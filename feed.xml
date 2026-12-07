@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:50:57 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Мікро-ШІ дня: Foolscap — редагування книги без втрати авторського голосу</title>
+      <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-foolscap-redahuvannya-knyhy-bez-vtraty-avtorskoho-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mikro-shi-dnya-foolscap-redahuvannya-knyhy-bez-vtraty-avtorskoho-/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:50:57 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Коли працюєш над великим текстом, стандартні моделі на кшталт Notion AI намагаються переписати твої розділи занадто «роботизованим» стилем. Foolscap діє інакше: він глибоко аналізує твій рукопис, підказує слабкі місця та дає доречні поради, але принципово не генерує текст замість тебе, зберігаючи унікальний стиль та автентичність.</description>
+    </item>
     <item>
       <title>Мегазлиття SpaceX та Tesla скасовано: чому угода на $3.5 трлн розпалася ще до старту</title>
       <link>https://yomaxxxi.github.io/news/mehazlyttya-spacex-ta-tesla-skasovano-chomu-uhoda-na-35-trln-rozp/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 12:50:27 +0000</pubDate>
       <category>Техніка</category>
       <description>Пам&#x27;ятаєте той момент, коли смартфон нарешті став монолітною поверхнею для перегляду контенту? Висувні фронталки у OnePlus 7 Pro чи Xiaomi Mi 9T подарували нам справжній повноцінний екран без огидних отворів чи крапель. Магія механіки вражала щодня.</description>
-    </item>
-    <item>
-      <title>Claris інтегрує агенти штучного інтелекту в платформу FileMaker</title>
-      <link>https://yomaxxxi.github.io/news/claris-intehruye-ahenty-shtuchnoho-intelektu-v-platformu-filemake/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/claris-intehruye-ahenty-shtuchnoho-intelektu-v-platformu-filemake/</guid>
-      <pubDate>Sat, 05 Dec 2026 12:26:36 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Компанія Claris анонсувала випуск Agentic Development Kit для FileMaker, що дозволяє розробникам підключати передові інструменти ШІ безпосередньо до робочих процесів платформи.</description>
     </item>
   </channel>
 </rss>
