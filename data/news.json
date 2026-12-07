@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33376,
+      "slug": "agent-keyring-zakhyshchayemo-prodakshn-vid-avtonomnykh-ai-ahentiv",
+      "title": "Agent-keyring: захищаємо продакшн від автономних AI-агентів за допомогою ручного схвалення",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-07T07:34:15Z",
+      "date_formatted": "7 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/a454a18244b789ec5857786b8b6840b39858f29ec64db34b9665c00598ac148e/Skyxu-001/agent-keyring",
+      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
+      "summary": "Сучасні AI-агенти для написання коду стають надзвичайно корисними, коли отримують доступ до повсякденних API-ключів, проте надання їм прав на робочі середовища (production) несе величезні ризики. Щоб уникнути випадкових помилок, несанкціонованого доступу або самовільних дій фонових завдань, розробник представив інструмент Agent-keyring для середовища Claude Code.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/Skyxu-001/agent-keyring",
+      "github_repo": "Skyxu-001/agent-keyring"
+    },
+    {
       "id": 33275,
       "slug": "apex-neural-rendering-vidkryta-alternatyva-nvidia-dlss",
       "title": "Apex Neural Rendering: відкрита альтернатива NVIDIA DLSS",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Компанія Apex Compute випустила бета-версію технології генерації кадрів Apex Neural Rendering (ANR), яка здатна конкурувати з популярним рішенням від NVIDIA та працювати на обладнанні різних виробників.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Розробники та DevOps-інженери щодня стикаються з хаосом: API-ключі в .env файлах, паролі в месенджерах і застарілі корпоративні рішення, які коштують статки. Infisical закриває цей біль, пропонуючи єдиний самохостинговий центр керування секретами, сертифікатами та доступом ШІ-агентів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/Infisical/infisical",
       "github_repo": "Infisical/infisical"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-will-again-light-up-Battersea-Power-Station-for-Christmas-with-help-from-UK-iPad-users.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Компанія Apple відновлює святкову традицію та запрошує мешканців Великої Британії долучитися до створення масштабного різдвяного світлового шоу на фасаді лондонської електростанції Battersea.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30032,
-      "slug": "nvidia-hotuye-proryv-predstavleno-superkompyuter-kyber-galaxy-dly",
-      "title": "NVIDIA готує прорив: представлено суперкомп'ютер Kyber Galaxy для орбіти",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-01T09:53:54Z",
-      "date_formatted": "1 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/6/6/336608/664f4aacc8b743a6cc077950122b102a.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Компанія NVIDIA розробила спеціалізовану обчислювальну систему Kyber Galaxy, призначену для роботи безпосередньо у космічних дата-центрах.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

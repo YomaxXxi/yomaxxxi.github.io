@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:39:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:34:15 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Agent-keyring: захищаємо продакшн від автономних AI-агентів за допомогою ручного схвалення</title>
+      <link>https://yomaxxxi.github.io/news/agent-keyring-zakhyshchayemo-prodakshn-vid-avtonomnykh-ai-ahentiv/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/agent-keyring-zakhyshchayemo-prodakshn-vid-avtonomnykh-ai-ahentiv/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:34:15 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Сучасні AI-агенти для написання коду стають надзвичайно корисними, коли отримують доступ до повсякденних API-ключів, проте надання їм прав на робочі середовища (production) несе величезні ризики. Щоб уникнути випадкових помилок, несанкціонованого доступу або самовільних дій фонових завдань, розробник представив інструмент Agent-keyring для середовища Claude Code.</description>
+    </item>
     <item>
       <title>Apex Neural Rendering: відкрита альтернатива NVIDIA DLSS</title>
       <link>https://yomaxxxi.github.io/news/apex-neural-rendering-vidkryta-alternatyva-nvidia-dlss/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 05:23:41 +0000</pubDate>
       <category>Техніка</category>
       <description>Порівнюємо дві популярні моделі від Samsung із 6.7&quot; екранами, щоб з&#x27;ясувати, чи варто переплачувати за старшу версію Plus чи краще обрати збалансовану Fan Edition.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: bitcoin/bitcoin — Еталонна реалізація ноди та гаманця першої криптовалюти світу</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-bitcoinbitcoin-etalonna-realizatsiya-nody-ta-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-bitcoinbitcoin-etalonna-realizatsiya-nody-ta-/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:20:00 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Bitcoin Core — це офіційний клієнт та базовий інтеграційний стек мережі Bitcoin. Проєкт закриває потребу уповноваженої валідації транзакцій без довіри третім сторонам.</description>
     </item>
   </channel>
 </rss>
