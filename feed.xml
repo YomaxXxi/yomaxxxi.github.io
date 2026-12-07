@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:00:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:06:07 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Український розробник запустив віртуальне котокафе Murko для зняття стресу</title>
+      <link>https://yomaxxxi.github.io/news/ukrayinskyy-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlya-znya/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ukrayinskyy-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlya-znya/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:06:07 +0000</pubDate>
+      <category>Техніка</category>
+      <description>IT-спеціаліст Сергій Сідлецький презентував антистрес-проєкт Murko — перше віртуальне котокафе, створене для відпочинку від щоденного інформаційного перевантаження.</description>
+    </item>
     <item>
       <title>Ugreen Finder Pro: розумний трекер із кольоровим E-ink екраном</title>
       <link>https://yomaxxxi.github.io/news/ugreen-finder-pro-rozumnyy-treker-iz-kolorovym-e-ink-ekranom/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 07:36:54 +0000</pubDate>
       <category>Open Source</category>
       <description>Розробники часто стикаються з рутинною проблемою під час роботи з вебверсіями моделей: потрібно вручну збирати потрібні файли, виключати зайві директорії на кшталт node_modules, архівувати проєкт та завантажувати його. Процес зворотного перенесення змін від штучного інтелекту ще болючіший, адже доводиться вручну оновлювати кожен файл, ризикуючи затерти власні правки, зроблені паралельно. Новий інструмент вирішує цей біль у два боки без використання платних підписок чи API-ключів.</description>
-    </item>
-    <item>
-      <title>Успіх Apple TV: стримінг отримав 15 номінацій на Critics Choice Awards</title>
-      <link>https://yomaxxxi.github.io/news/uspikh-apple-tv-stryminh-otrymav-15-nominatsiy-na-critics-choice-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/uspikh-apple-tv-stryminh-otrymav-15-nominatsiy-na-critics-choice-/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:52:51 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Сервіс продовжує завойовувати визнання кінокритиків, а головною рушійною силою цього сезону стали комедійні проєкти.</description>
     </item>
   </channel>
 </rss>

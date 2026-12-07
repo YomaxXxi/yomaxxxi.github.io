@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33413,
+      "slug": "ukrayinskyy-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlya-znya",
+      "title": "Український розробник запустив віртуальне котокафе Murko для зняття стресу",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-07T09:06:07Z",
+      "date_formatted": "7 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/14/66/38/12/derived/9c147f9f4d2f0a36fc87339f9447bcf3.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "IT-спеціаліст Сергій Сідлецький презентував антистрес-проєкт Murko — перше віртуальне котокафе, створене для відпочинку від щоденного інформаційного перевантаження.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33379,
       "slug": "ugreen-finder-pro-rozumnyy-treker-iz-kolorovym-e-ink-ekranom",
       "title": "Ugreen Finder Pro: розумний трекер із кольоровим E-ink екраном",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Компанія Ugreen представила прякрекурента AirTag, який отримав унікальну функцію — вбудований екран для виведення контактних даних власника.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія Apex Compute випустила бета-версію технології генерації кадрів Apex Neural Rendering (ANR), яка здатна конкурувати з популярним рішенням від NVIDIA та працювати на обладнанні різних виробників.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/LG_Friends.jpg",
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "У золоту епоху мобільних технологій ми мали абсолютну свободу: ніяких павербанків, важких дротів та пошуків розетки в місті. У кишені куртки просто лежала запасна тонка батарейка вагою всього 40 грамів. Телефон розрядився в нуль? Десять секунд — і у вас знову стовідсотковий заряд без очікування біля розетки.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30142,
-      "slug": "ukrayinskyy-eksport-it-posluh-syahnuv-560-mln-u-zhovtni",
-      "title": "Український експорт IT-послуг сягнув $560 млн у жовтні",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-01T12:21:39Z",
-      "date_formatted": "1 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/9/5/336610/9515101d603bafab4c798905541ddb47.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Згідно з новими даними Національного банку України, вітчизняний ІТ-сектор демонструє стабільні показники попри всі виклики.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
