@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33286,
+      "slug": "holovni-zastosunky-dlya-meta-quest-yak-rozshyryty-mozhlyvosti-har",
+      "title": "Головні застосунки для Meta Quest: як розширити можливості гарнітури поза межами ігор",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-07T05:22:33Z",
+      "date_formatted": "7 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.engadget.com/img/gallery/10-of-the-coolest-meta-quest-apps-that-could-change-how-you-use-the-headset/l-intro-1795551572.jpg",
+      "image_caption": "Матеріали Engadget / Офіційний реліз",
+      "summary": "Ваш шоломи віртуальної реальності здатні набагато більше, ніж просто запускати ігри на кшталт Batman: Arkham Shadow чи Tetris Effect: Connected. Сучасна екосистема пропонує безліч досвідів, які здатні розважити, навчити чи надихнути.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33157,
       "slug": "github-perlyna-dnya-infisicalinfisical-open-source-platforma-bezp",
       "title": "GitHub-перлина дня: Infisical/infisical — Open-source платформа безпеки для управління секретами, сертифікатами та IAM, яка замінює дороговартісні HashiCorp Vault та AWS Secrets Manager",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Розробники та DevOps-інженери щодня стикаються з хаосом: API-ключі в .env файлах, паролі в месенджерах і застарілі корпоративні рішення, які коштують статки. Infisical закриває цей біль, пропонуючи єдиний самохостинговий центр керування секретами, сертифікатами та доступом ШІ-агентів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/Infisical/infisical",
       "github_repo": "Infisical/infisical"
@@ -59,7 +80,7 @@
       "summary": "Серія бюджетних пристроїв від Samsung готується до поповнення.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1234,27 +1255,6 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Корпорація Apple заявила у федеральному суді США, що ідентифікувала щонайменше 481 комерційну таємницю, які були незаконно привласнені. У Купертіно назвали цю цифру лише «верхівкою айсберга» у масштабній справі про переманювання ключових інженерів.",
       "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 29961,
-      "slug": "shvydki-instrumenty-dlya-rozrobnykiv-pryamo-v-brauzeri-bez-zavant",
-      "title": "Швидкі інструменти для розробників прямо в браузері без завантаження на сервер",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-01T07:49:37Z",
-      "date_formatted": "1 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://xutil.in/og.png",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Сучасні розробники щодня стикаються з рутинними завданнями: конвертацією даних, валідацією схем, роботою з форматами чи декодуванням токенів. Найчастіше для цього доводиться використовувати випадкові сторонні сайти в мережі, що створює потенційні ризики безпеки та витоку конфіденційної інформації. Проєкт вирішує цю проблему за допомогою унікального підходу, де вся обробка даних виконується виключно на стороні клієнта у вкладці браузера, гарантуючи повну конфіденційність без передачі інформації на зовнішні сервери.",
-      "reading_time": "3 хв",
       "featured": false,
       "breaking": false,
       "github_url": null,

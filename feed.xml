@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:22:33 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Головні застосунки для Meta Quest: як розширити можливості гарнітури поза межами ігор</title>
+      <link>https://yomaxxxi.github.io/news/holovni-zastosunky-dlya-meta-quest-yak-rozshyryty-mozhlyvosti-har/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/holovni-zastosunky-dlya-meta-quest-yak-rozshyryty-mozhlyvosti-har/</guid>
+      <pubDate>Mon, 07 Dec 2026 05:22:33 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Ваш шоломи віртуальної реальності здатні набагато більше, ніж просто запускати ігри на кшталт Batman: Arkham Shadow чи Tetris Effect: Connected. Сучасна екосистема пропонує безліч досвідів, які здатні розважити, навчити чи надихнути.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: Infisical/infisical — Open-source платформа безпеки для управління секретами, сертифікатами та IAM, яка замінює дороговартісні HashiCorp Vault та AWS Secrets Manager</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-infisicalinfisical-open-source-platforma-bezp/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 04 Dec 2026 17:19:44 +0000</pubDate>
       <category>Open Source</category>
       <description>Команда безпеки Chrome оголосила, що з 15 березня 2027 року браузер остаточно припинить довіряти сертифікатам центру сертифікації на базі алгоритму ECDSA P-256. Це серйозний дзвінок для всіх адміністраторів вебсайтів та інфраструктури: настав час масово переводити сервери на гібридний обмін ключами X25519MLKEM768 та готуватися до постквантової автентифікації через дерева Меркла.</description>
-    </item>
-    <item>
-      <title>Рекордний наплив: у листопаді на Steam вийшло понад 11 тисяч ігор</title>
-      <link>https://yomaxxxi.github.io/news/rekordnyy-naplyv-u-lystopadi-na-steam-vyyshlo-ponad-11-tysyach-ih/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/rekordnyy-naplyv-u-lystopadi-na-steam-vyyshlo-ponad-11-tysyach-ih/</guid>
-      <pubDate>Thu, 03 Dec 2026 15:03:32 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Штучний інтелект зробив створення ігор доступнішим, але ринок магазину Valve зіткнувся з безпрецедентним захаращенням низькоякісними релізами.</description>
     </item>
   </channel>
 </rss>
