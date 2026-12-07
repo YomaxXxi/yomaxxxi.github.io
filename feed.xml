@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:22:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:39:59 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apex Neural Rendering: відкрита альтернатива NVIDIA DLSS</title>
+      <link>https://yomaxxxi.github.io/news/apex-neural-rendering-vidkryta-alternatyva-nvidia-dlss/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apex-neural-rendering-vidkryta-alternatyva-nvidia-dlss/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:39:59 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Apex Compute випустила бета-версію технології генерації кадрів Apex Neural Rendering (ANR), яка здатна конкурувати з популярним рішенням від NVIDIA та працювати на обладнанні різних виробників.</description>
+    </item>
     <item>
       <title>Головні застосунки для Meta Quest: як розширити можливості гарнітури поза межами ігор</title>
       <link>https://yomaxxxi.github.io/news/holovni-zastosunky-dlya-meta-quest-yak-rozshyryty-mozhlyvosti-har/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 04 Dec 2026 17:20:00 +0000</pubDate>
       <category>Open Source</category>
       <description>Bitcoin Core — це офіційний клієнт та базовий інтеграційний стек мережі Bitcoin. Проєкт закриває потребу уповноваженої валідації транзакцій без довіри третім сторонам.</description>
-    </item>
-    <item>
-      <title>Ace PQC Toolkit: міграція на постквантову криптографію</title>
-      <link>https://yomaxxxi.github.io/news/ace-pqc-toolkit-mihratsiya-na-postkvantovu-kryptohrafiyu/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ace-pqc-toolkit-mihratsiya-na-postkvantovu-kryptohrafiyu/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:19:44 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Команда безпеки Chrome оголосила, що з 15 березня 2027 року браузер остаточно припинить довіряти сертифікатам центру сертифікації на базі алгоритму ECDSA P-256. Це серйозний дзвінок для всіх адміністраторів вебсайтів та інфраструктури: настав час масово переводити сервери на гібридний обмін ключами X25519MLKEM768 та готуватися до постквантової автентифікації через дерева Меркла.</description>
     </item>
   </channel>
 </rss>

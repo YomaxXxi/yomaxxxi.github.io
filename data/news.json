@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33275,
+      "slug": "apex-neural-rendering-vidkryta-alternatyva-nvidia-dlss",
+      "title": "Apex Neural Rendering: відкрита альтернатива NVIDIA DLSS",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-07T06:39:59Z",
+      "date_formatted": "7 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg",
+      "image_caption": "Матеріали Engadget / Офіційний реліз",
+      "summary": "Компанія Apex Compute випустила бета-версію технології генерації кадрів Apex Neural Rendering (ANR), яка здатна конкурувати з популярним рішенням від NVIDIA та працювати на обладнанні різних виробників.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33286,
       "slug": "holovni-zastosunky-dlya-meta-quest-yak-rozshyryty-mozhlyvosti-har",
       "title": "Головні застосунки для Meta Quest: як розширити можливості гарнітури поза межами ігор",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Ваш шоломи віртуальної реальності здатні набагато більше, ніж просто запускати ігри на кшталт Batman: Arkham Shadow чи Tetris Effect: Connected. Сучасна екосистема пропонує безліч досвідів, які здатні розважити, навчити чи надихнути.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Функція Locked Folder у Google Photos дозволяє надійно приховати особисті знімки від сторонніх очей та інших застосунків.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/6/6/336608/664f4aacc8b743a6cc077950122b102a.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Компанія NVIDIA розробила спеціалізовану обчислювальну систему Kyber Galaxy, призначену для роботи безпосередньо у космічних дата-центрах.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 29993,
-      "slug": "apple-proty-openai-novyy-vytok-huchnoho-skandalu",
-      "title": "Apple проти OpenAI: новий виток гучного скандалу",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-01T08:49:46Z",
-      "date_formatted": "1 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/40/13/91/08/derived/d67c0d43b4684deddea215665b06d2c7.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Корпорація Apple заявила у федеральному суді США, що ідентифікувала щонайменше 481 комерційну таємницю, які були незаконно привласнені. У Купертіно назвали цю цифру лише «верхівкою айсберга» у масштабній справі про переманювання ключових інженерів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
