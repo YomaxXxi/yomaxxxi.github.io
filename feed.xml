@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:06:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:20:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: tt-a1i/archify — Перетворює будь-який код, план чи ідею на інтерактивні діаграми та архітектурні огляди</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-tt-a1iarchify-peretvoryuye-bud-yakyy-kod-plan/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-tt-a1iarchify-peretvoryuye-bud-yakyy-kod-plan/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:20:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>У чому суть? Архітектура великих репозиторіїв часто стає чорною скринькою для нових розробників. Archify вирішує цей біль, перетворюючи код чи ідеї на інтерактивні візуалізації, діаграми та відео-огляди за кілька секунд.</description>
+    </item>
     <item>
       <title>Український розробник запустив віртуальне котокафе Murko для зняття стресу</title>
       <link>https://yomaxxxi.github.io/news/ukrayinskyy-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlya-znya/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 07:54:12 +0000</pubDate>
       <category>Техніка</category>
       <description>Флагманський смартфон Oppo Find X10 невдовзі з&#x27;явиться на британському ринку у свіжому стильному виконанні Olive Green. Реліз запланований вже на наступний тиждень, 10 грудня.</description>
-    </item>
-    <item>
-      <title>contextzip: пакування кодової бази для безкоштовних чатів зі штучним інтелектом</title>
-      <link>https://yomaxxxi.github.io/news/contextzip-pakuvannya-kodovoyi-bazy-dlya-bezkoshtovnykh-chativ-zi/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/contextzip-pakuvannya-kodovoyi-bazy-dlya-bezkoshtovnykh-chativ-zi/</guid>
-      <pubDate>Sat, 05 Dec 2026 07:36:54 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Розробники часто стикаються з рутинною проблемою під час роботи з вебверсіями моделей: потрібно вручну збирати потрібні файли, виключати зайві директорії на кшталт node_modules, архівувати проєкт та завантажувати його. Процес зворотного перенесення змін від штучного інтелекту ще болючіший, адже доводиться вручну оновлювати кожен файл, ризикуючи затерти власні правки, зроблені паралельно. Новий інструмент вирішує цей біль у два боки без використання платних підписок чи API-ключів.</description>
     </item>
   </channel>
 </rss>

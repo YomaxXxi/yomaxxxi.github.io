@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33419,
+      "slug": "github-perlyna-dnya-tt-a1iarchify-peretvoryuye-bud-yakyy-kod-plan",
+      "title": "GitHub-перлина дня: tt-a1i/archify — Перетворює будь-який код, план чи ідею на інтерактивні діаграми та архітектурні огляди",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-07T09:20:01Z",
+      "date_formatted": "7 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/tt-a1i/archify",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "У чому суть? Архітектура великих репозиторіїв часто стає чорною скринькою для нових розробників. Archify вирішує цей біль, перетворюючи код чи ідеї на інтерактивні візуалізації, діаграми та відео-огляди за кілька секунд.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/tt-a1i/archify",
+      "github_repo": "tt-a1i/archify"
+    },
+    {
       "id": 33413,
       "slug": "ukrayinskyy-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlya-znya",
       "title": "Український розробник запустив віртуальне котокафе Murko для зняття стресу",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "IT-спеціаліст Сергій Сідлецький презентував антистрес-проєкт Murko — перше віртуальне котокафе, створене для відпочинку від щоденного інформаційного перевантаження.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Сучасні AI-агенти для написання коду стають надзвичайно корисними, коли отримують доступ до повсякденних API-ключів, проте надання їм прав на робочі середовища (production) несе величезні ризики. Щоб уникнути випадкових помилок, несанкціонованого доступу або самовільних дій фонових завдань, розробник представив інструмент Agent-keyring для середовища Claude Code.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/Skyxu-001/agent-keyring",
       "github_repo": "Skyxu-001/agent-keyring"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/acepro1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Компанія Insta360 представила нову флагманську екшн-камеру Ace Pro 3, яка отримала серйозні апаратні оновлення для зйомки як динамічного відео, так і високоякісних фото.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30187,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-znimni-akumulyatory",
-      "title": "Технології, які ми втратили: Знімні акумулятори",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-01T12:50:28Z",
-      "date_formatted": "1 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/LG_Friends.jpg",
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "У золоту епоху мобільних технологій ми мали абсолютну свободу: ніяких павербанків, важких дротів та пошуків розетки в місті. У кишені куртки просто лежала запасна тонка батарейка вагою всього 40 грамів. Телефон розрядився в нуль? Десять секунд — і у вас знову стовідсотковий заряд без очікування біля розетки.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
