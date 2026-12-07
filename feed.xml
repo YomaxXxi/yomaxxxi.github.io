@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:00:05 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Мегазлиття SpaceX та Tesla скасовано: чому угода на $3.5 трлн розпалася ще до старту</title>
+      <link>https://yomaxxxi.github.io/news/mehazlyttya-spacex-ta-tesla-skasovano-chomu-uhoda-na-35-trln-rozp/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mehazlyttya-spacex-ta-tesla-skasovano-chomu-uhoda-na-35-trln-rozp/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:05 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Найбільше корпоративне поглинання в історії офіційно закрите, так і не розпочавшись повноцінно.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Магнітні модулі Moto Mods</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-mahnitni-moduli-moto-mods/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 12:26:36 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Компанія Claris анонсувала випуск Agentic Development Kit для FileMaker, що дозволяє розробникам підключати передові інструменти ШІ безпосередньо до робочих процесів платформи.</description>
-    </item>
-    <item>
-      <title>Незвичайний кейс: власник авто діагностував поломку через Claude за звуком</title>
-      <link>https://yomaxxxi.github.io/news/nezvychaynyy-keys-vlasnyk-avto-diahnostuvav-polomku-cherez-claude/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nezvychaynyy-keys-vlasnyk-avto-diahnostuvav-polomku-cherez-claude/</guid>
-      <pubDate>Sat, 05 Dec 2026 11:23:04 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Штучний інтелект продовжує дивувати нестандартними сценаріями використання. Один із користувачів Reddit з ніком u/poetry_in_shm зміг знайти несправність в автомобілі за допомогою аудіозапису та AI-моделі Claude.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33619,
+      "slug": "mehazlyttya-spacex-ta-tesla-skasovano-chomu-uhoda-na-35-trln-rozp",
+      "title": "Мегазлиття SpaceX та Tesla скасовано: чому угода на $3.5 трлн розпалася ще до старту",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-07T14:00:05Z",
+      "date_formatted": "7 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1963530397.jpg?quality=90&strip=all&crop=0%2C10.749311534652%2C100%2C78.501376930696&w=1200",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Найбільше корпоративне поглинання в історії офіційно закрите, так і не розпочавшись повноцінно.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33568,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-mahnitni-moduli-moto-mods",
       "title": "Технології, які ми втратили: Магнітні модулі Moto Mods",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "Уявіть смартфон, який за секунду перетворюється на 70-дюймовий проєктор, професійну камеру з оптичним зумом чи потужну аудіоколонку. Це не фантастика, а екосистема Moto Mods від Motorola. Інженерам вдалося створити бездоганну модульну систему без громіздких чохлів чи потреби перезавантажувати гаджет.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія Oppo готує чергове покоління своїх топових смартфонів і, схоже, готує сюрприз для шанувальників бренду.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/d/0/336661/d060a7248641df3b63589df35a7f8076.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Корпорація Amazon презентувала Ergo — свою дебютну модель із відкритими вагами, створену спеціально для бізнесу та складних багаторівневих завдань.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30738,
-      "slug": "shtuchnyy-kod-proty-korporatsiy-yak-entuziast-vaybkodyv-pc-port-g",
-      "title": "Штучний код проти корпорацій: як ентузіаст вайбкодив PC-порт GTA 6 за допомогою Claude Code",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-02T06:15:41Z",
-      "date_formatted": "2 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/47/63/22/81/derived/da6ae85baad5bb10272cad032e40dab1.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Неочікувана драма розгорнулася навколо створення неофіційного порту гри для Windows завдяки ШІ-агентам.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
