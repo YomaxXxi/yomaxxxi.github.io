@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 33379,
+      "slug": "ugreen-finder-pro-rozumnyy-treker-iz-kolorovym-e-ink-ekranom",
+      "title": "Ugreen Finder Pro: розумний трекер із кольоровим E-ink екраном",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-07T08:00:35Z",
+      "date_formatted": "7 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/a/3/337388/a36ec5ffeb2f454f12e7ddb943e2f89f.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Компанія Ugreen представила прякрекурента AirTag, який отримав унікальну функцію — вбудований екран для виведення контактних даних власника.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33376,
       "slug": "agent-keyring-zakhyshchayemo-prodakshn-vid-avtonomnykh-ai-ahentiv",
       "title": "Agent-keyring: захищаємо продакшн від автономних AI-агентів за допомогою ручного схвалення",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Сучасні AI-агенти для написання коду стають надзвичайно корисними, коли отримують доступ до повсякденних API-ключів, проте надання їм прав на робочі середовища (production) несе величезні ризики. Щоб уникнути випадкових помилок, несанкціонованого доступу або самовільних дій фонових завдань, розробник представив інструмент Agent-keyring для середовища Claude Code.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/Skyxu-001/agent-keyring",
       "github_repo": "Skyxu-001/agent-keyring"
@@ -59,7 +80,7 @@
       "summary": "Ваш шоломи віртуальної реальності здатні набагато більше, ніж просто запускати ігри на кшталт Batman: Arkham Shadow чи Tetris Effect: Connected. Сучасна екосистема пропонує безліч досвідів, які здатні розважити, навчити чи надихнути.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/9/5/336610/9515101d603bafab4c798905541ddb47.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Згідно з новими даними Національного банку України, вітчизняний ІТ-сектор демонструє стабільні показники попри всі виклики.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30078,
-      "slug": "apple-zapalyuye-battersea-power-station-za-dopomohoyu-brytanskykh",
-      "title": "Apple запалює Battersea Power Station за допомогою британських користувачів iPad",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-01T11:10:44Z",
-      "date_formatted": "1 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-will-again-light-up-Battersea-Power-Station-for-Christmas-with-help-from-UK-iPad-users.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Компанія Apple відновлює святкову традицію та запрошує мешканців Великої Британії долучитися до створення масштабного різдвяного світлового шоу на фасаді лондонської електростанції Battersea.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

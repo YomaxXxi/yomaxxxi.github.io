@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:34:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:00:35 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ugreen Finder Pro: розумний трекер із кольоровим E-ink екраном</title>
+      <link>https://yomaxxxi.github.io/news/ugreen-finder-pro-rozumnyy-treker-iz-kolorovym-e-ink-ekranom/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ugreen-finder-pro-rozumnyy-treker-iz-kolorovym-e-ink-ekranom/</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:35 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Ugreen представила прякрекурента AirTag, який отримав унікальну функцію — вбудований екран для виведення контактних даних власника.</description>
+    </item>
     <item>
       <title>Agent-keyring: захищаємо продакшн від автономних AI-агентів за допомогою ручного схвалення</title>
       <link>https://yomaxxxi.github.io/news/agent-keyring-zakhyshchayemo-prodakshn-vid-avtonomnykh-ai-ahentiv/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 06:52:51 +0000</pubDate>
       <category>Техніка</category>
       <description>Сервіс продовжує завойовувати визнання кінокритиків, а головною рушійною силою цього сезону стали комедійні проєкти.</description>
-    </item>
-    <item>
-      <title>Samsung Galaxy S26 FE vs. Galaxy S26 Plus: битва флагманів</title>
-      <link>https://yomaxxxi.github.io/news/samsung-galaxy-s26-fe-vs-galaxy-s26-plus-bytva-flahmaniv/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/samsung-galaxy-s26-fe-vs-galaxy-s26-plus-bytva-flahmaniv/</guid>
-      <pubDate>Sat, 05 Dec 2026 05:23:41 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Порівнюємо дві популярні моделі від Samsung із 6.7&quot; екранами, щоб з&#x27;ясувати, чи варто переплачувати за старшу версію Plus чи краще обрати збалансовану Fan Edition.</description>
     </item>
   </channel>
 </rss>
