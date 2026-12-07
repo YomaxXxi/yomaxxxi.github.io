@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:43:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apple запускає Managed Financing: новий спосіб купівлі iPhone з обмеженнями у разі несплати</title>
+      <link>https://yomaxxxi.github.io/news/apple-zapuskaye-managed-financing-novyy-sposib-kupivli-iphone-z-o/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-zapuskaye-managed-financing-novyy-sposib-kupivli-iphone-z-o/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:43:01 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Apple представила альтернативний метод придбання смартфонів — програму Managed Financing, розроблену для спрощення оплати в розстрочку.</description>
+    </item>
     <item>
       <title>Несподіваний ребрендинг: наступна флагманська лінійка Oppo отримає назву Find X20</title>
       <link>https://yomaxxxi.github.io/news/nespodivanyy-rebrendynh-nastupna-flahmanska-liniyka-oppo-otrymaye/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 10:09:05 +0000</pubDate>
       <category>Геймінг</category>
       <description>Незалежний розробник кинув виклик екосистемі NVIDIA, випустивши сторонній стек генерації кадрів для ПК-ігор.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: unslothai/unsloth — Десктопний рушій для локального запуску та тренування LLM, що замінює дорогі хмарні платформи та складні CLI-інструменти</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-unslothaiunsloth-desktopnyy-rushiy-dlya-lokal/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-unslothaiunsloth-desktopnyy-rushiy-dlya-lokal/</guid>
-      <pubDate>Sat, 05 Dec 2026 09:50:01 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Розробники та дослідники постійно стикаються з болем налаштування середовищ для запуску локальних моделей: залежності CUDA, складнощі з обгортками для Python та відсутність якісного GUI. Проєкт закриває цю потребу раз і назавжди.</description>
     </item>
   </channel>
 </rss>
