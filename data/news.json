@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34430,
+      "slug": "yak-slukhaty-dovhi-statti-na-khodu-zamist-chytannya",
+      "title": "Як слухати довгі статті на ходу замість читання",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-08T14:22:59Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
+      "summary": "Лонгріди корисні, але часу на них часто немає. Цей гайд допоможе налаштувати перетворення будь-якого тексту на природне аудіо на смартфонах Android та iPhone за 5 хвилин.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34369,
       "slug": "redmagic-12-pro-otrymav-novyy-kolir-korpusu-skyfrost",
       "title": "RedMagic 12 Pro отримав новий колір корпусу Skyfrost",
@@ -1233,27 +1254,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/verge-ally-x20-sean-hollister-1-7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Спроби Microsoft об'єднати ПК та консольну екосистему стикаються з новими суворими реаліями ринку.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 31564,
-      "slug": "nikon-z70-novyy-flahman-sered-aps-c-kamer-iz-sensorom-na-41-mp-ta",
-      "title": "Nikon Z70: новий флагман серед APS-C камер із сенсором на 41 Мп та підтримкою 8K",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-03T09:32:27Z",
-      "date_formatted": "3 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.engadget.com/img/gallery/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/l-intro-1796292856.jpg",
-      "image_caption": "Матеріали Engadget / Офіційний реліз",
-      "summary": "Компанія Nikon офіційно представила беззеркальну камеру Z70 формату DX, яка очолює лінійку APS-C пристроїв та пропонує безкомпромісні можливості для професійних фотографів і відеографів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

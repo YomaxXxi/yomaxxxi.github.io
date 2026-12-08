@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:22:59 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Як слухати довгі статті на ходу замість читання</title>
+      <link>https://yomaxxxi.github.io/news/yak-slukhaty-dovhi-statti-na-khodu-zamist-chytannya/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-slukhaty-dovhi-statti-na-khodu-zamist-chytannya/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:22:59 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Лонгріди корисні, але часу на них часто немає. Цей гайд допоможе налаштувати перетворення будь-якого тексту на природне аудіо на смартфонах Android та iPhone за 5 хвилин.</description>
+    </item>
     <item>
       <title>RedMagic 12 Pro отримав новий колір корпусу Skyfrost</title>
       <link>https://yomaxxxi.github.io/news/redmagic-12-pro-otrymav-novyy-kolir-korpusu-skyfrost/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 12:34:48 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Framework оновила свій компактний лептоп, зробивши акцент на відкритій екосистемі та покращеній автономності.</description>
-    </item>
-    <item>
-      <title>Головні події тижня: заборона немаркованого ШІ, проблеми Samsung та нові анонси</title>
-      <link>https://yomaxxxi.github.io/news/holovni-podiyi-tyzhnya-zaborona-nemarkovanoho-shi-problemy-samsun/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/holovni-podiyi-tyzhnya-zaborona-nemarkovanoho-shi-problemy-samsun/</guid>
-      <pubDate>Sun, 06 Dec 2026 11:22:15 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Підсумковий огляд техноіндустрії демонструє чимало гучних тем: від рішень платформ Meta до судових позовів та анонсів гаджетів.</description>
     </item>
   </channel>
 </rss>
