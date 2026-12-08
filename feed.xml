@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:03:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:50:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Стереодинаміки BoomSound у смартфонах</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-stereodynamiky-boomsound-u-smartfon/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-stereodynamiky-boomsound-u-smartfon/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:50:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Коли у 2013 році вийшов HTC One M7, світ мобільного звуку змінився назавжди. Два симетричні динаміки на лицьовій панелі, спрямовані прямо на користувача, видавали такий потужний і чистий звук, що портативні колонки просто втрачали сенс. Це був справжній аудіофільський прорив у кишеньковому форматі.</description>
+    </item>
     <item>
       <title>Meta запустила ШІ-агент Muse в Apple CarPlay: розмови під час поїздки без доступу до керування авто</title>
       <link>https://yomaxxxi.github.io/news/meta-zapustyla-shi-ahent-muse-v-apple-carplay-rozmovy-pid-chas-po/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 10:03:34 +0000</pubDate>
       <category>Техніка</category>
       <description>Нове дослідження показало, що смарт-телевізори бренду Hisense збирають дані про те, що саме ви дивитесь чи у що граєте, та передають їх третім особам.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: Niko1221/Strata — потужний рушій локального інференсу великих AI-моделей для будь-якого споживчого заліза, що замінює дорогі хмарні API-підписки.</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-niko1221strata-potuzhnyy-rushiy-lokalnoho-inf/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-niko1221strata-potuzhnyy-rushiy-lokalnoho-inf/</guid>
-      <pubDate>Sun, 06 Dec 2026 09:20:00 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Розробники та ентузіасти часто стикаються з обмеженнями хмарних AI-сервісів через високу вартість, загрозу конфіденційності даних та залежність від інтернету. Strata закриває цей біль, пропонуючи надійну безкоштовну self-hosted заміну комерційним SaaS-платформам для роботи з текстом, кодом та зображеннями.</description>
     </item>
   </channel>
 </rss>
