@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34045,
+      "slug": "samsung-galaxy-a58-pershi-rendery-rozkryvayut-dyzayn-ta-kharakter",
+      "title": "Samsung Galaxy A58: перші рендери розкривають дизайн та характеристики майбутньої новинки",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-08T04:23:21Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a58-renders-leak/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Компанія Samsung активно працює над наступником моделі Galaxy A57, а в мережі вже з'явилися CAD-рендери майбутнього смартфона Galaxy A58, які демонструють помітні зміни у зовнішньому вигляді.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 33731,
       "slug": "github-perlyna-dnya-jackweneropencli-peretvoryuye-bud-yakyy-sayt-",
       "title": "GitHub-перлина дня: jackwener/OpenCLI — Перетворює будь-який сайт на CLI та дає змогу AI-агентам керувати вашим залогіненим браузером!",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Розробники та користувачі часто стикаються з болем відсутності нормальних API на популярних платформах. Писати кастомні парсери чи налаштовувати важкий Selenium надто довго, а комерційні SaaS для автоматизації коштують чимало.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/jackwener/OpenCLI",
       "github_repo": "jackwener/OpenCLI"
@@ -59,7 +80,7 @@
       "summary": "Найбільше корпоративне поглинання в історії офіційно закрите, так і не розпочавшись повноцінно.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/c/7/336663/c726ce6bf15d99743f78e95d2a5b7fb2.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Корпорація Microsoft активно веде переговори про продаж французької студії Arkane Lyon невідомому покупцеві, через що реліз амбітного екшену довелося суттєво зрушити у часі.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30803,
-      "slug": "u-viber-zyavylasya-mozhlyvist-vystavlyaty-rakhunky-ta-pryymaty-op",
-      "title": "У Viber з’явилася можливість виставляти рахунки та приймати оплату прямо в чатах",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-02T08:25:56Z",
-      "date_formatted": "2 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/40/29/58/27/derived/a8e09985665a8f862c901bcbb56de62c.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Українські підприємці тепер можуть суттєво спростити розрахунки з клієнтами безпосередньо в месенджері.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

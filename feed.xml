@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:23:21 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Samsung Galaxy A58: перші рендери розкривають дизайн та характеристики майбутньої новинки</title>
+      <link>https://yomaxxxi.github.io/news/samsung-galaxy-a58-pershi-rendery-rozkryvayut-dyzayn-ta-kharakter/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/samsung-galaxy-a58-pershi-rendery-rozkryvayut-dyzayn-ta-kharakter/</guid>
+      <pubDate>Tue, 08 Dec 2026 04:23:21 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Samsung активно працює над наступником моделі Galaxy A57, а в мережі вже з&#x27;явилися CAD-рендери майбутнього смартфона Galaxy A58, які демонструють помітні зміни у зовнішньому вигляді.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: jackwener/OpenCLI — Перетворює будь-який сайт на CLI та дає змогу AI-агентам керувати вашим залогіненим браузером!</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-jackweneropencli-peretvoryuye-bud-yakyy-sayt-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 14:23:02 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Багато додатків тримають GPS увімкненим постійно, навіть коли ви ними не користуєтеся. Через це телефон швидко розряджається. Цей гайд допоможе знайти такі програми, обмежити доступ до геоданих і суттєво подовжити час роботи від одного заряду.</description>
-    </item>
-    <item>
-      <title>Meta анонсувала підтримку сторонніх групових чатів у WhatsApp для європейських користувачів</title>
-      <link>https://yomaxxxi.github.io/news/meta-anonsuvala-pidtrymku-storonnikh-hrupovykh-chativ-u-whatsapp-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/meta-anonsuvala-pidtrymku-storonnikh-hrupovykh-chativ-u-whatsapp-/</guid>
-      <pubDate>Sat, 05 Dec 2026 13:46:58 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Meta зробила новий крок у виконанні вимог європейського закону про цифрові ринки DMA, розширивши можливості інтероперабельності у месенджері WhatsApp.</description>
     </item>
   </channel>
 </rss>
