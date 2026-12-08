@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34114,
+      "slug": "chatgpt-znovu-znaye-vashe-imya-openai-vypuskaye-vypravlennya",
+      "title": "ChatGPT знову знає ваше ім'я: OpenAI випускає виправлення",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-08T08:35:37Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-6.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Користувачі помітили, що чат-бот раптово перестав звертатися до них на ім'я, але розробники вже розгортають виправлення цієї проблеми.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34106,
       "slug": "show-hn-alternatyva-zastarilomu-crunchbase-dlya-vidstezhennya-inv",
       "title": "Show HN: альтернатива застарілому Crunchbase для відстеження інвестицій",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Світ венчурного капіталу та технологічних інвестицій завжди тримався на актуальних даних про фінансування стартапів. Проте ключові платформи минулого поступово закрилися за жорсткими пейволлами, змушуючи розробників та аналітиків шукати нові шляхи для моніторингу ринку. Тепер ситуація змінюється завдяки появі спеціалізованих агентів та нових відкритих інструментів, які дозволяють автоматизувати цей процес.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Головний клієнт для запусків ігор Valve на мобільних пристроях отримав масштабне оновлення, яке суттєво спрощує налаштування та розширює сумісність із застарілим і новим залозом.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/december-android-drop-new-features/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Google випустила чергове масштабне оновлення для мобільної ОС, яке додає низку довгоочікуваних інструментів та покращень безпеки для користувачів по всьому світу.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 31004,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-rgb-indykator-spovishchen",
-      "title": "Технології, які ми втратили: RGB-індикатор сповіщень",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-02T12:50:28Z",
-      "date_formatted": "2 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "Ця крихітна лампочка під екраном дарувала повний контроль над життям без жодного дотику до смартфона. Ви просто кидали погляд на стіл і чітко знали: зелений пульс — це робочий чат, синій — месенджер, а червоний кричить про сілу батарею.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
