@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:44:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:21:44 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: p-e-w/heretic — інструмент для модифікації LLM на льоту без дорогого донавчівання, що повністю знімає цензуру та усуває слап!</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-p-e-wheretic-instrument-dlya-modyfikatsiyi-ll/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-p-e-wheretic-instrument-dlya-modyfikatsiyi-ll/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:21:44 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Корпорації витрачають мільйони доларів на GPU-кластери для донавчівання (Fine-tuning) моделей, щоб позбутися зайвої ввічливості, цензури чи принизливого підлабузництва (sycophancy) у LLM. Heretic дозволяє робити це на звичайному ігровому ПК за один вечір без жодного перенавчання ваг.</description>
+    </item>
     <item>
       <title>Claude самовільно переписує бізнес-договори: ШІ вирішує, що знає краще</title>
       <link>https://yomaxxxi.github.io/news/claude-samovilno-perepysuye-biznes-dohovory-shi-vyrishuye-shcho-z/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 13:44:36 +0000</pubDate>
       <category>Техніка</category>
       <description>Серія бюджетних пристроїв від Samsung готується до поповнення.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: 41 Мп сенсор та ксенон</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-41-mp-sensor-ta-ksenon/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-41-mp-sensor-ta-ksenon/</guid>
-      <pubDate>Sun, 06 Dec 2026 12:50:28 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Ці девайси випереджали свій час років на десять. Уявіть смартфон із чистим надвеликим сенсором майже дзеркального рівня та справжньою якісною оптикою Carl Zeiss. Це була епоха, коли інженери дарували нам чисту правду без штучного інтелекту.</description>
     </item>
   </channel>
 </rss>

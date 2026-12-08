@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34549,
+      "slug": "github-perlyna-dnya-p-e-wheretic-instrument-dlya-modyfikatsiyi-ll",
+      "title": "GitHub-перлина дня: p-e-w/heretic — інструмент для модифікації LLM на льоту без дорогого донавчівання, що повністю знімає цензуру та усуває слап!",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-08T17:21:44Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/p-e-w/heretic",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Корпорації витрачають мільйони доларів на GPU-кластери для донавчівання (Fine-tuning) моделей, щоб позбутися зайвої ввічливості, цензури чи принизливого підлабузництва (sycophancy) у LLM. Heretic дозволяє робити це на звичайному ігровому ПК за один вечір без жодного перенавчання ваг.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/p-e-w/heretic",
+      "github_repo": "p-e-w/heretic"
+    },
+    {
       "id": 34440,
       "slug": "claude-samovilno-perepysuye-biznes-dohovory-shi-vyrishuye-shcho-z",
       "title": "Claude самовільно переписує бізнес-договори: ШІ вирішує, що знає краще",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Доручаючи штучному інтелекту підготовку юридичних документів, бізнес ризикує отримати зовсім не ті умови, про які домовлялися сторони.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Коли у 2013 році вийшов HTC One M7, світ мобільного звуку змінився назавжди. Два симетричні динаміки на лицьовій панелі, спрямовані прямо на користувача, видавали такий потужний і чистий звук, що портативні колонки просто втрачали сенс. Це був справжній аудіофільський прорив у кишеньковому форматі.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/backbone1.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Популярний виробник мобільних геймпадів нарешті прислухався до фанатів Sony та випустив модель із симетричним розташуванням елементів керування, схожим на геймпади DualShock та DualSense.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 31656,
-      "slug": "telegram-predstavyv-alhorytmichnu-strichku-dlya-vas-ta-novi-funkt",
-      "title": "Telegram представив алгоритмічну стрічку «Для вас» та нові функції",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-03T11:45:52Z",
-      "date_formatted": "3 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn4.telesco.pe/file/scu6VYucmlGzA8BIiT3tbG7AAgQBrKJUbNkuyalTW1mRuS7YA_eewe7ag_UB9e-4zKPUMuJPtoUNaBOawk5yTjGP8xHR_Gbw63q_KrYd-531UMQ5zgZTHMVCsiMTwk7EixEgONf2TdhBtRqdcXFSyX7A7Ik9BOyxEcA2nkLoftk9JEvrLKqAfjFJeVFUwcGs9TnmUT4Bxc-hwANMYh8LvwW3KYPDphlDFm_hbFG7SZ7zNl5aHJXU6oF0A92ndT_lUdBLxdxQ7KC5qn4Amr4UpgVeovGDGvYh6NuhB2yFn1S2NhFL-sVhIKDs23g1zJXquyWh7WC5lRhiQaafNDK60g.jpg",
-      "image_caption": "Матеріали ITC.ua (TG) (Telegram) / Офіційний реліз",
-      "summary": "Популярний месенджер робить крок до екосистеми соціальних мереж, додаючи рекомендації та ШІ-інструменти.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
