@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:23:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:17:16 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DroidDeck 0.8.0: тепер запустити Steam на Android стало набагато простіше</title>
+      <link>https://yomaxxxi.github.io/news/droiddeck-080-teper-zapustyty-steam-na-android-stalo-nabahato-pro/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/droiddeck-080-teper-zapustyty-steam-na-android-stalo-nabahato-pro/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:17:16 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Головний клієнт для запусків ігор Valve на мобільних пристроях отримав масштабне оновлення, яке суттєво спрощує налаштування та розширює сумісність із застарілим і новим залозом.</description>
+    </item>
     <item>
       <title>Samsung Galaxy A58: перші рендери розкривають дизайн та характеристики майбутньої новинки</title>
       <link>https://yomaxxxi.github.io/news/samsung-galaxy-a58-pershi-rendery-rozkryvayut-dyzayn-ta-kharakter/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 15:06:42 +0000</pubDate>
       <category>Техніка</category>
       <description>Нова розробка відкриває можливість запускати екосистемні застосунки Apple на ПК під керуванням Windows 10 та Windows 11.</description>
-    </item>
-    <item>
-      <title>Як вимкнути фонову геолокацію і врятувати батарею смартфона</title>
-      <link>https://yomaxxxi.github.io/news/yak-vymknuty-fonovu-heolokatsiyu-i-vryatuvaty-batareyu-smartfona/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-vymknuty-fonovu-heolokatsiyu-i-vryatuvaty-batareyu-smartfona/</guid>
-      <pubDate>Sat, 05 Dec 2026 14:23:02 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Багато додатків тримають GPS увімкненим постійно, навіть коли ви ними не користуєтеся. Через це телефон швидко розряджається. Цей гайд допоможе знайти такі програми, обмежити доступ до геоданих і суттєво подовжити час роботи від одного заряду.</description>
     </item>
   </channel>
 </rss>

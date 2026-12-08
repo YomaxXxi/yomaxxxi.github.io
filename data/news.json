@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34058,
+      "slug": "droiddeck-080-teper-zapustyty-steam-na-android-stalo-nabahato-pro",
+      "title": "DroidDeck 0.8.0: тепер запустити Steam на Android стало набагато простіше",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-08T06:17:16Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/DroidDeck-on-Retroid-Pocket-G2-scaled.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Головний клієнт для запусків ігор Valve на мобільних пристроях отримав масштабне оновлення, яке суттєво спрощує налаштування та розширює сумісність із застарілим і новим залозом.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34045,
       "slug": "samsung-galaxy-a58-pershi-rendery-rozkryvayut-dyzayn-ta-kharakter",
       "title": "Samsung Galaxy A58: перші рендери розкривають дизайн та характеристики майбутньої новинки",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Samsung активно працює над наступником моделі Galaxy A57, а в мережі вже з'явилися CAD-рендери майбутнього смартфона Galaxy A58, які демонструють помітні зміни у зовнішньому вигляді.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Коли працюєш над великим текстом, стандартні моделі на кшталт Notion AI намагаються переписати твої розділи занадто «роботизованим» стилем. Foolscap діє інакше: він глибоко аналізує твій рукопис, підказує слабкі місця та дає доречні поради, але принципово не генерує текст замість тебе, зберігаючи унікальний стиль та автентичність.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/5/a/336665/5a7dda2cd1391ca8bf346af2f5f46324.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Колишній дослідник компанії Шая Заркеш опублікував гучний відкритий лист, у якому заявив, що прагнення забезпечити безпеку штучного інтелекту перетворилося для Anthropic на моральне виправдання участі в глобальних перегонах технологій.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30807,
-      "slug": "xbox-nablyzhayetsya-do-prodazhu-arkane-lyon-marvels-blade-perenes",
-      "title": "XBOX наближається до продажу Arkane Lyon: Marvel's Blade перенесли на 2028 рік",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-02T09:30:38Z",
-      "date_formatted": "2 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/c/7/336663/c726ce6bf15d99743f78e95d2a5b7fb2.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Корпорація Microsoft активно веде переговори про продаж французької студії Arkane Lyon невідомому покупцеві, через що реліз амбітного екшену довелося суттєво зрушити у часі.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
