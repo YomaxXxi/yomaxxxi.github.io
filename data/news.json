@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34156,
+      "slug": "apple-tv-nareshti-otrymav-zastavky-z-serialiv-pislya-dvokh-rokiv-",
+      "title": "Apple TV нарешті отримав заставки з серіалів після двох років очікування",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-08T09:39:59Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-new-aerials.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Компанія випускає оновлення tvOS 27.3, яке приносить довгоочікувані нововведення для заставок екрана.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34151,
       "slug": "github-perlyna-dnya-ruvnetruflo-potuzhnyy-meta-freymvork-dlya-roz",
       "title": "GitHub-перлина дня: ruvnet/ruflo — Потужний мета-фреймворк для розгортання та оркестрації автономних агентних роїв (Agent Harness). Заміна дорогим корпоративним платформам автоматизації LLM-воркфлоу",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Розробники масово впроваджують AI-агентів, але координація кількох моделей, управління їхньою пам'яттю та інтеграція в реальні пайплайни перетворюється на хаос. RuFlo закриває цей біль, пропонуючи готовий мета-харес для Claude Code, Codex та інших клієнтів. Проєкт стрімко злетів у тренди завдяки унікальній екосистемі з 98 попередньо налаштованими агентами та повною підтримкою Model Context Protocol (MCP).",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/ruvnet/ruflo",
       "github_repo": "ruvnet/ruflo"
@@ -59,7 +80,7 @@
       "summary": "Світ венчурного капіталу та технологічних інвестицій завжди тримався на актуальних даних про фінансування стартапів. Проте ключові платформи минулого поступово закрилися за жорсткими пейволлами, змушуючи розробників та аналітиків шукати нові шляхи для моніторингу ринку. Тепер ситуація змінюється завдяки появі спеціалізованих агентів та нових відкритих інструментів, які дозволяють автоматизувати цей процес.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 31143,
-      "slug": "mikro-shi-dnya-hob-lokalna-ta-povnistyu-pryvatna-alternatyva-chat",
-      "title": "Мікро-ШІ дня: Hob — локальна та повністю приватна альтернатива ChatGPT",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-02T14:51:41Z",
-      "date_formatted": "2 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://repository-images.githubusercontent.com/1419901875/bef3a5ac-8f6b-4f29-8f2a-30f31c1771d7",
-      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
-      "summary": "Захистити свої дані під час роботи зі штучним інтелектом тепер можна без складного налаштування термінала. Hob повністю замінює хмарний ChatGPT, запускаючи відкриті моделі прямо на вашому комп'ютері без відправки будь-якої інформації у сторонні хмари.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/FrigadeHQ/hob",
-      "github_repo": "FrigadeHQ/hob"
     }
   ]
 }
