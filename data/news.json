@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34203,
+      "slug": "tukoni-forest-keepers-ocholyla-top-ukrayinskykh-indi-ihor-2026-ro",
+      "title": "Tukoni: Forest Keepers очолила топ українських інді-ігор 2026 року",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-08T10:53:10Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/32/92/75/77/derived/8c6c6595a8d73eee1580ce89b5b575fd.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Затишна пригодницька гра від команди Dream Operator стала беззаперечним лідером серед вітчизняних незалежних проєктів поточного року.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34156,
       "slug": "apple-tv-nareshti-otrymav-zastavky-z-serialiv-pislya-dvokh-rokiv-",
       "title": "Apple TV нарешті отримав заставки з серіалів після двох років очікування",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Компанія випускає оновлення tvOS 27.3, яке приносить довгоочікувані нововведення для заставок екрана.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Користувачі помітили, що чат-бот раптово перестав звертатися до них на ім'я, але розробники вже розгортають виправлення цієї проблеми.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/gemini-4-live/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія випускає нове покоління штучного інтелекту, яке робить розмови в реальному часі та синхронний переклад миттєвими завдяки рекордній швидкості відповіді.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 31443,
-      "slug": "tit-tetter-proty-dzhensena-khuayna-chomu-heneralnyy-yuryst-nvidia",
-      "title": "Тіт Теттер проти Дженсена Хуайна: чому генеральний юрист Nvidia змусив CEO виглядати ще гірше в очах Конгресу",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-03T06:06:12Z",
-      "date_formatted": "3 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_caption": "Матеріали The Verge / Офіційний реліз",
-      "summary": "Нещодавнє 11-годинне спілкування керівництва Nvidia з комітетом Палати представників США обернулося новими запитаннями до техногіганта.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
