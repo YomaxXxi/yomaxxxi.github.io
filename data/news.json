@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34102,
+      "slug": "sprobuyte-navaybkodyty-te-shcho-pochne-zaroblyaty-keys-zastosunku",
+      "title": "«Спробуйте навайбкодити те, що почне заробляти»: кейс застосунку для вивчення ПДР від Product Owner у mono",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-08T07:23:57Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/16/15/76/34/derived/498f09a33e0d38ecb90cb203ed519931.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Product Owner у mono Володимир Ульянов поділився успішним кейсом запуску власного пет-проєкту — сервісу «Біп» для підготовки до теоретичного іспиту з ПДР, який окупився всього за два тижні після релізу.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34058,
       "slug": "droiddeck-080-teper-zapustyty-steam-na-android-stalo-nabahato-pro",
       "title": "DroidDeck 0.8.0: тепер запустити Steam на Android стало набагато простіше",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Головний клієнт для запусків ігор Valve на мобільних пристроях отримав масштабне оновлення, яке суттєво спрощує налаштування та розширює сумісність із застарілим і новим залозом.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Розробники та користувачі часто стикаються з болем відсутності нормальних API на популярних платформах. Писати кастомні парсери чи налаштовувати важкий Selenium надто довго, а комерційні SaaS для автоматизації коштують чимало.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/jackwener/OpenCLI",
       "github_repo": "jackwener/OpenCLI"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Spotify_26W_EntryPoints_01_Color-1440x810-1.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Сервіс випустив щорічне масштабне оновлення статистики, яке пропонує ще більше аналітики про ваші слухацькі звички.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 30872,
-      "slug": "anthropic-pid-vohnem-krytyky-kolyshniy-spivrobitnyk-zvynuvatyv-ko",
-      "title": "Anthropic під вогнем критики: колишній співробітник звинуватив компанію в прискоренні небезпечних перегонів ШІ",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-02T10:34:34Z",
-      "date_formatted": "2 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/5/a/336665/5a7dda2cd1391ca8bf346af2f5f46324.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Колишній дослідник компанії Шая Заркеш опублікував гучний відкритий лист, у якому заявив, що прагнення забезпечити безпеку штучного інтелекту перетворилося для Anthropic на моральне виправдання участі в глобальних перегонах технологій.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
