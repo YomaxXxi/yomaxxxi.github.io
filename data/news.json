@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34151,
+      "slug": "github-perlyna-dnya-ruvnetruflo-potuzhnyy-meta-freymvork-dlya-roz",
+      "title": "GitHub-перлина дня: ruvnet/ruflo — Потужний мета-фреймворк для розгортання та оркестрації автономних агентних роїв (Agent Harness). Заміна дорогим корпоративним платформам автоматизації LLM-воркфлоу",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-08T09:20:02Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/ruvnet/ruflo",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Розробники масово впроваджують AI-агентів, але координація кількох моделей, управління їхньою пам'яттю та інтеграція в реальні пайплайни перетворюється на хаос. RuFlo закриває цей біль, пропонуючи готовий мета-харес для Claude Code, Codex та інших клієнтів. Проєкт стрімко злетів у тренди завдяки унікальній екосистемі з 98 попередньо налаштованими агентами та повною підтримкою Model Context Protocol (MCP).",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/ruvnet/ruflo",
+      "github_repo": "ruvnet/ruflo"
+    },
+    {
       "id": 34114,
       "slug": "chatgpt-znovu-znaye-vashe-imya-openai-vypuskaye-vypravlennya",
       "title": "ChatGPT знову знає ваше ім'я: OpenAI випускає виправлення",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Користувачі помітили, що чат-бот раптово перестав звертатися до них на ім'я, але розробники вже розгортають виправлення цієї проблеми.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Product Owner у mono Володимир Ульянов поділився успішним кейсом запуску власного пет-проєкту — сервісу «Біп» для підготовки до теоретичного іспиту з ПДР, який окупився всього за два тижні після релізу.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/FrigadeHQ/hob",
       "github_repo": "FrigadeHQ/hob"
-    },
-    {
-      "id": 31030,
-      "slug": "hlobalne-onovlennya-google-predstavleno-hrudnevyy-android-drop-iz",
-      "title": "Глобальне оновлення Google: представлено грудневий Android Drop із сімома новими функціями",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-02T13:41:24Z",
-      "date_formatted": "2 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/december-android-drop-new-features/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Google випустила чергове масштабне оновлення для мобільної ОС, яке додає низку довгоочікуваних інструментів та покращень безпеки для користувачів по всьому світу.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
