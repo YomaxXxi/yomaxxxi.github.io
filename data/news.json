@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34369,
+      "slug": "redmagic-12-pro-otrymav-novyy-kolir-korpusu-skyfrost",
+      "title": "RedMagic 12 Pro отримав новий колір корпусу Skyfrost",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-08T13:41:16Z",
+      "date_formatted": "8 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmagic-12-pro-skyfrost/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Бренд представив третю варіацію забарвлення для свого геймерського флагмана, яка вирізняється стильним блакитним відтінком.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34320,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-stereodynamiky-boomsound-u-smartfon",
       "title": "Технології, які ми втратили: Стереодинаміки BoomSound у смартфонах",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "Коли у 2013 році вийшов HTC One M7, світ мобільного звуку змінився назавжди. Два симетричні динаміки на лицьовій панелі, спрямовані прямо на користувача, видавали такий потужний і чистий звук, що портативні колонки просто втрачали сенс. Це був справжній аудіофільський прорив у кишеньковому форматі.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Затишна пригодницька гра від команди Dream Operator стала беззаперечним лідером серед вітчизняних незалежних проєктів поточного року.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://www.engadget.com/img/gallery/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/l-intro-1796292856.jpg",
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Компанія Nikon офіційно представила беззеркальну камеру Z70 формату DX, яка очолює лінійку APS-C пристроїв та пропонує безкомпромісні можливості для професійних фотографів і відеографів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 31547,
-      "slug": "directstorage-14-kompresiya-zstd-ta-zmenshennya-tekstur-na-50",
-      "title": "DirectStorage 1.4: компресія Zstd та зменшення текстур на 50%",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-03T08:30:48Z",
-      "date_formatted": "3 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-2000-80.jpg",
-      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
-      "summary": "Microsoft випустила оновлення DirectStorage 1.4 для ПК-гейминг екосистеми, яке приносить довгоочікуване впровадження стиснення Zstd та інструмент GACL для значного зменшення розміру ігрових активів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

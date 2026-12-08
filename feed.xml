@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:41:16 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RedMagic 12 Pro отримав новий колір корпусу Skyfrost</title>
+      <link>https://yomaxxxi.github.io/news/redmagic-12-pro-otrymav-novyy-kolir-korpusu-skyfrost/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/redmagic-12-pro-otrymav-novyy-kolir-korpusu-skyfrost/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:41:16 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Бренд представив третю варіацію забарвлення для свого геймерського флагмана, яка вирізняється стильним блакитним відтінком.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Стереодинаміки BoomSound у смартфонах</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-stereodynamiky-boomsound-u-smartfon/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 11:22:15 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Підсумковий огляд техноіндустрії демонструє чимало гучних тем: від рішень платформ Meta до судових позовів та анонсів гаджетів.</description>
-    </item>
-    <item>
-      <title>Приватність під загрозою: телевізори Hisense сканують ефір кожні 2.7 секунди</title>
-      <link>https://yomaxxxi.github.io/news/pryvatnist-pid-zahrozoyu-televizory-hisense-skanuyut-efir-kozhni-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/pryvatnist-pid-zahrozoyu-televizory-hisense-skanuyut-efir-kozhni-/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:03:34 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Нове дослідження показало, що смарт-телевізори бренду Hisense збирають дані про те, що саме ви дивитесь чи у що граєте, та передають їх третім особам.</description>
     </item>
   </channel>
 </rss>
