@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:19:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:00:46 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Український аналог Product Hunt: як працює платформа Spilno.tech</title>
+      <link>https://yomaxxxi.github.io/news/ukrayinskyy-analoh-product-hunt-yak-pratsyuye-platforma-spilnotec/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ukrayinskyy-analoh-product-hunt-yak-pratsyuye-platforma-spilnotec/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:46 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Засновники українських проєктів тепер мають власний майданчик для пошуку інвесторів, перших користувачів та однодумців без рекламного бюджету.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: elastic/elasticsearch — Розподілений RESTful пошуковий рушій для повнотекстового пошуку</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-elasticelasticsearch-rozpodilenyy-restful-pos/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 09:06:07 +0000</pubDate>
       <category>Техніка</category>
       <description>IT-спеціаліст Сергій Сідлецький презентував антистрес-проєкт Murko — перше віртуальне котокафе, створене для відпочинку від щоденного інформаційного перевантаження.</description>
-    </item>
-    <item>
-      <title>Ugreen Finder Pro: розумний трекер із кольоровим E-ink екраном</title>
-      <link>https://yomaxxxi.github.io/news/ugreen-finder-pro-rozumnyy-treker-iz-kolorovym-e-ink-ekranom/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ugreen-finder-pro-rozumnyy-treker-iz-kolorovym-e-ink-ekranom/</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:35 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Ugreen представила прякрекурента AirTag, який отримав унікальну функцію — вбудований екран для виведення контактних даних власника.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34989,
+      "slug": "ukrayinskyy-analoh-product-hunt-yak-pratsyuye-platforma-spilnotec",
+      "title": "Український аналог Product Hunt: як працює платформа Spilno.tech",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-09T10:00:46Z",
+      "date_formatted": "9 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/89/28/18/92/derived/87ec37c828974da0bf28ef38638aaddb.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Засновники українських проєктів тепер мають власний майданчик для пошуку інвесторів, перших користувачів та однодумців без рекламного бюджету.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34974,
       "slug": "github-perlyna-dnya-elasticelasticsearch-rozpodilenyy-restful-pos",
       "title": "GitHub-перлина дня: elastic/elasticsearch — Розподілений RESTful пошуковий рушій для повнотекстового пошуку",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "У чому суть: Проєкт вирішує проблеми швидкого пошуку, аналітики та обробки гігантських масивів неструктурованих даних у реальному часі. Це потужна альтернатива дорогим корпоративним SaaS-рішенням для пошуку та логування.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/elastic/elasticsearch",
       "github_repo": "elastic/elasticsearch"
@@ -59,7 +80,7 @@
       "summary": "Українські суди тепер успішно конвертують сусідську лайку в цілком реальні гроші. Цифрова екосистема побутових конфліктів переходить у правову площину з матеріальною відповідальністю.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Сервіс продовжує завойовувати визнання кінокритиків, а головною рушійною силою цього сезону стали комедійні проєкти.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 32673,
-      "slug": "samsung-galaxy-s26-fe-vs-galaxy-s26-plus-bytva-flahmaniv",
-      "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus: битва флагманів",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-05T05:23:41Z",
-      "date_formatted": "5 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-s26-fe-vs-galaxy-s26-plus/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Порівнюємо дві популярні моделі від Samsung із 6.7\" екранами, щоб з'ясувати, чи варто переплачувати за старшу версію Plus чи краще обрати збалансовану Fan Edition.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
