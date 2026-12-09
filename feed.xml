@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:23:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:50:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Вбудований FM-трансмітер</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vbudovanyy-fm-transmiter/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vbudovanyy-fm-transmiter/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:50:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>У золоту епоху мобільних експериментів Nokia N79 чи Sony Ericsson вміли те, про що сучасні флагмани навіть не мріють. Вони перетворювали ваш трек-лист на повноцінну радіохвилю, яку ловила будь-яка магнітола без дротів.</description>
+    </item>
     <item>
       <title>AirDrop через Quick Share: підтримка вже на понад 60 Android-пристроях</title>
       <link>https://yomaxxxi.github.io/news/airdrop-cherez-quick-share-pidtrymka-vzhe-na-ponad-60-android-pry/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 11:30:07 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Oppo готує чергове покоління своїх топових смартфонів і, схоже, готує сюрприз для шанувальників бренду.</description>
-    </item>
-    <item>
-      <title>Motorola Razr Flex 27 засвітився на нових рендерах: що відомо про майбутню новинку</title>
-      <link>https://yomaxxxi.github.io/news/motorola-razr-flex-27-zasvityvsya-na-novykh-renderakh-shcho-vidom/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/motorola-razr-flex-27-zasvityvsya-na-novykh-renderakh-shcho-vidom/</guid>
-      <pubDate>Mon, 07 Dec 2026 10:24:22 +0000</pubDate>
-      <category>Техніка</category>
-      <description>У мережі з&#x27;явилися нові офіційні зображення майбутнього складного смартфона від Motorola, які розкривають дизайн та нові колірні рішення пристрою.</description>
     </item>
   </channel>
 </rss>
