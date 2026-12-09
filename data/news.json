@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34927,
+      "slug": "skyportal-vidkrytyy-instrument-dlya-diahnostyky-zboyiv-gpu-server",
+      "title": "Skyportal: відкритий інструмент для діагностики збоїв GPU-серверів",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-09T07:34:40Z",
+      "date_formatted": "9 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/f0a5ba83f03ba257c9da5c6d491eca386c7e8e7e758462638fee14d75f5ef68b/SkyportalAi/skyportalai",
+      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
+      "summary": "Управління складними кластерами та інфраструктурою для штучного інтелекту часто супроводжується несподіваними падіннями продуктивності, зростанням затримок або зникненням утилізації графічних чипів. Традиційний пошук причин через десятки різних дашбордів забирає дорогоцінний час інженерів та гальмує розгортання моделей. Новий проєкт розв'язує цю проблему за допомогою автоматизованого збору подій та кореляції даних у єдиному часовому просторі.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/SkyportalAi/skyportalai",
+      "github_repo": "SkyportalAi/skyportalai"
+    },
+    {
       "id": 34864,
       "slug": "xiaomi-18-rozkryto-yemnist-akumulyatora-chyp-ta-kharakterystyky-d",
       "title": "Xiaomi 18: розкрито ємність акумулятора, чип та характеристики дисплея",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Офіційний анонс базової моделі лінійки відбудеться вже 10 грудня 2026 року.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Корпорації витрачають мільйони доларів на GPU-кластери для донавчівання (Fine-tuning) моделей, щоб позбутися зайвої ввічливості, цензури чи принизливого підлабузництва (sycophancy) у LLM. Heretic дозволяє робити це на звичайному ігровому ПК за один вечір без жодного перенавчання ваг.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/p-e-w/heretic",
       "github_repo": "p-e-w/heretic"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/f/0/336814/f0b573f89c382f3068979563ac540e99.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Штучний інтелект зробив створення ігор доступнішим, але ринок магазину Valve зіткнувся з безпрецедентним захаращенням низькоякісними релізами.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 31843,
-      "slug": "yak-zrobyty-yakisnyy-skan-dokumenta-bez-storonnikh-zastosunkiv",
-      "title": "Як зробити якісний скан документа без сторонніх застосунків",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-03T14:23:00Z",
-      "date_formatted": "3 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
-      "summary": "Більше не потрібно завантажувати сторонні застосунки з тоннами реклами, щоб перетворити фото паспорта чи договору на чіткий PDF. Вбудовані інструменти у смартфонах роблять це за кілька секунд: прибирають тіні, вирівнюють краї та роблять текст контрастним.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

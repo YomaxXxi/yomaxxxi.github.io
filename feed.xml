@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:18:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:34:40 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Skyportal: відкритий інструмент для діагностики збоїв GPU-серверів</title>
+      <link>https://yomaxxxi.github.io/news/skyportal-vidkrytyy-instrument-dlya-diahnostyky-zboyiv-gpu-server/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/skyportal-vidkrytyy-instrument-dlya-diahnostyky-zboyiv-gpu-server/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:34:40 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Управління складними кластерами та інфраструктурою для штучного інтелекту часто супроводжується несподіваними падіннями продуктивності, зростанням затримок або зникненням утилізації графічних чипів. Традиційний пошук причин через десятки різних дашбордів забирає дорогоцінний час інженерів та гальмує розгортання моделей. Новий проєкт розв&#x27;язує цю проблему за допомогою автоматизованого збору подій та кореляції даних у єдиному часовому просторі.</description>
+    </item>
     <item>
       <title>Xiaomi 18: розкрито ємність акумулятора, чип та характеристики дисплея</title>
       <link>https://yomaxxxi.github.io/news/xiaomi-18-rozkryto-yemnist-akumulyatora-chyp-ta-kharakterystyky-d/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 05:22:33 +0000</pubDate>
       <category>Геймінг</category>
       <description>Ваш шоломи віртуальної реальності здатні набагато більше, ніж просто запускати ігри на кшталт Batman: Arkham Shadow чи Tetris Effect: Connected. Сучасна екосистема пропонує безліч досвідів, які здатні розважити, навчити чи надихнути.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: Infisical/infisical — Open-source платформа безпеки для управління секретами, сертифікатами та IAM, яка замінює дороговартісні HashiCorp Vault та AWS Secrets Manager</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-infisicalinfisical-open-source-platforma-bezp/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-infisicalinfisical-open-source-platforma-bezp/</guid>
-      <pubDate>Sun, 06 Dec 2026 15:50:00 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Розробники та DevOps-інженери щодня стикаються з хаосом: API-ключі в .env файлах, паролі в месенджерах і застарілі корпоративні рішення, які коштують статки. Infisical закриває цей біль, пропонуючи єдиний самохостинговий центр керування секретами, сертифікатами та доступом ШІ-агентів.</description>
     </item>
   </channel>
 </rss>
