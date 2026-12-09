@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34852,
+      "slug": "google-photos-hotuye-avtomatyzatsiyu-zyavytsya-funktsiya-schedule",
+      "title": "Google Photos готує автоматизацію: з'явиться функція Scheduled tasks",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-09T04:29:11Z",
+      "date_formatted": "9 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2023/04/Google-Photos-logo-on-smartphone-Stock-photo.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "У популярному сервісі від Google розробляється інструмент для автоматичного виконання рутинних завдань за розкладом.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34549,
       "slug": "github-perlyna-dnya-p-e-wheretic-instrument-dlya-modyfikatsiyi-ll",
       "title": "GitHub-перлина дня: p-e-w/heretic — інструмент для модифікації LLM на льоту без дорогого донавчівання, що повністю знімає цензуру та усуває слап!",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Корпорації витрачають мільйони доларів на GPU-кластери для донавчівання (Fine-tuning) моделей, щоб позбутися зайвої ввічливості, цензури чи принизливого підлабузництва (sycophancy) у LLM. Heretic дозволяє робити це на звичайному ігровому ПК за один вечір без жодного перенавчання ваг.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/p-e-w/heretic",
       "github_repo": "p-e-w/heretic"
@@ -80,7 +101,7 @@
       "summary": "Бренд представив третю варіацію забарвлення для свого геймерського флагмана, яка вирізняється стильним блакитним відтінком.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/m7-chip-mockup.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Інсайдерські звіти вказують на прискорений графік виходу наступного покоління кремнію від Apple.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 31721,
-      "slug": "kompaniya-backbone-vypustyla-novyy-mobilnyy-kontroler-backbone-ne",
-      "title": "Компанія Backbone випустила новий мобільний контролер Backbone Neo у стилістики PlayStation із симетричними стіками",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-03T12:49:11Z",
-      "date_formatted": "3 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/backbone1.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
-      "image_caption": "Матеріали The Verge / Офіційний реліз",
-      "summary": "Популярний виробник мобільних геймпадів нарешті прислухався до фанатів Sony та випустив модель із симетричним розташуванням елементів керування, схожим на геймпади DualShock та DualSense.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

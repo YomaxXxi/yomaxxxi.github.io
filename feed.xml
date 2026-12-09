@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:21:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:29:11 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Photos готує автоматизацію: з&#x27;явиться функція Scheduled tasks</title>
+      <link>https://yomaxxxi.github.io/news/google-photos-hotuye-avtomatyzatsiyu-zyavytsya-funktsiya-schedule/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-photos-hotuye-avtomatyzatsiyu-zyavytsya-funktsiya-schedule/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:29:11 +0000</pubDate>
+      <category>Техніка</category>
+      <description>У популярному сервісі від Google розробляється інструмент для автоматичного виконання рутинних завдань за розкладом.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: p-e-w/heretic — інструмент для модифікації LLM на льоту без дорогого донавчівання, що повністю знімає цензуру та усуває слап!</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-p-e-wheretic-instrument-dlya-modyfikatsiyi-ll/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 14:59:49 +0000</pubDate>
       <category>Техніка</category>
       <description>Функція Locked Folder у Google Photos дозволяє надійно приховати особисті знімки від сторонніх очей та інших застосунків.</description>
-    </item>
-    <item>
-      <title>Samsung Galaxy A18 5G: стали відомі офіційні кольори майбутньої новинки</title>
-      <link>https://yomaxxxi.github.io/news/samsung-galaxy-a18-5g-staly-vidomi-ofitsiyni-kolory-maybutnoyi-no/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/samsung-galaxy-a18-5g-staly-vidomi-ofitsiyni-kolory-maybutnoyi-no/</guid>
-      <pubDate>Sun, 06 Dec 2026 13:44:36 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Серія бюджетних пристроїв від Samsung готується до поповнення.</description>
     </item>
   </channel>
 </rss>
