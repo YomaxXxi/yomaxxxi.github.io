@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:29:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:18:08 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Xiaomi 18: розкрито ємність акумулятора, чип та характеристики дисплея</title>
+      <link>https://yomaxxxi.github.io/news/xiaomi-18-rozkryto-yemnist-akumulyatora-chyp-ta-kharakterystyky-d/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xiaomi-18-rozkryto-yemnist-akumulyatora-chyp-ta-kharakterystyky-d/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:18:08 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Офіційний анонс базової моделі лінійки відбудеться вже 10 грудня 2026 року.</description>
+    </item>
     <item>
       <title>Google Photos готує автоматизацію: з&#x27;явиться функція Scheduled tasks</title>
       <link>https://yomaxxxi.github.io/news/google-photos-hotuye-avtomatyzatsiyu-zyavytsya-funktsiya-schedule/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 06 Dec 2026 15:50:00 +0000</pubDate>
       <category>Open Source</category>
       <description>Розробники та DevOps-інженери щодня стикаються з хаосом: API-ключі в .env файлах, паролі в месенджерах і застарілі корпоративні рішення, які коштують статки. Infisical закриває цей біль, пропонуючи єдиний самохостинговий центр керування секретами, сертифікатами та доступом ШІ-агентів.</description>
-    </item>
-    <item>
-      <title>Google Photos Locked Folder: як надійно сховати приватні фото та відео</title>
-      <link>https://yomaxxxi.github.io/news/google-photos-locked-folder-yak-nadiyno-skhovaty-pryvatni-foto-ta/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-photos-locked-folder-yak-nadiyno-skhovaty-pryvatni-foto-ta/</guid>
-      <pubDate>Sun, 06 Dec 2026 14:59:49 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Функція Locked Folder у Google Photos дозволяє надійно приховати особисті знімки від сторонніх очей та інших застосунків.</description>
     </item>
   </channel>
 </rss>

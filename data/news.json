@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34864,
+      "slug": "xiaomi-18-rozkryto-yemnist-akumulyatora-chyp-ta-kharakterystyky-d",
+      "title": "Xiaomi 18: розкрито ємність акумулятора, чип та характеристики дисплея",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-09T06:18:08Z",
+      "date_formatted": "9 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-live-images-specs-confirmed/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Офіційний анонс базової моделі лінійки відбудеться вже 10 грудня 2026 року.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34852,
       "slug": "google-photos-hotuye-avtomatyzatsiyu-zyavytsya-funktsiya-schedule",
       "title": "Google Photos готує автоматизацію: з'явиться функція Scheduled tasks",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "У популярному сервісі від Google розробляється інструмент для автоматичного виконання рутинних завдань за розкладом.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Доручаючи штучному інтелекту підготовку юридичних документів, бізнес ризикує отримати зовсім не ті умови, про які домовлялися сторони.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": null,
       "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
       "summary": "Більше не потрібно завантажувати сторонні застосунки з тоннами реклами, щоб перетворити фото паспорта чи договору на чіткий PDF. Вбудовані інструменти у смартфонах роблять це за кілька секунд: прибирають тіні, вирівнюють краї та роблять текст контрастним.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 31792,
-      "slug": "apple-hotuye-chyp-m7-pershi-insaydy-pro-terminy-relizu-ta-prystro",
-      "title": "Apple готує чип M7: перші інсайди про терміни релізу та пристрої",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-03T13:55:10Z",
-      "date_formatted": "3 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/m7-chip-mockup.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Інсайдерські звіти вказують на прискорений графік виходу наступного покоління кремнію від Apple.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
