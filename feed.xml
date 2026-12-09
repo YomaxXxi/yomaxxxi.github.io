@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:34:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:35:19 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Здається, легендарні чати ОСББ у Viber офіційно перестали бути зоною безкарного випускання пари:</title>
+      <link>https://yomaxxxi.github.io/news/zdayetsya-lehendarni-chaty-osbb-u-viber-ofitsiyno-perestaly-buty-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/zdayetsya-lehendarni-chaty-osbb-u-viber-ofitsiyno-perestaly-buty-/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:35:19 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Українські суди тепер успішно конвертують сусідську лайку в цілком реальні гроші. Цифрова екосистема побутових конфліктів переходить у правову площину з матеріальною відповідальністю.</description>
+    </item>
     <item>
       <title>Skyportal: відкритий інструмент для діагностики збоїв GPU-серверів</title>
       <link>https://yomaxxxi.github.io/news/skyportal-vidkrytyy-instrument-dlya-diahnostyky-zboyiv-gpu-server/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 06:39:59 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Apex Compute випустила бета-версію технології генерації кадрів Apex Neural Rendering (ANR), яка здатна конкурувати з популярним рішенням від NVIDIA та працювати на обладнанні різних виробників.</description>
-    </item>
-    <item>
-      <title>Головні застосунки для Meta Quest: як розширити можливості гарнітури поза межами ігор</title>
-      <link>https://yomaxxxi.github.io/news/holovni-zastosunky-dlya-meta-quest-yak-rozshyryty-mozhlyvosti-har/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/holovni-zastosunky-dlya-meta-quest-yak-rozshyryty-mozhlyvosti-har/</guid>
-      <pubDate>Mon, 07 Dec 2026 05:22:33 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Ваш шоломи віртуальної реальності здатні набагато більше, ніж просто запускати ігри на кшталт Batman: Arkham Shadow чи Tetris Effect: Connected. Сучасна екосистема пропонує безліч досвідів, які здатні розважити, навчити чи надихнути.</description>
     </item>
   </channel>
 </rss>
