@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35210,
+      "slug": "ios-273-rc-holovni-onovlennya-tyzhnya",
+      "title": "iOS 27.3 RC: головні оновлення тижня",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-09T13:41:18Z",
+      "date_formatted": "9 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ios-27-3-iphone-fi.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Apple випустила збірку iOS 27.3 RC, яка принесла чимало цікавих нововведень для користувачів iPhone, а також оновлення для суміжних ОС.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35157,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-vbudovanyy-fm-transmiter",
       "title": "Технології, які ми втратили: Вбудований FM-трансмітер",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "У золоту епоху мобільних експериментів Nokia N79 чи Sony Ericsson вміли те, про що сучасні флагмани навіть не мріють. Вони перетворювали ваш трек-лист на повноцінну радіохвилю, яку ловила будь-яка магнітола без дротів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Власники гарнітури Apple Vision Pro тепер можуть використовувати приголомшливі знімки космічного телескопа NASA імені Roman для створення власних іммерсивних середовищ у visionOS 27.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/unslothai/unsloth",
       "github_repo": "unslothai/unsloth"
-    },
-    {
-      "id": 32664,
-      "slug": "gemini-4-neon-bye-rekordy-sundar-pichayi-zvituye-pro-istorychnyy-",
-      "title": "Gemini 4 Neon б'є рекорди: Сундар Пічаї звітує про історичний пік використання",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-05T09:01:46Z",
-      "date_formatted": "5 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/gemini-4-neon-cover.webp",
-      "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
-      "summary": "Екосистема штучного інтелекту від Google демонструє небачене зростання завдяки новій моделі.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
