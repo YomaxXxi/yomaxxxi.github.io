@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:16:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:23:41 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AirDrop через Quick Share: підтримка вже на понад 60 Android-пристроях</title>
+      <link>https://yomaxxxi.github.io/news/airdrop-cherez-quick-share-pidtrymka-vzhe-na-ponad-60-android-pry/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/airdrop-cherez-quick-share-pidtrymka-vzhe-na-ponad-60-android-pry/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:23:41 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Стіни між екосистемами остаточно руйнуються: обмін файлами з гаджетами Apple тепер доступний на величезній кількості пристроїв на базі Android без сторонніх застосунків.</description>
+    </item>
     <item>
       <title>Космос у вашій гарнітурі: створюємо особисті середовища Apple Vision Pro з фотографій NASA</title>
       <link>https://yomaxxxi.github.io/news/kosmos-u-vashiy-harnituri-stvoryuyemo-osobysti-seredovyshcha-appl/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 10:24:22 +0000</pubDate>
       <category>Техніка</category>
       <description>У мережі з&#x27;явилися нові офіційні зображення майбутнього складного смартфона від Motorola, які розкривають дизайн та нові колірні рішення пристрою.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: tt-a1i/archify — Перетворює будь-який код, план чи ідею на інтерактивні діаграми та архітектурні огляди</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-tt-a1iarchify-peretvoryuye-bud-yakyy-kod-plan/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-tt-a1iarchify-peretvoryuye-bud-yakyy-kod-plan/</guid>
-      <pubDate>Mon, 07 Dec 2026 09:20:01 +0000</pubDate>
-      <category>Open Source</category>
-      <description>У чому суть? Архітектура великих репозиторіїв часто стає чорною скринькою для нових розробників. Archify вирішує цей біль, перетворюючи код чи ідеї на інтерактивні візуалізації, діаграми та відео-огляди за кілька секунд.</description>
     </item>
   </channel>
 </rss>

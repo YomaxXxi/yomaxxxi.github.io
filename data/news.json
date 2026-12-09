@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35135,
+      "slug": "airdrop-cherez-quick-share-pidtrymka-vzhe-na-ponad-60-android-pry",
+      "title": "AirDrop через Quick Share: підтримка вже на понад 60 Android-пристроях",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-09T12:23:41Z",
+      "date_formatted": "9 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/5/3/337568/53edc57f4f384b012e239c161fa57e6d.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Стіни між екосистемами остаточно руйнуються: обмін файлами з гаджетами Apple тепер доступний на величезній кількості пристроїв на базі Android без сторонніх застосунків.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35037,
       "slug": "kosmos-u-vashiy-harnituri-stvoryuyemo-osobysti-seredovyshcha-appl",
       "title": "Космос у вашій гарнітурі: створюємо особисті середовища Apple Vision Pro з фотографій NASA",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Власники гарнітури Apple Vision Pro тепер можуть використовувати приголомшливі знімки космічного телескопа NASA імені Roman для створення власних іммерсивних середовищ у visionOS 27.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "У чому суть: Проєкт вирішує проблеми швидкого пошуку, аналітики та обробки гігантських масивів неструктурованих даних у реальному часі. Це потужна альтернатива дорогим корпоративним SaaS-рішенням для пошуку та логування.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/elastic/elasticsearch",
       "github_repo": "elastic/elasticsearch"
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 32707,
-      "slug": "contextzip-pakuvannya-kodovoyi-bazy-dlya-bezkoshtovnykh-chativ-zi",
-      "title": "contextzip: пакування кодової бази для безкоштовних чатів зі штучним інтелектом",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-05T07:36:54Z",
-      "date_formatted": "5 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://repository-images.githubusercontent.com/1238352328/4660ff4c-e7a2-469b-a745-6e942065c2c8",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Розробники часто стикаються з рутинною проблемою під час роботи з вебверсіями моделей: потрібно вручну збирати потрібні файли, виключати зайві директорії на кшталт node_modules, архівувати проєкт та завантажувати його. Процес зворотного перенесення змін від штучного інтелекту ще болючіший, адже доводиться вручну оновлювати кожен файл, ризикуючи затерти власні правки, зроблені паралельно. Новий інструмент вирішує цей біль у два боки без використання платних підписок чи API-ключів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/akadeepesh/contextzip",
-      "github_repo": "akadeepesh/contextzip"
     }
   ]
 }
