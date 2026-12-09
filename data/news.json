@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35037,
+      "slug": "kosmos-u-vashiy-harnituri-stvoryuyemo-osobysti-seredovyshcha-appl",
+      "title": "Космос у вашій гарнітурі: створюємо особисті середовища Apple Vision Pro з фотографій NASA",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-09T11:16:57Z",
+      "date_formatted": "9 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/NASA-Roman-Vision-Pro-personal-Environment-Carina.png",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Власники гарнітури Apple Vision Pro тепер можуть використовувати приголомшливі знімки космічного телескопа NASA імені Roman для створення власних іммерсивних середовищ у visionOS 27.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34989,
       "slug": "ukrayinskyy-analoh-product-hunt-yak-pratsyuye-platforma-spilnotec",
       "title": "Український аналог Product Hunt: як працює платформа Spilno.tech",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Засновники українських проєктів тепер мають власний майданчик для пошуку інвесторів, перших користувачів та однодумців без рекламного бюджету.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Користувачі нових фітнес-трекерів від компанії Google зіткнулися з несподіваним обмеженням: моделі Fitbit Edge та Fitbit Air не підтримують нагадування про щогодинну рухову активність.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/akadeepesh/contextzip",
       "github_repo": "akadeepesh/contextzip"
-    },
-    {
-      "id": 32672,
-      "slug": "uspikh-apple-tv-stryminh-otrymav-15-nominatsiy-na-critics-choice-",
-      "title": "Успіх Apple TV: стримінг отримав 15 номінацій на Critics Choice Awards",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-05T06:52:51Z",
-      "date_formatted": "5 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Сервіс продовжує завойовувати визнання кінокритиків, а головною рушійною силою цього сезону стали комедійні проєкти.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
