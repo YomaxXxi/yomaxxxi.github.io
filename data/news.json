@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34974,
+      "slug": "github-perlyna-dnya-elasticelasticsearch-rozpodilenyy-restful-pos",
+      "title": "GitHub-перлина дня: elastic/elasticsearch — Розподілений RESTful пошуковий рушій для повнотекстового пошуку",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-09T09:19:59Z",
+      "date_formatted": "9 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/elastic/elasticsearch",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "У чому суть: Проєкт вирішує проблеми швидкого пошуку, аналітики та обробки гігантських масивів неструктурованих даних у реальному часі. Це потужна альтернатива дорогим корпоративним SaaS-рішенням для пошуку та логування.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/elastic/elasticsearch",
+      "github_repo": "elastic/elasticsearch"
+    },
+    {
       "id": 34958,
       "slug": "google-rozcharuvala-vlasnykiv-novykh-trekeriv-fitbit-edge-ta-air-",
       "title": "Google розчарувала власників нових трекерів: Fitbit Edge та Air не отримали базової функції",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Користувачі нових фітнес-трекерів від компанії Google зіткнулися з несподіваним обмеженням: моделі Fitbit Edge та Fitbit Air не підтримують нагадування про щогодинну рухову активність.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Управління складними кластерами та інфраструктурою для штучного інтелекту часто супроводжується несподіваними падіннями продуктивності, зростанням затримок або зникненням утилізації графічних чипів. Традиційний пошук причин через десятки різних дашбордів забирає дорогоцінний час інженерів та гальмує розгортання моделей. Новий проєкт розв'язує цю проблему за допомогою автоматизованого збору подій та кореляції даних у єдиному часовому просторі.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/SkyportalAi/skyportalai",
       "github_repo": "SkyportalAi/skyportalai"
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 32511,
-      "slug": "github-perlyna-dnya-bitcoinbitcoin-etalonna-realizatsiya-nody-ta-",
-      "title": "GitHub-перлина дня: bitcoin/bitcoin — Еталонна реалізація ноди та гаманця першої криптовалюти світу",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-04T17:20:00Z",
-      "date_formatted": "4 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Bitcoin Core — це офіційний клієнт та базовий інтеграційний стек мережі Bitcoin. Проєкт закриває потребу уповноваженої валідації транзакцій без довіри третім сторонам.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/bitcoin/bitcoin",
-      "github_repo": "bitcoin/bitcoin"
     }
   ]
 }

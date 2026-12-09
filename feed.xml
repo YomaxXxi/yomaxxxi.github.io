@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:51:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:19:59 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: elastic/elasticsearch — Розподілений RESTful пошуковий рушій для повнотекстового пошуку</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-elasticelasticsearch-rozpodilenyy-restful-pos/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-elasticelasticsearch-rozpodilenyy-restful-pos/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:19:59 +0000</pubDate>
+      <category>Open Source</category>
+      <description>У чому суть: Проєкт вирішує проблеми швидкого пошуку, аналітики та обробки гігантських масивів неструктурованих даних у реальному часі. Це потужна альтернатива дорогим корпоративним SaaS-рішенням для пошуку та логування.</description>
+    </item>
     <item>
       <title>Google розчарувала власників нових трекерів: Fitbit Edge та Air не отримали базової функції</title>
       <link>https://yomaxxxi.github.io/news/google-rozcharuvala-vlasnykiv-novykh-trekeriv-fitbit-edge-ta-air-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 08:00:35 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Ugreen представила прякрекурента AirTag, який отримав унікальну функцію — вбудований екран для виведення контактних даних власника.</description>
-    </item>
-    <item>
-      <title>Agent-keyring: захищаємо продакшн від автономних AI-агентів за допомогою ручного схвалення</title>
-      <link>https://yomaxxxi.github.io/news/agent-keyring-zakhyshchayemo-prodakshn-vid-avtonomnykh-ai-ahentiv/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/agent-keyring-zakhyshchayemo-prodakshn-vid-avtonomnykh-ai-ahentiv/</guid>
-      <pubDate>Mon, 07 Dec 2026 07:34:15 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Сучасні AI-агенти для написання коду стають надзвичайно корисними, коли отримують доступ до повсякденних API-ключів, проте надання їм прав на робочі середовища (production) несе величезні ризики. Щоб уникнути випадкових помилок, несанкціонованого доступу або самовільних дій фонових завдань, розробник представив інструмент Agent-keyring для середовища Claude Code.</description>
     </item>
   </channel>
 </rss>
