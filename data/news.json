@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 34958,
+      "slug": "google-rozcharuvala-vlasnykiv-novykh-trekeriv-fitbit-edge-ta-air-",
+      "title": "Google розчарувала власників нових трекерів: Fitbit Edge та Air не отримали базової функції",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-09T08:51:47Z",
+      "date_formatted": "9 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/fitbit-edge-hands-on-2-scaled.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Користувачі нових фітнес-трекерів від компанії Google зіткнулися з несподіваним обмеженням: моделі Fitbit Edge та Fitbit Air не підтримують нагадування про щогодинну рухову активність.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 34912,
       "slug": "zdayetsya-lehendarni-chaty-osbb-u-viber-ofitsiyno-perestaly-buty-",
       "title": "Здається, легендарні чати ОСББ у Viber офіційно перестали бути зоною безкарного випускання пари:",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали ITC.ua (TG) (Telegram) / Офіційний реліз",
       "summary": "Українські суди тепер успішно конвертують сусідську лайку в цілком реальні гроші. Цифрова екосистема побутових конфліктів переходить у правову площину з матеріальною відповідальністю.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Офіційний анонс базової моделі лінійки відбудеться вже 10 грудня 2026 року.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/bitcoin/bitcoin",
       "github_repo": "bitcoin/bitcoin"
-    },
-    {
-      "id": 32510,
-      "slug": "ace-pqc-toolkit-mihratsiya-na-postkvantovu-kryptohrafiyu",
-      "title": "Ace PQC Toolkit: міграція на постквантову криптографію",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-04T17:19:44Z",
-      "date_formatted": "4 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/099ce43cbd9a9b9eec23148efb62da312d19cfc1fa265c1a54fe4813bd842e39/acechain-io/ace-pqc-toolkit",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Команда безпеки Chrome оголосила, що з 15 березня 2027 року браузер остаточно припинить довіряти сертифікатам центру сертифікації на базі алгоритму ECDSA P-256. Це серйозний дзвінок для всіх адміністраторів вебсайтів та інфраструктури: настав час масово переводити сервери на гібридний обмін ключами X25519MLKEM768 та готуватися до постквантової автентифікації через дерева Меркла.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/acechain-io/ace-pqc-toolkit",
-      "github_repo": "acechain-io/ace-pqc-toolkit"
     }
   ]
 }

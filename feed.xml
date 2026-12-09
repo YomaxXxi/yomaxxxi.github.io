@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:35:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:51:47 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google розчарувала власників нових трекерів: Fitbit Edge та Air не отримали базової функції</title>
+      <link>https://yomaxxxi.github.io/news/google-rozcharuvala-vlasnykiv-novykh-trekeriv-fitbit-edge-ta-air-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-rozcharuvala-vlasnykiv-novykh-trekeriv-fitbit-edge-ta-air-/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:51:47 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Користувачі нових фітнес-трекерів від компанії Google зіткнулися з несподіваним обмеженням: моделі Fitbit Edge та Fitbit Air не підтримують нагадування про щогодинну рухову активність.</description>
+    </item>
     <item>
       <title>Здається, легендарні чати ОСББ у Viber офіційно перестали бути зоною безкарного випускання пари:</title>
       <link>https://yomaxxxi.github.io/news/zdayetsya-lehendarni-chaty-osbb-u-viber-ofitsiyno-perestaly-buty-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 07:34:15 +0000</pubDate>
       <category>Open Source</category>
       <description>Сучасні AI-агенти для написання коду стають надзвичайно корисними, коли отримують доступ до повсякденних API-ключів, проте надання їм прав на робочі середовища (production) несе величезні ризики. Щоб уникнути випадкових помилок, несанкціонованого доступу або самовільних дій фонових завдань, розробник представив інструмент Agent-keyring для середовища Claude Code.</description>
-    </item>
-    <item>
-      <title>Apex Neural Rendering: відкрита альтернатива NVIDIA DLSS</title>
-      <link>https://yomaxxxi.github.io/news/apex-neural-rendering-vidkryta-alternatyva-nvidia-dlss/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apex-neural-rendering-vidkryta-alternatyva-nvidia-dlss/</guid>
-      <pubDate>Mon, 07 Dec 2026 06:39:59 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Apex Compute випустила бета-версію технології генерації кадрів Apex Neural Rendering (ANR), яка здатна конкурувати з популярним рішенням від NVIDIA та працювати на обладнанні різних виробників.</description>
     </item>
   </channel>
 </rss>
