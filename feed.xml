@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:46:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:34:08 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Lancet: потужна та універсальна бібліотека utility-функцій для Go</title>
+      <link>https://yomaxxxi.github.io/news/lancet-potuzhna-ta-universalna-biblioteka-utility-funktsiy-dlya-g/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/lancet-potuzhna-ta-universalna-biblioteka-utility-funktsiy-dlya-g/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:34:08 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Екосистема Go довгий час потребувала комплексних та стандартизованих інструментів для повсякденних операцій, подібних до того, що пропонують lodash.js у світі JavaScript або Apache Commons у Java. Розробники часто змушені писати стандартний бойлерплейт для маніпуляцій з колекціями чи рядками самостійно. Новий проєкт вирішує цю проблему, пропонуючи готову та ефективну архітектуру для швидкої розробки без зайвого геморою.</description>
+    </item>
     <item>
       <title>Anthropic запускає сторінку Explore у Claude для пошуку корпоративних артефактів</title>
       <link>https://yomaxxxi.github.io/news/anthropic-zapuskaye-storinku-explore-u-claude-dlya-poshuku-korpor/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 14:50:57 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Коли працюєш над великим текстом, стандартні моделі на кшталт Notion AI намагаються переписати твої розділи занадто «роботизованим» стилем. Foolscap діє інакше: він глибоко аналізує твій рукопис, підказує слабкі місця та дає доречні поради, але принципово не генерує текст замість тебе, зберігаючи унікальний стиль та автентичність.</description>
-    </item>
-    <item>
-      <title>Мегазлиття SpaceX та Tesla скасовано: чому угода на $3.5 трлн розпалася ще до старту</title>
-      <link>https://yomaxxxi.github.io/news/mehazlyttya-spacex-ta-tesla-skasovano-chomu-uhoda-na-35-trln-rozp/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mehazlyttya-spacex-ta-tesla-skasovano-chomu-uhoda-na-35-trln-rozp/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:05 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Найбільше корпоративне поглинання в історії офіційно закрите, так і не розпочавшись повноцінно.</description>
     </item>
   </channel>
 </rss>
