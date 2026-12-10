@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:17:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:30:00 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Європа переходить на цифрове євро: Рада ЄС та Європарламент досягли історичної згоди</title>
+      <link>https://yomaxxxi.github.io/news/yevropa-perekhodyt-na-tsyfrove-yevro-rada-yes-ta-yevroparlament-d/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yevropa-perekhodyt-na-tsyfrove-yevro-rada-yes-ta-yevroparlament-d/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Рада ЄС та Європарламент досягли політичної домовленості про створення власної державної цифрової валюти, одночасно посиливши захист традиційних готівкових розрахунків.</description>
+    </item>
     <item>
       <title>Нові умови апгрейду: T-Mobile дозволить оновлювати iPhone раніше терміну</title>
       <link>https://yomaxxxi.github.io/news/novi-umovy-aphreydu-t-mobile-dozvolyt-onovlyuvaty-iphone-ranishe-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 07:34:28 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Світ венчурного капіталу та технологічних інвестицій завжди тримався на актуальних даних про фінансування стартапів. Проте ключові платформи минулого поступово закрилися за жорсткими пейволлами, змушуючи розробників та аналітиків шукати нові шляхи для моніторингу ринку. Тепер ситуація змінюється завдяки появі спеціалізованих агентів та нових відкритих інструментів, які дозволяють автоматизувати цей процес.</description>
-    </item>
-    <item>
-      <title>«Спробуйте навайбкодити те, що почне заробляти»: кейс застосунку для вивчення ПДР від Product Owner у mono</title>
-      <link>https://yomaxxxi.github.io/news/sprobuyte-navaybkodyty-te-shcho-pochne-zaroblyaty-keys-zastosunku/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/sprobuyte-navaybkodyty-te-shcho-pochne-zaroblyaty-keys-zastosunku/</guid>
-      <pubDate>Tue, 08 Dec 2026 07:23:57 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Product Owner у mono Володимир Ульянов поділився успішним кейсом запуску власного пет-проєкту — сервісу «Біп» для підготовки до теоретичного іспиту з ПДР, який окупився всього за два тижні після релізу.</description>
     </item>
   </channel>
 </rss>

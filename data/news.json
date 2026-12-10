@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35795,
+      "slug": "yevropa-perekhodyt-na-tsyfrove-yevro-rada-yes-ta-yevroparlament-d",
+      "title": "Європа переходить на цифрове євро: Рада ЄС та Європарламент досягли історичної згоди",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-10T11:30:00Z",
+      "date_formatted": "10 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/26/48/29/91/derived/d3d2509546081ed5b9180277e941127f.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Рада ЄС та Європарламент досягли політичної домовленості про створення власної державної цифрової валюти, одночасно посиливши захист традиційних готівкових розрахунків.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35759,
       "slug": "novi-umovy-aphreydu-t-mobile-dozvolyt-onovlyuvaty-iphone-ranishe-",
       "title": "Нові умови апгрейду: T-Mobile дозволить оновлювати iPhone раніше терміну",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Мобільний оператор T-Mobile запускає спеціальні платні доповнення для користувачів деяких тарифів, які дають можливість змінити поточний смартфон на новий значно швидше.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Японський напівпровідниковий стартап Rapidus робить ставку на швидкість замість об'ємів та планує розгорнути віртуальний двійник своїх підприємств за підтримки Nvidia.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/Alishahryar1/free-claude-code",
       "github_repo": "Alishahryar1/free-claude-code"
-    },
-    {
-      "id": 32854,
-      "slug": "zapusk-prohram-dlya-macos-na-windows-vypushcheno-utylitu-wsm",
-      "title": "Запуск програм для macOS на Windows: випущено утиліту WSM",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-05T15:06:42Z",
-      "date_formatted": "5 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/3/b/337342/3b9eecfaa8d733ffa71f636d2cb13516.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Нова розробка відкриває можливість запускати екосистемні застосунки Apple на ПК під керуванням Windows 10 та Windows 11.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
