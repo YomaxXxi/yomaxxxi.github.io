@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:41:03 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Android XR Audio Glasses: огляд перших розумних окулярів без екрана</title>
+      <link>https://yomaxxxi.github.io/news/google-android-xr-audio-glasses-ohlyad-pershykh-rozumnykh-okulyar/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-android-xr-audio-glasses-ohlyad-pershykh-rozumnykh-okulyar/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:41:03 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Перший реліз від Google і Samsung, створений у співпраці з Gentle Monster та Warby Parker, пропонує аудіофокус та інтеграцію з Gemini замість екранів.</description>
+    </item>
     <item>
       <title>Європа переходить на цифрове євро: Рада ЄС та Європарламент досягли історичної згоди</title>
       <link>https://yomaxxxi.github.io/news/yevropa-perekhodyt-na-tsyfrove-yevro-rada-yes-ta-yevroparlament-d/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 08:35:37 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Користувачі помітили, що чат-бот раптово перестав звертатися до них на ім&#x27;я, але розробники вже розгортають виправлення цієї проблеми.</description>
-    </item>
-    <item>
-      <title>Show HN: альтернатива застарілому Crunchbase для відстеження інвестицій</title>
-      <link>https://yomaxxxi.github.io/news/show-hn-alternatyva-zastarilomu-crunchbase-dlya-vidstezhennya-inv/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/show-hn-alternatyva-zastarilomu-crunchbase-dlya-vidstezhennya-inv/</guid>
-      <pubDate>Tue, 08 Dec 2026 07:34:28 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Світ венчурного капіталу та технологічних інвестицій завжди тримався на актуальних даних про фінансування стартапів. Проте ключові платформи минулого поступово закрилися за жорсткими пейволлами, змушуючи розробників та аналітиків шукати нові шляхи для моніторингу ринку. Тепер ситуація змінюється завдяки появі спеціалізованих агентів та нових відкритих інструментів, які дозволяють автоматизувати цей процес.</description>
     </item>
   </channel>
 </rss>
