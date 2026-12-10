@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:13:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:20:04 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: NousResearch/hermes-agent — потужний автономний ШІ-агент із петлею самонавчання, який замінює дорогі платформи асистентів та кастомні пайплайни автоматизації!</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-nousresearchhermes-agent-potuzhnyy-avtonomnyy/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-nousresearchhermes-agent-potuzhnyy-avtonomnyy/</guid>
+      <pubDate>Thu, 10 Dec 2026 09:20:04 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Розробники постійно стикаються з тим, що звичайні ШІ-агенти «забувають» контекст між сесіями, не вміють створювати нові навички «на льоту» та прив&#x27;язані до конкретного вендора чи ноутбука. Hermes Agent закриває цей біль, пропонуючи самонавчальну систему, яка еволюціонує разом із вами. Це безкоштовна self-hosted альтернатива закритим SaaS-рішенням для автоматизації.</description>
+    </item>
     <item>
       <title>Виклик для TSMC: стартап Rapidus об&#x27;єднується з Nvidia заради рекордної швидкості виробництва чипів</title>
       <link>https://yomaxxxi.github.io/news/vyklyk-dlya-tsmc-startap-rapidus-obyednuyetsya-z-nvidia-zarady-re/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 06:17:16 +0000</pubDate>
       <category>Геймінг</category>
       <description>Головний клієнт для запусків ігор Valve на мобільних пристроях отримав масштабне оновлення, яке суттєво спрощує налаштування та розширює сумісність із застарілим і новим залозом.</description>
-    </item>
-    <item>
-      <title>Samsung Galaxy A58: перші рендери розкривають дизайн та характеристики майбутньої новинки</title>
-      <link>https://yomaxxxi.github.io/news/samsung-galaxy-a58-pershi-rendery-rozkryvayut-dyzayn-ta-kharakter/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/samsung-galaxy-a58-pershi-rendery-rozkryvayut-dyzayn-ta-kharakter/</guid>
-      <pubDate>Tue, 08 Dec 2026 04:23:21 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Samsung активно працює над наступником моделі Galaxy A57, а в мережі вже з&#x27;явилися CAD-рендери майбутнього смартфона Galaxy A58, які демонструють помітні зміни у зовнішньому вигляді.</description>
     </item>
   </channel>
 </rss>
