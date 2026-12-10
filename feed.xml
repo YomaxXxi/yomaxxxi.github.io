@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:23:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:13:37 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Xiaomi Watch 6: новий годинник на Wear OS із батареєю на 1,200 мА·год</title>
+      <link>https://yomaxxxi.github.io/news/xiaomi-watch-6-novyy-hodynnyk-na-wear-os-iz-batareyeyu-na-1200-ma/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xiaomi-watch-6-novyy-hodynnyk-na-wear-os-iz-batareyeyu-na-1200-ma/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:13:37 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Xiaomi офіційно представила свій наступний розумний годинник на базі Wear OS, який отримав неймовірно ємну батарею та легкий титановий корпус.</description>
+    </item>
     <item>
       <title>Як заблокувати рекламу на смартфоні без сторонніх додатків</title>
       <link>https://yomaxxxi.github.io/news/yak-zablokuvaty-reklamu-na-smartfoni-bez-storonnikh-dodatkiv/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 12:03:24 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Компанія Meta інтегрувала свого персонального ШІ-агента Muse у платформу Apple CarPlay. Тепер водії можуть спілкуватися з асистентом прямо через мультимедійну систему автомобіля, проте функціональність рішення наразі суттєво обмежена.</description>
-    </item>
-    <item>
-      <title>Tukoni: Forest Keepers очолила топ українських інді-ігор 2026 року</title>
-      <link>https://yomaxxxi.github.io/news/tukoni-forest-keepers-ocholyla-top-ukrayinskykh-indi-ihor-2026-ro/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tukoni-forest-keepers-ocholyla-top-ukrayinskykh-indi-ihor-2026-ro/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:53:10 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Затишна пригодницька гра від команди Dream Operator стала беззаперечним лідером серед вітчизняних незалежних проєктів поточного року.</description>
     </item>
   </channel>
 </rss>
