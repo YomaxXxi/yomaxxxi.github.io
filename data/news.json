@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35906,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-dvopozytsiyna-knopka-kamery",
+      "title": "Технології, які ми втратили: Двопозиційна кнопка камери",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-10T12:50:28Z",
+      "date_formatted": "10 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sony_Xperia_1_Mk._V_with_a_White_Case.jpg",
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Справжня фізична кнопка на торці смартфона була справжнім одкровенням. Вона дозволяла миттєво запускати камеру з заблокованого екрана всього за пів секунди.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35888,
       "slug": "google-android-xr-audio-glasses-ohlyad-pershykh-rozumnykh-okulyar",
       "title": "Google Android XR Audio Glasses: огляд перших розумних окулярів без екрана",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
       "summary": "Перший реліз від Google і Samsung, створений у співпраці з Gentle Monster та Warby Parker, пропонує аудіофокус та інтеграцію з Gemini замість екранів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Мобільний оператор T-Mobile запускає спеціальні платні доповнення для користувачів деяких тарифів, які дають можливість змінити поточний смартфон на новий значно швидше.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/coloros-17-december-rollout-schedule/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Офіційний акаунт ColorOS опублікував розклад розгортання свіжої оболонки ColorOS 17 на базі Android 17 для пристроїв трьох популярних брендових екосистем на поточний місяць.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 32993,
-      "slug": "xiaomi-clip-rozpakuvannya-ta-pershi-vrazhennya-vid-novykh-klip-na",
-      "title": "Xiaomi Clip: розпакування та перші враження від нових кліп-наушників",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-06T05:09:26Z",
-      "date_formatted": "6 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-clips-hands-on/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Компанія Xiaomi виходить на ринок відкритих навушників з новою цікавою моделлю Xiaomi Clip, яка пропонує незвичний формфактор та чималу ціну у €150.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

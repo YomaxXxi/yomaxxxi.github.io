@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:41:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:50:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Двопозиційна кнопка камери</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-dvopozytsiyna-knopka-kamery/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-dvopozytsiyna-knopka-kamery/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:50:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Справжня фізична кнопка на торці смартфона була справжнім одкровенням. Вона дозволяла миттєво запускати камеру з заблокованого екрана всього за пів секунди.</description>
+    </item>
     <item>
       <title>Google Android XR Audio Glasses: огляд перших розумних окулярів без екрана</title>
       <link>https://yomaxxxi.github.io/news/google-android-xr-audio-glasses-ohlyad-pershykh-rozumnykh-okulyar/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 09:20:02 +0000</pubDate>
       <category>Open Source</category>
       <description>Розробники масово впроваджують AI-агентів, але координація кількох моделей, управління їхньою пам&#x27;яттю та інтеграція в реальні пайплайни перетворюється на хаос. RuFlo закриває цей біль, пропонуючи готовий мета-харес для Claude Code, Codex та інших клієнтів. Проєкт стрімко злетів у тренди завдяки унікальній екосистемі з 98 попередньо налаштованими агентами та повною підтримкою Model Context Protocol (MCP).</description>
-    </item>
-    <item>
-      <title>ChatGPT знову знає ваше ім&#x27;я: OpenAI випускає виправлення</title>
-      <link>https://yomaxxxi.github.io/news/chatgpt-znovu-znaye-vashe-imya-openai-vypuskaye-vypravlennya/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/chatgpt-znovu-znaye-vashe-imya-openai-vypuskaye-vypravlennya/</guid>
-      <pubDate>Tue, 08 Dec 2026 08:35:37 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Користувачі помітили, що чат-бот раптово перестав звертатися до них на ім&#x27;я, але розробники вже розгортають виправлення цієї проблеми.</description>
     </item>
   </channel>
 </rss>
