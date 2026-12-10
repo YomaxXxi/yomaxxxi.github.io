@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35652,
+      "slug": "anthropic-zapuskaye-storinku-explore-u-claude-dlya-poshuku-korpor",
+      "title": "Anthropic запускає сторінку Explore у Claude для пошуку корпоративних артефактів",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-10T06:46:15Z",
+      "date_formatted": "10 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/15/39/69/10/derived/90a27d27bbec2b2fe27b128068255634.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Компанія Anthropic випустила важливе оновлення для свого чат-бота Claude, яке дозволяє користувачам ефективно знаходити та адаптувати матеріали, створені колегами.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35602,
       "slug": "pixel-camera-113-onovlenyy-dyzayn-slayderiv-ta-novi-rezhymy-zapus",
       "title": "Pixel Camera 11.3: оновлений дизайн слайдерів та нові режими запуску",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
       "summary": "Google випускає масове оновлення фірмового застосунку камери для пристроїв Pixel, приносячи функції, які раніше дебютували у серії Pixel 11.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "У золоту епоху мобільних експериментів Nokia N79 чи Sony Ericsson вміли те, про що сучасні флагмани навіть не мріють. Вони перетворювали ваш трек-лист на повноцінну радіохвилю, яку ловила будь-яка магнітола без дротів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png",
       "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
       "summary": "Штучний інтелект продовжує дивувати нестандартними сценаріями використання. Один із користувачів Reddit з ніком u/poetry_in_shm зміг знайти несправність в автомобілі за допомогою аудіозапису та AI-моделі Claude.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 32730,
-      "slug": "storonniy-rozrobnyk-stvoryv-alternatyvu-dlss-shcho-take-apex-neur",
-      "title": "Сторонній розробник створив альтернативу DLSS: що таке Apex Neural Rendering",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-05T10:09:05Z",
-      "date_formatted": "5 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/spider-man-miles-morales-on-desktop-pc-with-nvidia-rtx-4070-ti-gpu.jpg",
-      "image_caption": "Матеріали XDA Developers / Офіційний реліз",
-      "summary": "Незалежний розробник кинув виклик екосистемі NVIDIA, випустивши сторонній стек генерації кадрів для ПК-ігор.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

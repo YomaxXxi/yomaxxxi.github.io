@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:26:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:46:15 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic запускає сторінку Explore у Claude для пошуку корпоративних артефактів</title>
+      <link>https://yomaxxxi.github.io/news/anthropic-zapuskaye-storinku-explore-u-claude-dlya-poshuku-korpor/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/anthropic-zapuskaye-storinku-explore-u-claude-dlya-poshuku-korpor/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:46:15 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Компанія Anthropic випустила важливе оновлення для свого чат-бота Claude, яке дозволяє користувачам ефективно знаходити та адаптувати матеріали, створені колегами.</description>
+    </item>
     <item>
       <title>Pixel Camera 11.3: оновлений дизайн слайдерів та нові режими запуску</title>
       <link>https://yomaxxxi.github.io/news/pixel-camera-113-onovlenyy-dyzayn-slayderiv-ta-novi-rezhymy-zapus/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 07 Dec 2026 14:00:05 +0000</pubDate>
       <category>Техніка</category>
       <description>Найбільше корпоративне поглинання в історії офіційно закрите, так і не розпочавшись повноцінно.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Магнітні модулі Moto Mods</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-mahnitni-moduli-moto-mods/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-mahnitni-moduli-moto-mods/</guid>
-      <pubDate>Mon, 07 Dec 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Уявіть смартфон, який за секунду перетворюється на 70-дюймовий проєктор, професійну камеру з оптичним зумом чи потужну аудіоколонку. Це не фантастика, а екосистема Moto Mods від Motorola. Інженерам вдалося створити бездоганну модульну систему без громіздких чохлів чи потреби перезавантажувати гаджет.</description>
     </item>
   </channel>
 </rss>
