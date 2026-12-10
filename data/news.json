@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35689,
+      "slug": "nvidia-vypuskaye-tekhnolohiyu-reflex-2-dlya-znyzhennya-zatrymky-n",
+      "title": "Nvidia випускає технологію Reflex 2 для зниження затримки на відеокартах GeForce RTX",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-10T08:06:21Z",
+      "date_formatted": "10 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25728971/STK083_NVIDIA_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Компанія Nvidia офіційно презентувала довгоочікуване оновлення Reflex 2, яке виводить показники затримки введення на абсолютно новий рівень для всіх сучасних власників відеокарт серії GeForce RTX.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35674,
       "slug": "lancet-potuzhna-ta-universalna-biblioteka-utility-funktsiy-dlya-g",
       "title": "Lancet: потужна та універсальна бібліотека utility-функцій для Go",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Екосистема Go довгий час потребувала комплексних та стандартизованих інструментів для повсякденних операцій, подібних до того, що пропонують lodash.js у світі JavaScript або Apache Commons у Java. Розробники часто змушені писати стандартний бойлерплейт для маніпуляцій з колекціями чи рядками самостійно. Новий проєкт вирішує цю проблему, пропонуючи готову та ефективну архітектуру для швидкої розробки без зайвого геморою.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/duke-git/lancet",
       "github_repo": "duke-git/lancet"
@@ -59,7 +80,7 @@
       "summary": "Google випускає масове оновлення фірмового застосунку камери для пристроїв Pixel, приносячи функції, які раніше дебютували у серії Pixel 11.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/OnePlus_7_Pro.jpg",
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "Пам'ятаєте той момент, коли смартфон нарешті став монолітною поверхнею для перегляду контенту? Висувні фронталки у OnePlus 7 Pro чи Xiaomi Mi 9T подарували нам справжній повноцінний екран без огидних отворів чи крапель. Магія механіки вражала щодня.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 32780,
-      "slug": "claris-intehruye-ahenty-shtuchnoho-intelektu-v-platformu-filemake",
-      "title": "Claris інтегрує агенти штучного інтелекту в платформу FileMaker",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-05T12:26:36Z",
-      "date_formatted": "5 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/FileMaker.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Компанія Claris анонсувала випуск Agentic Development Kit для FileMaker, що дозволяє розробникам підключати передові інструменти ШІ безпосередньо до робочих процесів платформи.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
