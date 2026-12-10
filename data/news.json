@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35602,
+      "slug": "pixel-camera-113-onovlenyy-dyzayn-slayderiv-ta-novi-rezhymy-zapus",
+      "title": "Pixel Camera 11.3: оновлений дизайн слайдерів та нові режими запуску",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-10T05:26:32Z",
+      "date_formatted": "10 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Pixel-Camera-11.3-icon.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
+      "summary": "Google випускає масове оновлення фірмового застосунку камери для пристроїв Pixel, приносячи функції, які раніше дебютували у серії Pixel 11.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35210,
       "slug": "ios-273-rc-holovni-onovlennya-tyzhnya",
       "title": "iOS 27.3 RC: головні оновлення тижня",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Apple випустила збірку iOS 27.3 RC, яка принесла чимало цікавих нововведень для користувачів iPhone, а також оновлення для суміжних ОС.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Стіни між екосистемами остаточно руйнуються: обмін файлами з гаджетами Apple тепер доступний на величезній кількості пристроїв на базі Android без сторонніх застосунків.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 32725,
-      "slug": "github-perlyna-dnya-unslothaiunsloth-desktopnyy-rushiy-dlya-lokal",
-      "title": "GitHub-перлина дня: unslothai/unsloth — Десктопний рушій для локального запуску та тренування LLM, що замінює дорогі хмарні платформи та складні CLI-інструменти",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-05T09:50:01Z",
-      "date_formatted": "5 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Розробники та дослідники постійно стикаються з болем налаштування середовищ для запуску локальних моделей: залежності CUDA, складнощі з обгортками для Python та відсутність якісного GUI. Проєкт закриває цю потребу раз і назавжди.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/unslothai/unsloth",
-      "github_repo": "unslothai/unsloth"
     }
   ]
 }
