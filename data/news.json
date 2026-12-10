@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35759,
+      "slug": "novi-umovy-aphreydu-t-mobile-dozvolyt-onovlyuvaty-iphone-ranishe-",
+      "title": "Нові умови апгрейду: T-Mobile дозволить оновлювати iPhone раніше терміну",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-10T10:17:51Z",
+      "date_formatted": "10 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-siri-ai-orb.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Мобільний оператор T-Mobile запускає спеціальні платні доповнення для користувачів деяких тарифів, які дають можливість змінити поточний смартфон на новий значно швидше.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35729,
       "slug": "github-perlyna-dnya-nousresearchhermes-agent-potuzhnyy-avtonomnyy",
       "title": "GitHub-перлина дня: NousResearch/hermes-agent — потужний автономний ШІ-агент із петлею самонавчання, який замінює дорогі платформи асистентів та кастомні пайплайни автоматизації!",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Розробники постійно стикаються з тим, що звичайні ШІ-агенти «забувають» контекст між сесіями, не вміють створювати нові навички «на льоту» та прив'язані до конкретного вендора чи ноутбука. Hermes Agent закриває цей біль, пропонуючи самонавчальну систему, яка еволюціонує разом із вами. Це безкоштовна self-hosted альтернатива закритим SaaS-рішенням для автоматизації.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/NousResearch/hermes-agent",
       "github_repo": "NousResearch/hermes-agent"
@@ -59,7 +80,7 @@
       "summary": "Компанія Nvidia офіційно презентувала довгоочікуване оновлення Reflex 2, яке виводить показники затримки введення на абсолютно новий рівень для всіх сучасних власників відеокарт серії GeForce RTX.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/3/b/337342/3b9eecfaa8d733ffa71f636d2cb13516.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Нова розробка відкриває можливість запускати екосистемні застосунки Apple на ПК під керуванням Windows 10 та Windows 11.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 32834,
-      "slug": "yak-vymknuty-fonovu-heolokatsiyu-i-vryatuvaty-batareyu-smartfona",
-      "title": "Як вимкнути фонову геолокацію і врятувати батарею смартфона",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-05T14:23:02Z",
-      "date_formatted": "5 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
-      "summary": "Багато додатків тримають GPS увімкненим постійно, навіть коли ви ними не користуєтеся. Через це телефон швидко розряджається. Цей гайд допоможе знайти такі програми, обмежити доступ до геоданих і суттєво подовжити час роботи від одного заряду.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

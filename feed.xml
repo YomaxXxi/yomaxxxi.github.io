@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:20:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:17:51 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Нові умови апгрейду: T-Mobile дозволить оновлювати iPhone раніше терміну</title>
+      <link>https://yomaxxxi.github.io/news/novi-umovy-aphreydu-t-mobile-dozvolyt-onovlyuvaty-iphone-ranishe-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/novi-umovy-aphreydu-t-mobile-dozvolyt-onovlyuvaty-iphone-ranishe-/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:17:51 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Мобільний оператор T-Mobile запускає спеціальні платні доповнення для користувачів деяких тарифів, які дають можливість змінити поточний смартфон на новий значно швидше.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: NousResearch/hermes-agent — потужний автономний ШІ-агент із петлею самонавчання, який замінює дорогі платформи асистентів та кастомні пайплайни автоматизації!</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-nousresearchhermes-agent-potuzhnyy-avtonomnyy/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 07:23:57 +0000</pubDate>
       <category>Техніка</category>
       <description>Product Owner у mono Володимир Ульянов поділився успішним кейсом запуску власного пет-проєкту — сервісу «Біп» для підготовки до теоретичного іспиту з ПДР, який окупився всього за два тижні після релізу.</description>
-    </item>
-    <item>
-      <title>DroidDeck 0.8.0: тепер запустити Steam на Android стало набагато простіше</title>
-      <link>https://yomaxxxi.github.io/news/droiddeck-080-teper-zapustyty-steam-na-android-stalo-nabahato-pro/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/droiddeck-080-teper-zapustyty-steam-na-android-stalo-nabahato-pro/</guid>
-      <pubDate>Tue, 08 Dec 2026 06:17:16 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Головний клієнт для запусків ігор Valve на мобільних пристроях отримав масштабне оновлення, яке суттєво спрощує налаштування та розширює сумісність із застарілим і новим залозом.</description>
     </item>
   </channel>
 </rss>
