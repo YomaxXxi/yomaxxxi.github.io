@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 36008,
+      "slug": "yak-zablokuvaty-reklamu-na-smartfoni-bez-storonnikh-dodatkiv",
+      "title": "Як заблокувати рекламу на смартфоні без сторонніх додатків",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-10T14:23:00Z",
+      "date_formatted": "10 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
+      "summary": "Блокуйте дратівливі банери, спливаючі вікна та трекери в мобільному браузері за кілька хвилин без завантаження сумнівних аппів із маркетів чи оформлення платних підписок. Спосіб працює як для Safari на iOS, так і для Chrome чи інших браузерів на Android через налаштування вбудованого приватного DNS.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35969,
       "slug": "huawei-watch-air-ultratonkyy-tytanovyy-smarthodynnyk-vykhodyt-na-",
       "title": "Huawei Watch Air: ультратонкий титановий смартгодинник виходить на міжнародний ринок",
@@ -1233,27 +1254,6 @@
       "image": "https://www.engadget.com/img/gallery/how-to-rename-a-bluetooth-device-on-your-iphone-ipad-and-mac/l-intro-1796223458.jpg",
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Замість незрозумілих заводських серійних номерів у списку підключень можна встановити власні зручні назви на кшталт Office Keyboard чи Gym Earbuds.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 33019,
-      "slug": "zolotyy-fond-ukrayinskoyi-animatsiyi-znakovi-multfilmy-do-1991-ro",
-      "title": "Золотий фонд української анімації: знакові мультфільми до 1991 року",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-06T07:56:23Z",
-      "date_formatted": "6 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/b/1/337329/b15d5b34946659120c3816b2211c92ab.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Історія та вплив української анімації набагато глибші, ніж здається на перший погляд. Мало хто знає, що перший український анімаційний фільм Казка про солом'яного бичка режисера В'ячеслава Левандовського був створений ще в 1927 році!",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

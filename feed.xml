@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:59:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:23:00 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Як заблокувати рекламу на смартфоні без сторонніх додатків</title>
+      <link>https://yomaxxxi.github.io/news/yak-zablokuvaty-reklamu-na-smartfoni-bez-storonnikh-dodatkiv/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-zablokuvaty-reklamu-na-smartfoni-bez-storonnikh-dodatkiv/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:23:00 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Блокуйте дратівливі банери, спливаючі вікна та трекери в мобільному браузері за кілька хвилин без завантаження сумнівних аппів із маркетів чи оформлення платних підписок. Спосіб працює як для Safari на iOS, так і для Chrome чи інших браузерів на Android через налаштування вбудованого приватного DNS.</description>
+    </item>
     <item>
       <title>Huawei Watch Air: ультратонкий титановий смартгодинник виходить на міжнародний ринок</title>
       <link>https://yomaxxxi.github.io/news/huawei-watch-air-ultratonkyy-tytanovyy-smarthodynnyk-vykhodyt-na-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 10:53:10 +0000</pubDate>
       <category>Геймінг</category>
       <description>Затишна пригодницька гра від команди Dream Operator стала беззаперечним лідером серед вітчизняних незалежних проєктів поточного року.</description>
-    </item>
-    <item>
-      <title>Apple TV нарешті отримав заставки з серіалів після двох років очікування</title>
-      <link>https://yomaxxxi.github.io/news/apple-tv-nareshti-otrymav-zastavky-z-serialiv-pislya-dvokh-rokiv-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-tv-nareshti-otrymav-zastavky-z-serialiv-pislya-dvokh-rokiv-/</guid>
-      <pubDate>Tue, 08 Dec 2026 09:39:59 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія випускає оновлення tvOS 27.3, яке приносить довгоочікувані нововведення для заставок екрана.</description>
     </item>
   </channel>
 </rss>
