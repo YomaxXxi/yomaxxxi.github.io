@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:59:04 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Huawei Watch Air: ультратонкий титановий смартгодинник виходить на міжнародний ринок</title>
+      <link>https://yomaxxxi.github.io/news/huawei-watch-air-ultratonkyy-tytanovyy-smarthodynnyk-vykhodyt-na-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/huawei-watch-air-ultratonkyy-tytanovyy-smarthodynnyk-vykhodyt-na-/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:59:04 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Huawei офіційно представила глобальну версію нового смартгодинника Huawei Watch Air, який вирізняється преміальними матеріалами та надзвичайно легким корпусом.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Двопозиційна кнопка камери</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-dvopozytsiyna-knopka-kamery/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 09:39:59 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія випускає оновлення tvOS 27.3, яке приносить довгоочікувані нововведення для заставок екрана.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: ruvnet/ruflo — Потужний мета-фреймворк для розгортання та оркестрації автономних агентних роїв (Agent Harness). Заміна дорогим корпоративним платформам автоматизації LLM-воркфлоу</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-ruvnetruflo-potuzhnyy-meta-freymvork-dlya-roz/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-ruvnetruflo-potuzhnyy-meta-freymvork-dlya-roz/</guid>
-      <pubDate>Tue, 08 Dec 2026 09:20:02 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Розробники масово впроваджують AI-агентів, але координація кількох моделей, управління їхньою пам&#x27;яттю та інтеграція в реальні пайплайни перетворюється на хаос. RuFlo закриває цей біль, пропонуючи готовий мета-харес для Claude Code, Codex та інших клієнтів. Проєкт стрімко злетів у тренди завдяки унікальній екосистемі з 98 попередньо налаштованими агентами та повною підтримкою Model Context Protocol (MCP).</description>
     </item>
   </channel>
 </rss>

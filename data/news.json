@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 35969,
+      "slug": "huawei-watch-air-ultratonkyy-tytanovyy-smarthodynnyk-vykhodyt-na-",
+      "title": "Huawei Watch Air: ультратонкий титановий смартгодинник виходить на міжнародний ринок",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-10T13:59:04Z",
+      "date_formatted": "10 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-watch-air-global/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Компанія Huawei офіційно представила глобальну версію нового смартгодинника Huawei Watch Air, який вирізняється преміальними матеріалами та надзвичайно легким корпусом.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 35906,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-dvopozytsiyna-knopka-kamery",
       "title": "Технології, які ми втратили: Двопозиційна кнопка камери",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "Справжня фізична кнопка на торці смартфона була справжнім одкровенням. Вона дозволяла миттєво запускати камеру з заблокованого екрана всього за пів секунди.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Рада ЄС та Європарламент досягли політичної домовленості про створення власної державної цифрової валюти, одночасно посиливши захист традиційних готівкових розрахунків.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/b/1/337329/b15d5b34946659120c3816b2211c92ab.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Історія та вплив української анімації набагато глибші, ніж здається на перший погляд. Мало хто знає, що перший український анімаційний фільм Казка про солом'яного бичка режисера В'ячеслава Левандовського був створений ще в 1927 році!",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 33002,
-      "slug": "coloros-17-u-hrudni-hrafik-onovlen-dlya-oppo-oneplus-ta-realme",
-      "title": "ColorOS 17 у грудні: графік оновлень для Oppo, OnePlus та Realme",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-06T06:54:28Z",
-      "date_formatted": "6 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/coloros-17-december-rollout-schedule/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Офіційний акаунт ColorOS опублікував розклад розгортання свіжої оболонки ColorOS 17 на базі Android 17 для пристроїв трьох популярних брендових екосистем на поточний місяць.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
