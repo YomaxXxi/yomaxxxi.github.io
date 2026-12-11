@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:39:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:07:42 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Базова пам&#x27;ять Galaxy S27: інсайдер спростував повернення версії на 128 ГБ</title>
+      <link>https://yomaxxxi.github.io/news/bazova-pamyat-galaxy-s27-insayder-sprostuvav-povernennya-versiyi-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/bazova-pamyat-galaxy-s27-insayder-sprostuvav-povernennya-versiyi-/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:07:42 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Нові витоки про майбутню лінійку смартфонів Samsung продовжують з&#x27;являтися в мережі перед офіційним анонсом.</description>
+    </item>
     <item>
       <title>Повернення легенди: анонсовано новий шутер BioShock Memento Mori та повноцінний ремейк першої частини</title>
       <link>https://yomaxxxi.github.io/news/povernennya-lehendy-anonsovano-novyy-shuter-bioshock-memento-mori/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 14:22:59 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Лонгріди корисні, але часу на них часто немає. Цей гайд допоможе налаштувати перетворення будь-якого тексту на природне аудіо на смартфонах Android та iPhone за 5 хвилин.</description>
-    </item>
-    <item>
-      <title>RedMagic 12 Pro отримав новий колір корпусу Skyfrost</title>
-      <link>https://yomaxxxi.github.io/news/redmagic-12-pro-otrymav-novyy-kolir-korpusu-skyfrost/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/redmagic-12-pro-otrymav-novyy-kolir-korpusu-skyfrost/</guid>
-      <pubDate>Tue, 08 Dec 2026 13:41:16 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Бренд представив третю варіацію забарвлення для свого геймерського флагмана, яка вирізняється стильним блакитним відтінком.</description>
     </item>
   </channel>
 </rss>
