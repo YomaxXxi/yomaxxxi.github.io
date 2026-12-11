@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 36956,
+      "slug": "mikro-shi-dnya-otterai-avtomatychnyy-zapys-ta-konspektuvannya-zus",
+      "title": "Мікро-ШІ дня: Otter.ai — автоматичний запис та конспектування зустрічей",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-11T14:52:11Z",
+      "date_formatted": "11 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://cdn.prod.website-files.com/618e9316785b3582a5178502/67dd5a945aeed07e329d4e10_fb6d82f0792801a1a0d814599859e23e_og-image-otter-optim.jpg",
+      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
+      "summary": "Зустрічі в Zoom та Google Meet забирають стільки часу, що на саму роботу його майже не залишається? Цей інструмент повністю позбавляє вас необхідності вести конспекти вручну, фіксуючи кожне слово та генеруючи чіткі підсумки з подальшими задачами за кілька кліків.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 36844,
       "slug": "apple-wallet-5-funktsiy-zastosunku-yaki-roblyat-povsyakdenne-zhyt",
       "title": "Apple Wallet: 5 функцій застосунку, які роблять повсякденне життя зручнішим",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Еволюція Apple Wallet давно вийшла за межі звичайного сховища банківських карток. Сьогодні застосунок активно використовується для розблокування авто, керування розумним будинком, відстеження рейсів та посилок.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Порівняння популярних навігаторів в Android Auto під час години пік показало чимало цікавих деталей про їхні алгоритми та підхід до побудови шляхів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/14/66/38/12/derived/9c147f9f4d2f0a36fc87339f9447bcf3.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "IT-спеціаліст Сергій Сідлецький презентував антистрес-проєкт Murko — перше віртуальне котокафе, створене для відпочинку від щоденного інформаційного перевантаження.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 33379,
-      "slug": "ugreen-finder-pro-rozumnyy-treker-iz-kolorovym-e-ink-ekranom",
-      "title": "Ugreen Finder Pro: розумний трекер із кольоровим E-ink екраном",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-07T08:00:35Z",
-      "date_formatted": "7 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/a/3/337388/a36ec5ffeb2f454f12e7ddb943e2f89f.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Компанія Ugreen представила прякрекурента AirTag, який отримав унікальну функцію — вбудований екран для виведення контактних даних власника.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
