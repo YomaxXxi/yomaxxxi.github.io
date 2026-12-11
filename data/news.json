@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 36770,
+      "slug": "fromsoftware-anonsuvala-armored-core-prisoners-vigil-masshtabna-e",
+      "title": "FromSoftware анонсувала Armored Core Prisoner's Vigil: масштабна еволюція культової серії мехів",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-11T10:53:40Z",
+      "date_formatted": "11 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/0/5/337829/0569d952ef241e81d6b18e60e9ee04d0.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Студія FromSoftware під час The Game Awards 2026 представила свій новий амбітний проєкт Armored Core Prisoner's Vigil, реліз якого заплановано на 2027 рік для PlayStation 5, Xbox Series X|S та ПК у Steam.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 36708,
       "slug": "peanuts-native-020-emulyator-nintendo-switch-prynosyt-red-dead-re",
       "title": "Peanuts Native 0.2.0: емулятор Nintendo Switch приносить Red Dead Redemption на Android",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Вийшло масове оновлення відкритому проєкту Peanuts Native версії 0.2.0 (кодова назва Peanut Butter), яке перетворює ігри з консолі Nintendo Switch на нативні застосунки для Android-пристроїв.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Штучний інтелект міцно увійшов у роботу рекрутерів, але разом із користю він приносить серйозні ризики для безпеки та конфіденційності даних кандидатів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 33157,
-      "slug": "github-perlyna-dnya-infisicalinfisical-open-source-platforma-bezp",
-      "title": "GitHub-перлина дня: Infisical/infisical — Open-source платформа безпеки для управління секретами, сертифікатами та IAM, яка замінює дороговартісні HashiCorp Vault та AWS Secrets Manager",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-06T15:50:00Z",
-      "date_formatted": "6 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/Infisical/infisical",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Розробники та DevOps-інженери щодня стикаються з хаосом: API-ключі в .env файлах, паролі в месенджерах і застарілі корпоративні рішення, які коштують статки. Infisical закриває цей біль, пропонуючи єдиний самохостинговий центр керування секретами, сертифікатами та доступом ШІ-агентів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/Infisical/infisical",
-      "github_repo": "Infisical/infisical"
     }
   ]
 }

@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:38:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:53:40 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FromSoftware анонсувала Armored Core Prisoner&#x27;s Vigil: масштабна еволюція культової серії мехів</title>
+      <link>https://yomaxxxi.github.io/news/fromsoftware-anonsuvala-armored-core-prisoners-vigil-masshtabna-e/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/fromsoftware-anonsuvala-armored-core-prisoners-vigil-masshtabna-e/</guid>
+      <pubDate>Fri, 11 Dec 2026 10:53:40 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Студія FromSoftware під час The Game Awards 2026 представила свій новий амбітний проєкт Armored Core Prisoner&#x27;s Vigil, реліз якого заплановано на 2027 рік для PlayStation 5, Xbox Series X|S та ПК у Steam.</description>
+    </item>
     <item>
       <title>Peanuts Native 0.2.0: емулятор Nintendo Switch приносить Red Dead Redemption на Android</title>
       <link>https://yomaxxxi.github.io/news/peanuts-native-020-emulyator-nintendo-switch-prynosyt-red-dead-re/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 07:35:19 +0000</pubDate>
       <category>Техніка</category>
       <description>Українські суди тепер успішно конвертують сусідську лайку в цілком реальні гроші. Цифрова екосистема побутових конфліктів переходить у правову площину з матеріальною відповідальністю.</description>
-    </item>
-    <item>
-      <title>Skyportal: відкритий інструмент для діагностики збоїв GPU-серверів</title>
-      <link>https://yomaxxxi.github.io/news/skyportal-vidkrytyy-instrument-dlya-diahnostyky-zboyiv-gpu-server/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/skyportal-vidkrytyy-instrument-dlya-diahnostyky-zboyiv-gpu-server/</guid>
-      <pubDate>Wed, 09 Dec 2026 07:34:40 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Управління складними кластерами та інфраструктурою для штучного інтелекту часто супроводжується несподіваними падіннями продуктивності, зростанням затримок або зникненням утилізації графічних чипів. Традиційний пошук причин через десятки різних дашбордів забирає дорогоцінний час інженерів та гальмує розгортання моделей. Новий проєкт розв&#x27;язує цю проблему за допомогою автоматизованого збору подій та кореляції даних у єдиному часовому просторі.</description>
     </item>
   </channel>
 </rss>
