@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:39:34 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Повернення легенди: анонсовано новий шутер BioShock Memento Mori та повноцінний ремейк першої частини</title>
+      <link>https://yomaxxxi.github.io/news/povernennya-lehendy-anonsovano-novyy-shuter-bioshock-memento-mori/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/povernennya-lehendy-anonsovano-novyy-shuter-bioshock-memento-mori/</guid>
+      <pubDate>Fri, 11 Dec 2026 04:39:34 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Франшиза BioShock офіційно повертається в ігрову індустрію з масштабно анонсованими проєктами на церемонії The Game Awards від видавництва 2K.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: koala73/worldmonitor — Open-source інтелектуальний дашборд реального часу, який замінює дороговартісні термінали геополітичного та ринкового моніторингу.</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-koala73worldmonitor-open-source-intelektualny/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 13:41:16 +0000</pubDate>
       <category>Геймінг</category>
       <description>Бренд представив третю варіацію забарвлення для свого геймерського флагмана, яка вирізняється стильним блакитним відтінком.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Стереодинаміки BoomSound у смартфонах</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-stereodynamiky-boomsound-u-smartfon/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-stereodynamiky-boomsound-u-smartfon/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Коли у 2013 році вийшов HTC One M7, світ мобільного звуку змінився назавжди. Два симетричні динаміки на лицьовій панелі, спрямовані прямо на користувача, видавали такий потужний і чистий звук, що портативні колонки просто втрачали сенс. Це був справжній аудіофільський прорив у кишеньковому форматі.</description>
     </item>
   </channel>
 </rss>
