@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 36844,
+      "slug": "apple-wallet-5-funktsiy-zastosunku-yaki-roblyat-povsyakdenne-zhyt",
+      "title": "Apple Wallet: 5 функцій застосунку, які роблять повсякденне життя зручнішим",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-11T13:42:23Z",
+      "date_formatted": "11 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-wallet-ios-27-red-bg.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Еволюція Apple Wallet давно вийшла за межі звичайного сховища банківських карток. Сьогодні застосунок активно використовується для розблокування авто, керування розумним будинком, відстеження рейсів та посилок.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 36848,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-palm-touchstone-ta-webos",
       "title": "Технології, які ми втратили: Palm Touchstone та WebOS",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "У 2009 році інженери Palm зробили те, до чого світ доходив більше десятиліття. Їхній культовий девайс Palm Pre магнітно притягувався до підставки Touchstone і одразу починав заряджатись без дротів, перетворюючись на стильтестий приліжковий годинник.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Студія FromSoftware під час The Game Awards 2026 представила свій новий амбітний проєкт Armored Core Prisoner's Vigil, реліз якого заплановано на 2027 рік для PlayStation 5, Xbox Series X|S та ПК у Steam.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 33376,
-      "slug": "agent-keyring-zakhyshchayemo-prodakshn-vid-avtonomnykh-ai-ahentiv",
-      "title": "Agent-keyring: захищаємо продакшн від автономних AI-агентів за допомогою ручного схвалення",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-07T07:34:15Z",
-      "date_formatted": "7 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/a454a18244b789ec5857786b8b6840b39858f29ec64db34b9665c00598ac148e/Skyxu-001/agent-keyring",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Сучасні AI-агенти для написання коду стають надзвичайно корисними, коли отримують доступ до повсякденних API-ключів, проте надання їм прав на робочі середовища (production) несе величезні ризики. Щоб уникнути випадкових помилок, несанкціонованого доступу або самовільних дій фонових завдань, розробник представив інструмент Agent-keyring для середовища Claude Code.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/Skyxu-001/agent-keyring",
-      "github_repo": "Skyxu-001/agent-keyring"
     }
   ]
 }
