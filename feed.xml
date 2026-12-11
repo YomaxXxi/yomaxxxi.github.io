@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:53:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:58 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Waze проти Google Maps: чому найшвидший маршрут не завжди є найкращим вибором під час заторів</title>
+      <link>https://yomaxxxi.github.io/news/waze-proty-google-maps-chomu-nayshvydshyy-marshrut-ne-zavzhdy-ye-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/waze-proty-google-maps-chomu-nayshvydshyy-marshrut-ne-zavzhdy-ye-/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:58 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Порівняння популярних навігаторів в Android Auto під час години пік показало чимало цікавих деталей про їхні алгоритми та підхід до побудови шляхів.</description>
+    </item>
     <item>
       <title>FromSoftware анонсувала Armored Core Prisoner&#x27;s Vigil: масштабна еволюція культової серії мехів</title>
       <link>https://yomaxxxi.github.io/news/fromsoftware-anonsuvala-armored-core-prisoners-vigil-masshtabna-e/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 08:51:47 +0000</pubDate>
       <category>Техніка</category>
       <description>Користувачі нових фітнес-трекерів від компанії Google зіткнулися з несподіваним обмеженням: моделі Fitbit Edge та Fitbit Air не підтримують нагадування про щогодинну рухову активність.</description>
-    </item>
-    <item>
-      <title>Здається, легендарні чати ОСББ у Viber офіційно перестали бути зоною безкарного випускання пари:</title>
-      <link>https://yomaxxxi.github.io/news/zdayetsya-lehendarni-chaty-osbb-u-viber-ofitsiyno-perestaly-buty-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/zdayetsya-lehendarni-chaty-osbb-u-viber-ofitsiyno-perestaly-buty-/</guid>
-      <pubDate>Wed, 09 Dec 2026 07:35:19 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Українські суди тепер успішно конвертують сусідську лайку в цілком реальні гроші. Цифрова екосистема побутових конфліктів переходить у правову площину з матеріальною відповідальністю.</description>
     </item>
   </channel>
 </rss>

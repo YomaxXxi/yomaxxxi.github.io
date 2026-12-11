@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 36801,
+      "slug": "waze-proty-google-maps-chomu-nayshvydshyy-marshrut-ne-zavzhdy-ye-",
+      "title": "Waze проти Google Maps: чому найшвидший маршрут не завжди є найкращим вибором під час заторів",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-11T12:00:58Z",
+      "date_formatted": "11 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/using-waze-google-maps-during-rush-hours-2.jpg",
+      "image_caption": "Матеріали XDA Developers / Офіційний реліз",
+      "summary": "Порівняння популярних навігаторів в Android Auto під час години пік показало чимало цікавих деталей про їхні алгоритми та підхід до побудови шляхів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 36770,
       "slug": "fromsoftware-anonsuvala-armored-core-prisoners-vigil-masshtabna-e",
       "title": "FromSoftware анонсувала Armored Core Prisoner's Vigil: масштабна еволюція культової серії мехів",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Студія FromSoftware під час The Game Awards 2026 представила свій новий амбітний проєкт Armored Core Prisoner's Vigil, реліз якого заплановано на 2027 рік для PlayStation 5, Xbox Series X|S та ПК у Steam.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Сучасні ШІ-агенти (Claude Code, Cursor тощо) мають погану звичку: пишуть надто багато зайвого коду, тягнуть важкі NPM-пакети заради банальних речей і роздувають проєкти. Ponytail перетворює вашого ШІ-агента на досвідченого лінивого тімліда з хвостиком, який знає кожну бібліотеку в репо і каже одне слово: «Нащо?».",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/DietrichGebert/ponytail",
       "github_repo": "DietrichGebert/ponytail"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg",
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Компанія Apex Compute випустила бета-версію технології генерації кадрів Apex Neural Rendering (ANR), яка здатна конкурувати з популярним рішенням від NVIDIA та працювати на обладнанні різних виробників.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 33286,
-      "slug": "holovni-zastosunky-dlya-meta-quest-yak-rozshyryty-mozhlyvosti-har",
-      "title": "Головні застосунки для Meta Quest: як розширити можливості гарнітури поза межами ігор",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-07T05:22:33Z",
-      "date_formatted": "7 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.engadget.com/img/gallery/10-of-the-coolest-meta-quest-apps-that-could-change-how-you-use-the-headset/l-intro-1795551572.jpg",
-      "image_caption": "Матеріали Engadget / Офіційний реліз",
-      "summary": "Ваш шоломи віртуальної реальності здатні набагато більше, ніж просто запускати ігри на кшталт Batman: Arkham Shadow чи Tetris Effect: Connected. Сучасна екосистема пропонує безліч досвідів, які здатні розважити, навчити чи надихнути.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
