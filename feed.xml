@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:00:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:51:40 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Palm Touchstone та WebOS</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-palm-touchstone-ta-webos/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-palm-touchstone-ta-webos/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:51:40 +0000</pubDate>
+      <category>Техніка</category>
+      <description>У 2009 році інженери Palm зробили те, до чого світ доходив більше десятиліття. Їхній культовий девайс Palm Pre магнітно притягувався до підставки Touchstone і одразу починав заряджатись без дротів, перетворюючись на стильтестий приліжковий годинник.</description>
+    </item>
     <item>
       <title>Waze проти Google Maps: чому найшвидший маршрут не завжди є найкращим вибором під час заторів</title>
       <link>https://yomaxxxi.github.io/news/waze-proty-google-maps-chomu-nayshvydshyy-marshrut-ne-zavzhdy-ye-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 09:19:59 +0000</pubDate>
       <category>Open Source</category>
       <description>У чому суть: Проєкт вирішує проблеми швидкого пошуку, аналітики та обробки гігантських масивів неструктурованих даних у реальному часі. Це потужна альтернатива дорогим корпоративним SaaS-рішенням для пошуку та логування.</description>
-    </item>
-    <item>
-      <title>Google розчарувала власників нових трекерів: Fitbit Edge та Air не отримали базової функції</title>
-      <link>https://yomaxxxi.github.io/news/google-rozcharuvala-vlasnykiv-novykh-trekeriv-fitbit-edge-ta-air-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-rozcharuvala-vlasnykiv-novykh-trekeriv-fitbit-edge-ta-air-/</guid>
-      <pubDate>Wed, 09 Dec 2026 08:51:47 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Користувачі нових фітнес-трекерів від компанії Google зіткнулися з несподіваним обмеженням: моделі Fitbit Edge та Fitbit Air не підтримують нагадування про щогодинну рухову активність.</description>
     </item>
   </channel>
 </rss>

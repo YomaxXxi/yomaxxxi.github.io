@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 36848,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-palm-touchstone-ta-webos",
+      "title": "Технології, які ми втратили: Palm Touchstone та WebOS",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-11T12:51:40Z",
+      "date_formatted": "11 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Touchstone_Palm.JPG",
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "У 2009 році інженери Palm зробили те, до чого світ доходив більше десятиліття. Їхній культовий девайс Palm Pre магнітно притягувався до підставки Touchstone і одразу починав заряджатись без дротів, перетворюючись на стильтестий приліжковий годинник.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 36801,
       "slug": "waze-proty-google-maps-chomu-nayshvydshyy-marshrut-ne-zavzhdy-ye-",
       "title": "Waze проти Google Maps: чому найшвидший маршрут не завжди є найкращим вибором під час заторів",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали XDA Developers / Офіційний реліз",
       "summary": "Порівняння популярних навігаторів в Android Auto під час години пік показало чимало цікавих деталей про їхні алгоритми та підхід до побудови шляхів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Вийшло масове оновлення відкритому проєкту Peanuts Native версії 0.2.0 (кодова назва Peanut Butter), яке перетворює ігри з консолі Nintendo Switch на нативні застосунки для Android-пристроїв.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/Skyxu-001/agent-keyring",
       "github_repo": "Skyxu-001/agent-keyring"
-    },
-    {
-      "id": 33275,
-      "slug": "apex-neural-rendering-vidkryta-alternatyva-nvidia-dlss",
-      "title": "Apex Neural Rendering: відкрита альтернатива NVIDIA DLSS",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-07T06:39:59Z",
-      "date_formatted": "7 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg",
-      "image_caption": "Матеріали Engadget / Офіційний реліз",
-      "summary": "Компанія Apex Compute випустила бета-версію технології генерації кадрів Apex Neural Rendering (ANR), яка здатна конкурувати з популярним рішенням від NVIDIA та працювати на обладнанні різних виробників.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
