@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:52:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:50:49 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: cloudflare/security-audit-skill — Агент безпеки для кодової бази, який замінює дорогих audit-експертів та перетворює ваш ШІ на сек&#x27;юрити-аудитора</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-cloudflaresecurity-audit-skill-ahent-bezpeky-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-cloudflaresecurity-audit-skill-ahent-bezpeky-/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:50:49 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Перевірка безпеки великих проєктів завжди влітає в копієчку — комерційні SaaS-сканери та послуги аудиторів коштують тисячі доларів. Цей інструмент від Cloudflare закриває біль пошуку вразливостей ще на етапі CI.</description>
+    </item>
     <item>
       <title>Мікро-ШІ дня: Otter.ai — автоматичний запис та конспектування зустрічей</title>
       <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-otterai-avtomatychnyy-zapys-ta-konspektuvannya-zus/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 12:23:41 +0000</pubDate>
       <category>Техніка</category>
       <description>Стіни між екосистемами остаточно руйнуються: обмін файлами з гаджетами Apple тепер доступний на величезній кількості пристроїв на базі Android без сторонніх застосунків.</description>
-    </item>
-    <item>
-      <title>Космос у вашій гарнітурі: створюємо особисті середовища Apple Vision Pro з фотографій NASA</title>
-      <link>https://yomaxxxi.github.io/news/kosmos-u-vashiy-harnituri-stvoryuyemo-osobysti-seredovyshcha-appl/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/kosmos-u-vashiy-harnituri-stvoryuyemo-osobysti-seredovyshcha-appl/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:16:57 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Власники гарнітури Apple Vision Pro тепер можуть використовувати приголомшливі знімки космічного телескопа NASA імені Roman для створення власних іммерсивних середовищ у visionOS 27.</description>
     </item>
   </channel>
 </rss>
