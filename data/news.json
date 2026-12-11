@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 36658,
+      "slug": "kodi-povertayetsya-ale-vzhe-z-donkoyu-hazelight-anonsuvala-it-tak",
+      "title": "Коді повертається, але вже з донькою: Hazelight анонсувала It Takes Another Two",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-11T07:19:38Z",
+      "date_formatted": "11 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/2/9/337820/2951f131c577edc80b090b0b565511ee.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Студія Hazelight офіційно представила пряме продовження культової кооперативної пригоди It Takes Two.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 36294,
       "slug": "bazova-pamyat-galaxy-s27-insayder-sprostuvav-povernennya-versiyi-",
       "title": "Базова пам'ять Galaxy S27: інсайдер спростував повернення версії на 128 ГБ",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Нові витоки про майбутню лінійку смартфонів Samsung продовжують з'являтися в мережі перед офіційним анонсом.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Розробники, аналітики та трейдери часто потребують єдиного джерела сирих даних про світові конфлікти, логістичні колапси, ринки й безпеку. Замість того, щоб купувати закриті платні корпоративні платформи чи збирати кастомні пайплайни, World Monitor об'єднує все це в одному інтерфейсі.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/koala73/worldmonitor",
       "github_repo": "koala73/worldmonitor"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Компанія Framework оновила свій компактний лептоп, зробивши акцент на відкритій екосистемі та покращеній автономності.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 33051,
-      "slug": "holovni-podiyi-tyzhnya-zaborona-nemarkovanoho-shi-problemy-samsun",
-      "title": "Головні події тижня: заборона немаркованого ШІ, проблеми Samsung та нові анонси",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-06T11:22:15Z",
-      "date_formatted": "6 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/week-49-in-review/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Підсумковий огляд техноіндустрії демонструє чимало гучних тем: від рішень платформ Meta до судових позовів та анонсів гаджетів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

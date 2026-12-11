@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:07:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:19:38 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Коді повертається, але вже з донькою: Hazelight анонсувала It Takes Another Two</title>
+      <link>https://yomaxxxi.github.io/news/kodi-povertayetsya-ale-vzhe-z-donkoyu-hazelight-anonsuvala-it-tak/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/kodi-povertayetsya-ale-vzhe-z-donkoyu-hazelight-anonsuvala-it-tak/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:19:38 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Студія Hazelight офіційно представила пряме продовження культової кооперативної пригоди It Takes Two.</description>
+    </item>
     <item>
       <title>Базова пам&#x27;ять Galaxy S27: інсайдер спростував повернення версії на 128 ГБ</title>
       <link>https://yomaxxxi.github.io/news/bazova-pamyat-galaxy-s27-insayder-sprostuvav-povernennya-versiyi-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 14:44:45 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Доручаючи штучному інтелекту підготовку юридичних документів, бізнес ризикує отримати зовсім не ті умови, про які домовлялися сторони.</description>
-    </item>
-    <item>
-      <title>Як слухати довгі статті на ходу замість читання</title>
-      <link>https://yomaxxxi.github.io/news/yak-slukhaty-dovhi-statti-na-khodu-zamist-chytannya/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-slukhaty-dovhi-statti-na-khodu-zamist-chytannya/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:22:59 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Лонгріди корисні, але часу на них часто немає. Цей гайд допоможе налаштувати перетворення будь-якого тексту на природне аудіо на смартфонах Android та iPhone за 5 хвилин.</description>
     </item>
   </channel>
 </rss>
