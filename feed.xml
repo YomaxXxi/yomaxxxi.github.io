@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:20:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:38:59 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Peanuts Native 0.2.0: емулятор Nintendo Switch приносить Red Dead Redemption на Android</title>
+      <link>https://yomaxxxi.github.io/news/peanuts-native-020-emulyator-nintendo-switch-prynosyt-red-dead-re/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/peanuts-native-020-emulyator-nintendo-switch-prynosyt-red-dead-re/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:59 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Вийшло масове оновлення відкритому проєкту Peanuts Native версії 0.2.0 (кодова назва Peanut Butter), яке перетворює ігри з консолі Nintendo Switch на нативні застосунки для Android-пристроїв.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: DietrichGebert/ponytail — Агентний скіл, який змушує ШІ мислити як найлінивіший сеньйор: пише втричі менше коду, але покриває все тестами!</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-dietrichgebertponytail-ahentnyy-skil-yakyy-zm/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 07:34:40 +0000</pubDate>
       <category>Open Source</category>
       <description>Управління складними кластерами та інфраструктурою для штучного інтелекту часто супроводжується несподіваними падіннями продуктивності, зростанням затримок або зникненням утилізації графічних чипів. Традиційний пошук причин через десятки різних дашбордів забирає дорогоцінний час інженерів та гальмує розгортання моделей. Новий проєкт розв&#x27;язує цю проблему за допомогою автоматизованого збору подій та кореляції даних у єдиному часовому просторі.</description>
-    </item>
-    <item>
-      <title>Xiaomi 18: розкрито ємність акумулятора, чип та характеристики дисплея</title>
-      <link>https://yomaxxxi.github.io/news/xiaomi-18-rozkryto-yemnist-akumulyatora-chyp-ta-kharakterystyky-d/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xiaomi-18-rozkryto-yemnist-akumulyatora-chyp-ta-kharakterystyky-d/</guid>
-      <pubDate>Wed, 09 Dec 2026 06:18:08 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Офіційний анонс базової моделі лінійки відбудеться вже 10 грудня 2026 року.</description>
     </item>
   </channel>
 </rss>
