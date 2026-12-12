@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37454,
+      "slug": "github-perlyna-dnya-baaraiartex-avtonomna-systema-pentestu-na-baz",
+      "title": "GitHub-перлина дня: BaaRai/ARTEX — автономна система пентесту на базі AI звітністю та мультиагентною архітектурою",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-12T15:50:01Z",
+      "date_formatted": "12 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Ручний пентест забирає масу часу, а класичні сканери вразливостей генерують гори хибнопозитивних звітів. ARTEX закриває цей біль, пропонуючи повноцінний автономний цикл тестування безпеки на основі ШІ.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/BaaRai/ARTEX",
+      "github_repo": "BaaRai/ARTEX"
+    },
+    {
       "id": 37414,
       "slug": "yak-nalashtuvaty-storonniy-menedzher-paroliv-na-iphone-zamist-icl",
       "title": "Як налаштувати сторонній менеджер паролів на iPhone замість iCloud Keychain",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Одна з найгучніших новин індустрії — запропоноване злиття між SpaceX та Tesla було несподівано скасоване прямо перед тим, як ринок очікував офіційного анонсу.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -101,7 +122,7 @@
       "summary": "Серйозний системний збій залишав авторів open source проєктів без законних пожертв протягом тривалого часу.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 34151,
-      "slug": "github-perlyna-dnya-ruvnetruflo-potuzhnyy-meta-freymvork-dlya-roz",
-      "title": "GitHub-перлина дня: ruvnet/ruflo — Потужний мета-фреймворк для розгортання та оркестрації автономних агентних роїв (Agent Harness). Заміна дорогим корпоративним платформам автоматизації LLM-воркфлоу",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-08T09:20:02Z",
-      "date_formatted": "8 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/ruvnet/ruflo",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Розробники масово впроваджують AI-агентів, але координація кількох моделей, управління їхньою пам'яттю та інтеграція в реальні пайплайни перетворюється на хаос. RuFlo закриває цей біль, пропонуючи готовий мета-харес для Claude Code, Codex та інших клієнтів. Проєкт стрімко злетів у тренди завдяки унікальній екосистемі з 98 попередньо налаштованими агентами та повною підтримкою Model Context Protocol (MCP).",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/ruvnet/ruflo",
-      "github_repo": "ruvnet/ruflo"
     }
   ]
 }

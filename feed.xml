@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:23:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:50:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: BaaRai/ARTEX — автономна система пентесту на базі AI звітністю та мультиагентною архітектурою</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-baaraiartex-avtonomna-systema-pentestu-na-baz/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-baaraiartex-avtonomna-systema-pentestu-na-baz/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:50:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Ручний пентест забирає масу часу, а класичні сканери вразливостей генерують гори хибнопозитивних звітів. ARTEX закриває цей біль, пропонуючи повноцінний автономний цикл тестування безпеки на основі ШІ.</description>
+    </item>
     <item>
       <title>Як налаштувати сторонній менеджер паролів на iPhone замість iCloud Keychain</title>
       <link>https://yomaxxxi.github.io/news/yak-nalashtuvaty-storonniy-menedzher-paroliv-na-iphone-zamist-icl/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 14:23:00 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Блокуйте дратівливі банери, спливаючі вікна та трекери в мобільному браузері за кілька хвилин без завантаження сумнівних аппів із маркетів чи оформлення платних підписок. Спосіб працює як для Safari на iOS, так і для Chrome чи інших браузерів на Android через налаштування вбудованого приватного DNS.</description>
-    </item>
-    <item>
-      <title>Huawei Watch Air: ультратонкий титановий смартгодинник виходить на міжнародний ринок</title>
-      <link>https://yomaxxxi.github.io/news/huawei-watch-air-ultratonkyy-tytanovyy-smarthodynnyk-vykhodyt-na-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/huawei-watch-air-ultratonkyy-tytanovyy-smarthodynnyk-vykhodyt-na-/</guid>
-      <pubDate>Thu, 10 Dec 2026 13:59:04 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Huawei офіційно представила глобальну версію нового смартгодинника Huawei Watch Air, який вирізняється преміальними матеріалами та надзвичайно легким корпусом.</description>
     </item>
   </channel>
 </rss>
