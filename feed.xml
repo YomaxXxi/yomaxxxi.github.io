@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:20:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:59:05 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Техноновини тижня: iOS на Android, контроль кредиторів та релізи Google і Xiaomi</title>
+      <link>https://yomaxxxi.github.io/news/tekhnonovyny-tyzhnya-ios-na-android-kontrol-kredytoriv-ta-relizy-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnonovyny-tyzhnya-ios-na-android-kontrol-kredytoriv-ta-relizy-/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:59:05 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Головні події індустрії дивують несподіваними кроками: від запусків віртуальних середовищ до нових правил екосистеми Apple та свіжих релізів мобільних операційних систем.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: hindsightai/hindsight — Революційна система пам&#x27;яті для AI-агентів, що замінює традиційний RAG та будує довгостроковий контекст</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-hindsightaihindsight-revolyutsiyna-systema-pa/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 09:20:04 +0000</pubDate>
       <category>Open Source</category>
       <description>Розробники постійно стикаються з тим, що звичайні ШІ-агенти «забувають» контекст між сесіями, не вміють створювати нові навички «на льоту» та прив&#x27;язані до конкретного вендора чи ноутбука. Hermes Agent закриває цей біль, пропонуючи самонавчальну систему, яка еволюціонує разом із вами. Це безкоштовна self-hosted альтернатива закритим SaaS-рішенням для автоматизації.</description>
-    </item>
-    <item>
-      <title>Виклик для TSMC: стартап Rapidus об&#x27;єднується з Nvidia заради рекордної швидкості виробництва чипів</title>
-      <link>https://yomaxxxi.github.io/news/vyklyk-dlya-tsmc-startap-rapidus-obyednuyetsya-z-nvidia-zarady-re/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/vyklyk-dlya-tsmc-startap-rapidus-obyednuyetsya-z-nvidia-zarady-re/</guid>
-      <pubDate>Thu, 10 Dec 2026 09:13:45 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Японський напівпровідниковий стартап Rapidus робить ставку на швидкість замість об&#x27;ємів та планує розгорнути віртуальний двійник своїх підприємств за підтримки Nvidia.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37285,
+      "slug": "tekhnonovyny-tyzhnya-ios-na-android-kontrol-kredytoriv-ta-relizy-",
+      "title": "Техноновини тижня: iOS на Android, контроль кредиторів та релізи Google і Xiaomi",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-12T09:59:05Z",
+      "date_formatted": "12 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/0/a/338102/0a282915be6cd48bac7f8c336bf6b64b.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Головні події індустрії дивують несподіваними кроками: від запусків віртуальних середовищ до нових правил екосистеми Apple та свіжих релізів мобільних операційних систем.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 37279,
       "slug": "github-perlyna-dnya-hindsightaihindsight-revolyutsiyna-systema-pa",
       "title": "GitHub-перлина дня: hindsightai/hindsight — Революційна система пам'яті для AI-агентів, що замінює традиційний RAG та будує довгостроковий контекст",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Більшість сучасних AI-агентів просто пам'ятають історію чату, забуваючи головне — вчитися на досвіді. Традиційні підходи на кшталт RAG та графів знань часто дають збій на довгих дистанціях. Hindsight вирішує цю проблему кардинально, створюючи агентам справжню довгострокову пам'ять із накопиченням знань.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/hindsightai/hindsight",
       "github_repo": "hindsightai/hindsight"
@@ -59,7 +80,7 @@
       "summary": "Сучасні розробники та фахівці з автоматизації постійно стикаються з проблемою непередбачуваних витрат під час вебскрейпінгу. Особливо болючим це стає при роботі з великими масивами даних, коли бюджети зливаються на порожні, блоковані чи нульові результати. Новий проєкт на ринку пропонує принципово іншу модель монетизації та архітектури, яка повністю усуває цей фінансовий ризик.",
       "reading_time": "3 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 33731,
-      "slug": "github-perlyna-dnya-jackweneropencli-peretvoryuye-bud-yakyy-sayt-",
-      "title": "GitHub-перлина дня: jackwener/OpenCLI — Перетворює будь-який сайт на CLI та дає змогу AI-агентам керувати вашим залогіненим браузером!",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-07T15:50:01Z",
-      "date_formatted": "7 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/jackwener/OpenCLI",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Розробники та користувачі часто стикаються з болем відсутності нормальних API на популярних платформах. Писати кастомні парсери чи налаштовувати важкий Selenium надто довго, а комерційні SaaS для автоматизації коштують чимало.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/jackwener/OpenCLI",
-      "github_repo": "jackwener/OpenCLI"
     }
   ]
 }
