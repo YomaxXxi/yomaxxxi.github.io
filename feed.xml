@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:16:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:28:27 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Скільки енергії насправді споживає одне запитання до ШІ?</title>
+      <link>https://yomaxxxi.github.io/news/skilky-enerhiyi-naspravdi-spozhyvaye-odne-zapytannya-do-shi/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/skilky-enerhiyi-naspravdi-spozhyvaye-odne-zapytannya-do-shi/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:28:27 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Енергоефективність нейромереж є однією з найголовніших тем для дискусій, адже дата-центри створюють серйозне навантаження на комунікації. Дослідження та заяви компаній дозволяють точно оцінити витрати ресурсів на один звичайний запит.</description>
+    </item>
     <item>
       <title>З донату в $1000 розробник отримав лише $60: баг у GitHub Sponsors</title>
       <link>https://yomaxxxi.github.io/news/z-donatu-v-1000-rozrobnyk-otrymav-lyshe-60-bah-u-github-sponsors/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate>
       <category>Техніка</category>
       <description>Рада ЄС та Європарламент досягли політичної домовленості про створення власної державної цифрової валюти, одночасно посиливши захист традиційних готівкових розрахунків.</description>
-    </item>
-    <item>
-      <title>Нові умови апгрейду: T-Mobile дозволить оновлювати iPhone раніше терміну</title>
-      <link>https://yomaxxxi.github.io/news/novi-umovy-aphreydu-t-mobile-dozvolyt-onovlyuvaty-iphone-ranishe-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/novi-umovy-aphreydu-t-mobile-dozvolyt-onovlyuvaty-iphone-ranishe-/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:17:51 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Мобільний оператор T-Mobile запускає спеціальні платні доповнення для користувачів деяких тарифів, які дають можливість змінити поточний смартфон на новий значно швидше.</description>
     </item>
   </channel>
 </rss>
