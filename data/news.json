@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37357,
+      "slug": "chomu-skasuvaly-zlyttya-spacex-ta-tesla-detali-hurkoho-zryvu-uhod",
+      "title": "Чому скасували злиття SpaceX та Tesla: деталі гуркого зриву угоди",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-12T13:41:18Z",
+      "date_formatted": "12 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Одна з найгучніших новин індустрії — запропоноване злиття між SpaceX та Tesla було несподівано скасоване прямо перед тим, як ринок очікував офіційного анонсу.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 37347,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-povorotna-motoryzovana-kamera",
       "title": "Технології, які ми втратили: Поворотна моторизована камера",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Енергоефективність нейромереж є однією з найголовніших тем для дискусій, адже дата-центри створюють серйозне навантаження на комунікації. Дослідження та заяви компаній дозволяють точно оцінити витрати ресурсів на один звичайний запит.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Головні події індустрії дивують несподіваними кроками: від запусків віртуальних середовищ до нових правил екосистеми Apple та свіжих релізів мобільних операційних систем.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-6.jpg",
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Користувачі помітили, що чат-бот раптово перестав звертатися до них на ім'я, але розробники вже розгортають виправлення цієї проблеми.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 34106,
-      "slug": "show-hn-alternatyva-zastarilomu-crunchbase-dlya-vidstezhennya-inv",
-      "title": "Show HN: альтернатива застарілому Crunchbase для відстеження інвестицій",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-08T07:34:28Z",
-      "date_formatted": "8 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://venturenews.fyi/s.gif",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Світ венчурного капіталу та технологічних інвестицій завжди тримався на актуальних даних про фінансування стартапів. Проте ключові платформи минулого поступово закрилися за жорсткими пейволлами, змушуючи розробників та аналітиків шукати нові шляхи для моніторингу ринку. Тепер ситуація змінюється завдяки появі спеціалізованих агентів та нових відкритих інструментів, які дозволяють автоматизувати цей процес.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

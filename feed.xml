@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:50:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:41:18 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Чому скасували злиття SpaceX та Tesla: деталі гуркого зриву угоди</title>
+      <link>https://yomaxxxi.github.io/news/chomu-skasuvaly-zlyttya-spacex-ta-tesla-detali-hurkoho-zryvu-uhod/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/chomu-skasuvaly-zlyttya-spacex-ta-tesla-detali-hurkoho-zryvu-uhod/</guid>
+      <pubDate>Sat, 12 Dec 2026 13:41:18 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Одна з найгучніших новин індустрії — запропоноване злиття між SpaceX та Tesla було несподівано скасоване прямо перед тим, як ринок очікував офіційного анонсу.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Поворотна моторизована камера</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-povorotna-motoryzovana-kamera/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 12:50:28 +0000</pubDate>
       <category>Техніка</category>
       <description>Справжня фізична кнопка на торці смартфона була справжнім одкровенням. Вона дозволяла миттєво запускати камеру з заблокованого екрана всього за пів секунди.</description>
-    </item>
-    <item>
-      <title>Google Android XR Audio Glasses: огляд перших розумних окулярів без екрана</title>
-      <link>https://yomaxxxi.github.io/news/google-android-xr-audio-glasses-ohlyad-pershykh-rozumnykh-okulyar/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-android-xr-audio-glasses-ohlyad-pershykh-rozumnykh-okulyar/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:41:03 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Перший реліз від Google і Samsung, створений у співпраці з Gentle Monster та Warby Parker, пропонує аудіофокус та інтеграцію з Gemini замість екранів.</description>
     </item>
   </channel>
 </rss>
