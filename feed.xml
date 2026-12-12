@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:41:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:23:03 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Як налаштувати сторонній менеджер паролів на iPhone замість iCloud Keychain</title>
+      <link>https://yomaxxxi.github.io/news/yak-nalashtuvaty-storonniy-menedzher-paroliv-na-iphone-zamist-icl/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-nalashtuvaty-storonniy-menedzher-paroliv-na-iphone-zamist-icl/</guid>
+      <pubDate>Sat, 12 Dec 2026 14:23:03 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Цей гайд допоможе вам повністю перейти на сторонній менеджер паролів (наприклад, Bitwarden або 1Password) та налаштувати його так, щоб iPhone автоматично підставляв дані з нової програми замість вбудованого сховища Apple.</description>
+    </item>
     <item>
       <title>Чому скасували злиття SpaceX та Tesla: деталі гуркого зриву угоди</title>
       <link>https://yomaxxxi.github.io/news/chomu-skasuvaly-zlyttya-spacex-ta-tesla-detali-hurkoho-zryvu-uhod/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 13:59:04 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Huawei офіційно представила глобальну версію нового смартгодинника Huawei Watch Air, який вирізняється преміальними матеріалами та надзвичайно легким корпусом.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Двопозиційна кнопка камери</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-dvopozytsiyna-knopka-kamery/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-dvopozytsiyna-knopka-kamery/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Справжня фізична кнопка на торці смартфона була справжнім одкровенням. Вона дозволяла миттєво запускати камеру з заблокованого екрана всього за пів секунди.</description>
     </item>
   </channel>
 </rss>

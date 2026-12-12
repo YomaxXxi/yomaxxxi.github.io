@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37414,
+      "slug": "yak-nalashtuvaty-storonniy-menedzher-paroliv-na-iphone-zamist-icl",
+      "title": "Як налаштувати сторонній менеджер паролів на iPhone замість iCloud Keychain",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-12T14:23:03Z",
+      "date_formatted": "12 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
+      "summary": "Цей гайд допоможе вам повністю перейти на сторонній менеджер паролів (наприклад, Bitwarden або 1Password) та налаштувати його так, щоб iPhone автоматично підставляв дані з нової програми замість вбудованого сховища Apple.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 37357,
       "slug": "chomu-skasuvaly-zlyttya-spacex-ta-tesla-detali-hurkoho-zryvu-uhod",
       "title": "Чому скасували злиття SpaceX та Tesla: деталі гуркого зриву угоди",
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/ruvnet/ruflo",
       "github_repo": "ruvnet/ruflo"
-    },
-    {
-      "id": 34114,
-      "slug": "chatgpt-znovu-znaye-vashe-imya-openai-vypuskaye-vypravlennya",
-      "title": "ChatGPT знову знає ваше ім'я: OpenAI випускає виправлення",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-08T08:35:37Z",
-      "date_formatted": "8 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-6.jpg",
-      "image_caption": "Матеріали Android Authority / Офіційний реліз",
-      "summary": "Користувачі помітили, що чат-бот раптово перестав звертатися до них на ім'я, але розробники вже розгортають виправлення цієї проблеми.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
