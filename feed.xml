@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:42:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:20:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: hindsightai/hindsight — Революційна система пам&#x27;яті для AI-агентів, що замінює традиційний RAG та будує довгостроковий контекст</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-hindsightaihindsight-revolyutsiyna-systema-pa/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-hindsightaihindsight-revolyutsiyna-systema-pa/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:20:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Більшість сучасних AI-агентів просто пам&#x27;ятають історію чату, забуваючи головне — вчитися на досвіді. Традиційні підходи на кшталт RAG та графів знань часто дають збій на довгих дистанціях. Hindsight вирішує цю проблему кардинально, створюючи агентам справжню довгострокову пам&#x27;ять із накопиченням знань.</description>
+    </item>
     <item>
       <title>Скандал навколо Nvidia: конгресмени закликають Дженсена Хуанга піти у відставку</title>
       <link>https://yomaxxxi.github.io/news/skandal-navkolo-nvidia-konhresmeny-zaklykayut-dzhensena-khuanha-p/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 09:13:45 +0000</pubDate>
       <category>Техніка</category>
       <description>Японський напівпровідниковий стартап Rapidus робить ставку на швидкість замість об&#x27;ємів та планує розгорнути віртуальний двійник своїх підприємств за підтримки Nvidia.</description>
-    </item>
-    <item>
-      <title>Nvidia випускає технологію Reflex 2 для зниження затримки на відеокартах GeForce RTX</title>
-      <link>https://yomaxxxi.github.io/news/nvidia-vypuskaye-tekhnolohiyu-reflex-2-dlya-znyzhennya-zatrymky-n/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nvidia-vypuskaye-tekhnolohiyu-reflex-2-dlya-znyzhennya-zatrymky-n/</guid>
-      <pubDate>Thu, 10 Dec 2026 08:06:21 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Nvidia офіційно презентувала довгоочікуване оновлення Reflex 2, яке виводить показники затримки введення на абсолютно новий рівень для всіх сучасних власників відеокарт серії GeForce RTX.</description>
     </item>
   </channel>
 </rss>
