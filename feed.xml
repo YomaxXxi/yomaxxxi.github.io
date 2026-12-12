@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:33:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:49:22 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cost-capped MCP та n8n скрепери: новий підхід до економії при зборі даних</title>
+      <link>https://yomaxxxi.github.io/news/cost-capped-mcp-ta-n8n-skrepery-novyy-pidkhid-do-ekonomiyi-pry-zb/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/cost-capped-mcp-ta-n8n-skrepery-novyy-pidkhid-do-ekonomiyi-pry-zb/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:49:22 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Сучасні розробники та фахівці з автоматизації постійно стикаються з проблемою непередбачуваних витрат під час вебскрейпінгу. Особливо болючим це стає при роботі з великими масивами даних, коли бюджети зливаються на порожні, блоковані чи нульові результати. Новий проєкт на ринку пропонує принципово іншу модель монетизації та архітектури, яка повністю усуває цей фінансовий ризик.</description>
+    </item>
     <item>
       <title>Чіпи Exynos повертаються: чому Samsung знову робить ставку на власні процесори</title>
       <link>https://yomaxxxi.github.io/news/chipy-exynos-povertayutsya-chomu-samsung-znovu-robyt-stavku-na-vl/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 07:34:08 +0000</pubDate>
       <category>Open Source</category>
       <description>Екосистема Go довгий час потребувала комплексних та стандартизованих інструментів для повсякденних операцій, подібних до того, що пропонують lodash.js у світі JavaScript або Apache Commons у Java. Розробники часто змушені писати стандартний бойлерплейт для маніпуляцій з колекціями чи рядками самостійно. Новий проєкт вирішує цю проблему, пропонуючи готову та ефективну архітектуру для швидкої розробки без зайвого геморою.</description>
-    </item>
-    <item>
-      <title>Anthropic запускає сторінку Explore у Claude для пошуку корпоративних артефактів</title>
-      <link>https://yomaxxxi.github.io/news/anthropic-zapuskaye-storinku-explore-u-claude-dlya-poshuku-korpor/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/anthropic-zapuskaye-storinku-explore-u-claude-dlya-poshuku-korpor/</guid>
-      <pubDate>Thu, 10 Dec 2026 06:46:15 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Компанія Anthropic випустила важливе оновлення для свого чат-бота Claude, яке дозволяє користувачам ефективно знаходити та адаптувати матеріали, створені колегами.</description>
     </item>
   </channel>
 </rss>
