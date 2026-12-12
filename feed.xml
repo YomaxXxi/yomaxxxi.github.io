@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:28:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:50:29 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Поворотна моторизована камера</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-povorotna-motoryzovana-kamera/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-povorotna-motoryzovana-kamera/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:50:29 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Ця розробка перевернула уявлення про мобільну зйомку. Замість компромісних фронталок інженери запропонували геніальне рішення: єдиний блок топових сенсорів основної камери обертався за допомогою крокового мотора. Селфі, влоги та стріми нарештізнімалися на головну оптику найвищої якості. Тримаєш девайс нерухомо — і він сам повільно робить панораму, ідеально склеюючи кадр. Жодних чубчиків, дірок чи піддекранних плям на дисплеї, лише чистий бездоганний екран.</description>
+    </item>
     <item>
       <title>Скільки енергії насправді споживає одне запитання до ШІ?</title>
       <link>https://yomaxxxi.github.io/news/skilky-enerhiyi-naspravdi-spozhyvaye-odne-zapytannya-do-shi/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 12:41:03 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Перший реліз від Google і Samsung, створений у співпраці з Gentle Monster та Warby Parker, пропонує аудіофокус та інтеграцію з Gemini замість екранів.</description>
-    </item>
-    <item>
-      <title>Європа переходить на цифрове євро: Рада ЄС та Європарламент досягли історичної згоди</title>
-      <link>https://yomaxxxi.github.io/news/yevropa-perekhodyt-na-tsyfrove-yevro-rada-yes-ta-yevroparlament-d/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yevropa-perekhodyt-na-tsyfrove-yevro-rada-yes-ta-yevroparlament-d/</guid>
-      <pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Рада ЄС та Європарламент досягли політичної домовленості про створення власної державної цифрової валюти, одночасно посиливши захист традиційних готівкових розрахунків.</description>
     </item>
   </channel>
 </rss>
