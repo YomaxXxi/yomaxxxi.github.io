@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:21:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:33:13 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Чіпи Exynos повертаються: чому Samsung знову робить ставку на власні процесори</title>
+      <link>https://yomaxxxi.github.io/news/chipy-exynos-povertayutsya-chomu-samsung-znovu-robyt-stavku-na-vl/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/chipy-exynos-povertayutsya-chomu-samsung-znovu-robyt-stavku-na-vl/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:33:13 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Зростання цін на ринку мобільного «заліза» змушує технологічних гейнтів переглядати свої стратегії закупівель.</description>
+    </item>
     <item>
       <title>&quot;Це не спроба залякати&quot;: Білл Гейтс закликав готуватись до щотижневих кібератак із ШІ</title>
       <link>https://yomaxxxi.github.io/news/tse-ne-sproba-zalyakaty-bill-heyts-zaklykav-hotuvatys-do-shchotyz/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 06:46:15 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Компанія Anthropic випустила важливе оновлення для свого чат-бота Claude, яке дозволяє користувачам ефективно знаходити та адаптувати матеріали, створені колегами.</description>
-    </item>
-    <item>
-      <title>Pixel Camera 11.3: оновлений дизайн слайдерів та нові режими запуску</title>
-      <link>https://yomaxxxi.github.io/news/pixel-camera-113-onovlenyy-dyzayn-slayderiv-ta-novi-rezhymy-zapus/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/pixel-camera-113-onovlenyy-dyzayn-slayderiv-ta-novi-rezhymy-zapus/</guid>
-      <pubDate>Thu, 10 Dec 2026 05:26:32 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Google випускає масове оновлення фірмового застосунку камери для пристроїв Pixel, приносячи функції, які раніше дебютували у серії Pixel 11.</description>
     </item>
   </channel>
 </rss>
