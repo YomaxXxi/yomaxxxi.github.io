@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:49:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:42:13 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Скандал навколо Nvidia: конгресмени закликають Дженсена Хуанга піти у відставку</title>
+      <link>https://yomaxxxi.github.io/news/skandal-navkolo-nvidia-konhresmeny-zaklykayut-dzhensena-khuanha-p/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/skandal-navkolo-nvidia-konhresmeny-zaklykayut-dzhensena-khuanha-p/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:42:13 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Американські законодавці вимагають змін на чолі технологічного гіганта після серії закритих слухань.</description>
+    </item>
     <item>
       <title>Cost-capped MCP та n8n скрепери: новий підхід до економії при зборі даних</title>
       <link>https://yomaxxxi.github.io/news/cost-capped-mcp-ta-n8n-skrepery-novyy-pidkhid-do-ekonomiyi-pry-zb/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 08:06:21 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Nvidia офіційно презентувала довгоочікуване оновлення Reflex 2, яке виводить показники затримки введення на абсолютно новий рівень для всіх сучасних власників відеокарт серії GeForce RTX.</description>
-    </item>
-    <item>
-      <title>Lancet: потужна та універсальна бібліотека utility-функцій для Go</title>
-      <link>https://yomaxxxi.github.io/news/lancet-potuzhna-ta-universalna-biblioteka-utility-funktsiy-dlya-g/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/lancet-potuzhna-ta-universalna-biblioteka-utility-funktsiy-dlya-g/</guid>
-      <pubDate>Thu, 10 Dec 2026 07:34:08 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Екосистема Go довгий час потребувала комплексних та стандартизованих інструментів для повсякденних операцій, подібних до того, що пропонують lodash.js у світі JavaScript або Apache Commons у Java. Розробники часто змушені писати стандартний бойлерплейт для маніпуляцій з колекціями чи рядками самостійно. Новий проєкт вирішує цю проблему, пропонуючи готову та ефективну архітектуру для швидкої розробки без зайвого геморою.</description>
     </item>
   </channel>
 </rss>
