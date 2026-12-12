@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:00:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:02:15 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Прощавай, Nvidia Broadcast: як налаштувати безкоштовні VST-плагіни заради ідеального голосу</title>
+      <link>https://yomaxxxi.github.io/news/proshchavay-nvidia-broadcast-yak-nalashtuvaty-bezkoshtovni-vst-pl/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/proshchavay-nvidia-broadcast-yak-nalashtuvaty-bezkoshtovni-vst-pl/</guid>
+      <pubDate>Sat, 12 Dec 2026 05:02:15 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Багато користувачів скаржаться на роботітизований звук та металевий відтінок через популярні AI-фільтри. Автор оригінальної статті вирішив відмовитися від ресурсомісткого софту на користь кастомного ланцюжка з безкоштовних інструментів.</description>
+    </item>
     <item>
       <title>Google випустила масштабне оновлення для фітнес-трекера Fitbit Air</title>
       <link>https://yomaxxxi.github.io/news/google-vypustyla-masshtabne-onovlennya-dlya-fitnes-trekera-fitbit/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 13:41:18 +0000</pubDate>
       <category>Техніка</category>
       <description>Apple випустила збірку iOS 27.3 RC, яка принесла чимало цікавих нововведень для користувачів iPhone, а також оновлення для суміжних ОС.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Вбудований FM-трансмітер</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vbudovanyy-fm-transmiter/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-vbudovanyy-fm-transmiter/</guid>
-      <pubDate>Wed, 09 Dec 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>У золоту епоху мобільних експериментів Nokia N79 чи Sony Ericsson вміли те, про що сучасні флагмани навіть не мріють. Вони перетворювали ваш трек-лист на повноцінну радіохвилю, яку ловила будь-яка магнітола без дротів.</description>
     </item>
   </channel>
 </rss>

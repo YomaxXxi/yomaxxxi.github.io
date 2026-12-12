@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37213,
+      "slug": "proshchavay-nvidia-broadcast-yak-nalashtuvaty-bezkoshtovni-vst-pl",
+      "title": "Прощавай, Nvidia Broadcast: як налаштувати безкоштовні VST-плагіни заради ідеального голосу",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-12T05:02:15Z",
+      "date_formatted": "12 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/akg-c44-lyra-feature-image.jpg",
+      "image_caption": "Матеріали XDA Developers / Офіційний реліз",
+      "summary": "Багато користувачів скаржаться на роботітизований звук та металевий відтінок через популярні AI-фільтри. Автор оригінальної статті вирішив відмовитися від ресурсомісткого софту на користь кастомного ланцюжка з безкоштовних інструментів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 37223,
       "slug": "google-vypustyla-masshtabne-onovlennya-dlya-fitnes-trekera-fitbit",
       "title": "Google випустила масштабне оновлення для фітнес-трекера Fitbit Air",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Популярний безекранний трекер отримав свіже програмне забезпечення, яке суттєво розширює спортивні можливості та покращує точність вимірювань під час тренувань.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Зустрічі в Zoom та Google Meet забирають стільки часу, що на саму роботу його майже не залишається? Цей інструмент повністю позбавляє вас необхідності вести конспекти вручну, фіксуючи кожне слово та генеруючи чіткі підсумки з подальшими задачами за кілька кліків.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oppo-find-x20-series-rumor/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Oppo готує чергове покоління своїх топових смартфонів і, схоже, готує сюрприз для шанувальників бренду.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 33462,
-      "slug": "motorola-razr-flex-27-zasvityvsya-na-novykh-renderakh-shcho-vidom",
-      "title": "Motorola Razr Flex 27 засвітився на нових рендерах: що відомо про майбутню новинку",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-07T10:24:22Z",
-      "date_formatted": "7 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-leaks-new-images/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "У мережі з'явилися нові офіційні зображення майбутнього складного смартфона від Motorola, які розкривають дизайн та нові колірні рішення пристрою.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
