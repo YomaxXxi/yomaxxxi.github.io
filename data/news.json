@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37223,
+      "slug": "google-vypustyla-masshtabne-onovlennya-dlya-fitnes-trekera-fitbit",
+      "title": "Google випустила масштабне оновлення для фітнес-трекера Fitbit Air",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-12T04:00:46Z",
+      "date_formatted": "12 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/google-fitbit-air-update/-952x498w6/gsmarena_00.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Популярний безекранний трекер отримав свіже програмне забезпечення, яке суттєво розширює спортивні можливості та покращує точність вимірювань під час тренувань.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 37017,
       "slug": "github-perlyna-dnya-cloudflaresecurity-audit-skill-ahent-bezpeky-",
       "title": "GitHub-перлина дня: cloudflare/security-audit-skill — Агент безпеки для кодової бази, який замінює дорогих audit-експертів та перетворює ваш ШІ на сек'юрити-аудитора",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Перевірка безпеки великих проєктів завжди влітає в копієчку — комерційні SaaS-сканери та послуги аудиторів коштують тисячі доларів. Цей інструмент від Cloudflare закриває біль пошуку вразливостей ще на етапі CI.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/cloudflare/security-audit-skill",
       "github_repo": "cloudflare/security-audit-skill"
@@ -59,7 +80,7 @@
       "summary": "Еволюція Apple Wallet давно вийшла за межі звичайного сховища банківських карток. Сьогодні застосунок активно використовується для розблокування авто, керування розумним будинком, відстеження рейсів та посилок.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 33419,
-      "slug": "github-perlyna-dnya-tt-a1iarchify-peretvoryuye-bud-yakyy-kod-plan",
-      "title": "GitHub-перлина дня: tt-a1i/archify — Перетворює будь-який код, план чи ідею на інтерактивні діаграми та архітектурні огляди",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-07T09:20:01Z",
-      "date_formatted": "7 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/tt-a1i/archify",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "У чому суть? Архітектура великих репозиторіїв часто стає чорною скринькою для нових розробників. Archify вирішує цей біль, перетворюючи код чи ідеї на інтерактивні візуалізації, діаграми та відео-огляди за кілька секунд.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/tt-a1i/archify",
-      "github_repo": "tt-a1i/archify"
     }
   ]
 }

@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:50:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:00:46 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google випустила масштабне оновлення для фітнес-трекера Fitbit Air</title>
+      <link>https://yomaxxxi.github.io/news/google-vypustyla-masshtabne-onovlennya-dlya-fitnes-trekera-fitbit/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-vypustyla-masshtabne-onovlennya-dlya-fitnes-trekera-fitbit/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:00:46 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Популярний безекранний трекер отримав свіже програмне забезпечення, яке суттєво розширює спортивні можливості та покращує точність вимірювань під час тренувань.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: cloudflare/security-audit-skill — Агент безпеки для кодової бази, який замінює дорогих audit-експертів та перетворює ваш ШІ на сек&#x27;юрити-аудитора</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-cloudflaresecurity-audit-skill-ahent-bezpeky-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 12:50:28 +0000</pubDate>
       <category>Техніка</category>
       <description>У золоту епоху мобільних експериментів Nokia N79 чи Sony Ericsson вміли те, про що сучасні флагмани навіть не мріють. Вони перетворювали ваш трек-лист на повноцінну радіохвилю, яку ловила будь-яка магнітола без дротів.</description>
-    </item>
-    <item>
-      <title>AirDrop через Quick Share: підтримка вже на понад 60 Android-пристроях</title>
-      <link>https://yomaxxxi.github.io/news/airdrop-cherez-quick-share-pidtrymka-vzhe-na-ponad-60-android-pry/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/airdrop-cherez-quick-share-pidtrymka-vzhe-na-ponad-60-android-pry/</guid>
-      <pubDate>Wed, 09 Dec 2026 12:23:41 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Стіни між екосистемами остаточно руйнуються: обмін файлами з гаджетами Apple тепер доступний на величезній кількості пристроїв на базі Android без сторонніх застосунків.</description>
     </item>
   </channel>
 </rss>
