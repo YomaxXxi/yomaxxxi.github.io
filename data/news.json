@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37747,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-sony-ericsson-xperia-play",
+      "title": "Технології, які ми втратили: Sony Ericsson Xperia Play",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-13T13:27:29Z",
+      "date_formatted": "13 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "У 2011 році Sony Ericsson спробувала неможливе — об'єднати світ мобільних телефонів та легендарну консольну екосистему PlayStation у кишеньковому форматі.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 37743,
       "slug": "chomu-moroz-vbyvaye-vash-iphone-yak-nyzki-temperatury-shkodyat-ak",
       "title": "Чому мороз вбиває ваш iPhone: як низькі температури шкодять акумулятору",
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 34549,
-      "slug": "github-perlyna-dnya-p-e-wheretic-instrument-dlya-modyfikatsiyi-ll",
-      "title": "GitHub-перлина дня: p-e-w/heretic — інструмент для модифікації LLM на льоту без дорогого донавчівання, що повністю знімає цензуру та усуває слап!",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-08T17:21:44Z",
-      "date_formatted": "8 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/p-e-w/heretic",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Корпорації витрачають мільйони доларів на GPU-кластери для донавчівання (Fine-tuning) моделей, щоб позбутися зайвої ввічливості, цензури чи принизливого підлабузництва (sycophancy) у LLM. Heretic дозволяє робити це на звичайному ігровому ПК за один вечір без жодного перенавчання ваг.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/p-e-w/heretic",
-      "github_repo": "p-e-w/heretic"
     }
   ]
 }
