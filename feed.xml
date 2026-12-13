@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:27:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:50:05 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: shiyu-coder/Kronos — перша відкрита базова модель для фінансових ринків та аналізу свічок, що замінює дорогі пропрієтарні квант-платформи!</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-shiyu-coderkronos-persha-vidkryta-bazova-mode/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-shiyu-coderkronos-persha-vidkryta-bazova-mode/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:50:05 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Фінансові ринки славляться високим рівнем шуму та складністю прогнозування. Класичні моделі часових рядів часто падають на реальних даних. Kronos закриває цей біль, пропонуючи повноцінну foundation-модель для K-line (OHLCV) свічок, натреновану на біржах з усього світу. Проєкт стрімко увірвався в тренди та прийнятий на AAAI 2026.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Sony Ericsson Xperia Play</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-sony-ericsson-xperia-play/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 09:38:59 +0000</pubDate>
       <category>Геймінг</category>
       <description>Вийшло масове оновлення відкритому проєкту Peanuts Native версії 0.2.0 (кодова назва Peanut Butter), яке перетворює ігри з консолі Nintendo Switch на нативні застосунки для Android-пристроїв.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: DietrichGebert/ponytail — Агентний скіл, який змушує ШІ мислити як найлінивіший сеньйор: пише втричі менше коду, але покриває все тестами!</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-dietrichgebertponytail-ahentnyy-skil-yakyy-zm/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-dietrichgebertponytail-ahentnyy-skil-yakyy-zm/</guid>
-      <pubDate>Fri, 11 Dec 2026 09:20:01 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Сучасні ШІ-агенти (Claude Code, Cursor тощо) мають погану звичку: пишуть надто багато зайвого коду, тягнуть важкі NPM-пакети заради банальних речей і роздувають проєкти. Ponytail перетворює вашого ШІ-агента на досвідченого лінивого тімліда з хвостиком, який знає кожну бібліотеку в репо і каже одне слово: «Нащо?».</description>
     </item>
   </channel>
 </rss>

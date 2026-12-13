@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37789,
+      "slug": "github-perlyna-dnya-shiyu-coderkronos-persha-vidkryta-bazova-mode",
+      "title": "GitHub-перлина дня: shiyu-coder/Kronos — перша відкрита базова модель для фінансових ринків та аналізу свічок, що замінює дорогі пропрієтарні квант-платформи!",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-13T16:50:05Z",
+      "date_formatted": "13 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/shiyu-coder/Kronos",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Фінансові ринки славляться високим рівнем шуму та складністю прогнозування. Класичні моделі часових рядів часто падають на реальних даних. Kronos закриває цей біль, пропонуючи повноцінну foundation-модель для K-line (OHLCV) свічок, натреновану на біржах з усього світу. Проєкт стрімко увірвався в тренди та прийнятий на AAAI 2026.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/shiyu-coder/Kronos",
+      "github_repo": "shiyu-coder/Kronos"
+    },
+    {
       "id": 37747,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-sony-ericsson-xperia-play",
       "title": "Технології, які ми втратили: Sony Ericsson Xperia Play",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Зимові морози здатні назавжди скоротити термін служби вашого смартфона.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Компанія представила базову модель серії, яка зовні та внутрішньо дуже нагадує старшу версію, проте має кілька ключових відмінностей у дисплеї та ціні.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-live-images-specs-confirmed/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Офіційний анонс базової моделі лінійки відбудеться вже 10 грудня 2026 року.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 34852,
-      "slug": "google-photos-hotuye-avtomatyzatsiyu-zyavytsya-funktsiya-schedule",
-      "title": "Google Photos готує автоматизацію: з'явиться функція Scheduled tasks",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-09T04:29:11Z",
-      "date_formatted": "9 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.androidauthority.com/wp-content/uploads/2023/04/Google-Photos-logo-on-smartphone-Stock-photo.jpg",
-      "image_caption": "Матеріали Android Authority / Офіційний реліз",
-      "summary": "У популярному сервісі від Google розробляється інструмент для автоматичного виконання рутинних завдань за розкладом.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
