@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37675,
+      "slug": "github-perlyna-dnya-keygraphhqshannon-avtonomnyy-ai-pentester-dly",
+      "title": "GitHub-перлина дня: KeygraphHQ/shannon — автономний AI-пентестер для вебдодатків та API, що замінює дорогі послуги аудитів безпеки та корпоративні SaaS-сканери вразливостей!",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-13T09:50:01Z",
+      "date_formatted": "13 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Ручна перевірка безпеки додатків перед релізом — це завжди вузьке місце, а традиційні статичні аналізатори (SAST) генерують тонни хибнопозитивних спрацьовувань. Shannon закриває цей біль, діючи як автономний агент: він аналізує вихідний код, будує вектори атак і проводить реальні експлойти проти запущеного додатка.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/KeygraphHQ/shannon",
+      "github_repo": "KeygraphHQ/shannon"
+    },
+    {
       "id": 37647,
       "slug": "router-sentinel-audyt-openminion-0126-remote-mcp-ta-x402-api",
       "title": "Router Sentinel: аудит OpenMinion 0.1.26, Remote MCP та X402 API",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "В індустрії автономних ШІ-агентів та децентралізованих обчислень безпека зовнішніх ендпоїнтів стає критичним елементом архітектури. Інженери представили спеціалізований мульти-інструмент Router Sentinel, розв'язуючи завдання перевірки інфраструктури Cortensor Hackathon #5. Реліз фокусується на аудиті шлюзів та серверів без ризику несанкціонованих змін у робочих середовищах.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/buibuibui9527/cortensor-router-sentinel",
       "github_repo": "buibuibui9527/cortensor-router-sentinel"
@@ -59,7 +80,7 @@
       "summary": "Якщо ваша улюблена консоль почала гальмувати або видавати неприємні просадки кадрів, це зовсім не означає, що вона зламалася. Часто проблема криється у налаштуваннях.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmagic-12-pro-skyfrost/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Бренд представив третю варіацію забарвлення для свого геймерського флагмана, яка вирізняється стильним блакитним відтінком.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 34320,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-stereodynamiky-boomsound-u-smartfon",
-      "title": "Технології, які ми втратили: Стереодинаміки BoomSound у смартфонах",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-08T12:50:28Z",
-      "date_formatted": "8 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/HTC_One_M8_%2814867991900%29.jpg",
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "Коли у 2013 році вийшов HTC One M7, світ мобільного звуку змінився назавжди. Два симетричні динаміки на лицьовій панелі, спрямовані прямо на користувача, видавали такий потужний і чистий звук, що портативні колонки просто втрачали сенс. Це був справжній аудіофільський прорив у кишеньковому форматі.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
