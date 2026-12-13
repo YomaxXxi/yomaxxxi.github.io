@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 13 Dec 2026 04:28:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:09:02 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Спам у календарі Apple: як розпізнати загрозу та захистити свої пристрої</title>
+      <link>https://yomaxxxi.github.io/news/spam-u-kalendari-apple-yak-rozpiznaty-zahrozu-ta-zakhystyty-svoyi/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/spam-u-kalendari-apple-yak-rozpiznaty-zahrozu-ta-zakhystyty-svoyi/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:09:02 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Шахраї активно використовують календарні запрошення для поширення шкідливого ПЗ та фішингу, а безпекова компанія Sublime зафіксувала десятикратне зростання таких атак у період з липня по серпень 2026 року.</description>
+    </item>
     <item>
       <title>Як прискорити вашу PlayStation 5: прості кроки для максимальної продуктивності</title>
       <link>https://yomaxxxi.github.io/news/yak-pryskoryty-vashu-playstation-5-prosti-kroky-dlya-maksymalnoyi/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 15:50:00 +0000</pubDate>
       <category>Open Source</category>
       <description>Розробники, аналітики та трейдери часто потребують єдиного джерела сирих даних про світові конфлікти, логістичні колапси, ринки й безпеку. Замість того, щоб купувати закриті платні корпоративні платформи чи збирати кастомні пайплайни, World Monitor об&#x27;єднує все це в одному інтерфейсі.</description>
-    </item>
-    <item>
-      <title>Xiaomi Watch 6: новий годинник на Wear OS із батареєю на 1,200 мА·год</title>
-      <link>https://yomaxxxi.github.io/news/xiaomi-watch-6-novyy-hodynnyk-na-wear-os-iz-batareyeyu-na-1200-ma/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xiaomi-watch-6-novyy-hodynnyk-na-wear-os-iz-batareyeyu-na-1200-ma/</guid>
-      <pubDate>Thu, 10 Dec 2026 15:13:37 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Xiaomi офіційно представила свій наступний розумний годинник на базі Wear OS, який отримав неймовірно ємну батарею та легкий титановий корпус.</description>
     </item>
   </channel>
 </rss>
