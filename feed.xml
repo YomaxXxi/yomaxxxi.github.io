@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:28:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Як прискорити вашу PlayStation 5: прості кроки для максимальної продуктивності</title>
+      <link>https://yomaxxxi.github.io/news/yak-pryskoryty-vashu-playstation-5-prosti-kroky-dlya-maksymalnoyi/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-pryskoryty-vashu-playstation-5-prosti-kroky-dlya-maksymalnoyi/</guid>
+      <pubDate>Sun, 13 Dec 2026 04:28:01 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Якщо ваша улюблена консоль почала гальмувати або видавати неприємні просадки кадрів, це зовсім не означає, що вона зламалася. Часто проблема криється у налаштуваннях.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: BaaRai/ARTEX — автономна система пентесту на базі AI звітністю та мультиагентною архітектурою</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-baaraiartex-avtonomna-systema-pentestu-na-baz/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 10 Dec 2026 15:13:37 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Xiaomi офіційно представила свій наступний розумний годинник на базі Wear OS, який отримав неймовірно ємну батарею та легкий титановий корпус.</description>
-    </item>
-    <item>
-      <title>Як заблокувати рекламу на смартфоні без сторонніх додатків</title>
-      <link>https://yomaxxxi.github.io/news/yak-zablokuvaty-reklamu-na-smartfoni-bez-storonnikh-dodatkiv/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-zablokuvaty-reklamu-na-smartfoni-bez-storonnikh-dodatkiv/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:23:00 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Блокуйте дратівливі банери, спливаючі вікна та трекери в мобільному браузері за кілька хвилин без завантаження сумнівних аппів із маркетів чи оформлення платних підписок. Спосіб працює як для Safari на iOS, так і для Chrome чи інших браузерів на Android через налаштування вбудованого приватного DNS.</description>
     </item>
   </channel>
 </rss>
