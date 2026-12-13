@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37788,
+      "slug": "tesla-cybercab-proty-kota-pasazhyr-stav-zaruchnykom-pid-chas-zapu",
+      "title": "Tesla Cybercab проти кота: пасажир став заручником під час запуску в Маямі",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-13T16:52:51Z",
+      "date_formatted": "13 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://cdn.mos.cms.futurecdn.net/TPCEbrppPQ8xUSEKy9Y9g5-1920-80.jpg",
+      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
+      "summary": "Запуск сервісу безпілотних таксі Tesla Cybercab у Маямі 10 грудня 2026 року ознаменувався курйозним інцидентом. Пасажир роботаксі застряг посеред дороги через звичайного кота.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 37789,
       "slug": "github-perlyna-dnya-shiyu-coderkronos-persha-vidkryta-bazova-mode",
       "title": "GitHub-перлина дня: shiyu-coder/Kronos — перша відкрита базова модель для фінансових ринків та аналізу свічок, що замінює дорогі пропрієтарні квант-платформи!",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Фінансові ринки славляться високим рівнем шуму та складністю прогнозування. Класичні моделі часових рядів часто падають на реальних даних. Kronos закриває цей біль, пропонуючи повноцінну foundation-модель для K-line (OHLCV) свічок, натреновану на біржах з усього світу. Проєкт стрімко увірвався в тренди та прийнятий на AAAI 2026.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/shiyu-coder/Kronos",
       "github_repo": "shiyu-coder/Kronos"
@@ -80,7 +101,7 @@
       "summary": "Майже нічого у користуванні сучасним смартфоном від Apple не працює так, як це було на початку шляху.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/SkyportalAi/skyportalai",
       "github_repo": "SkyportalAi/skyportalai"
-    },
-    {
-      "id": 34864,
-      "slug": "xiaomi-18-rozkryto-yemnist-akumulyatora-chyp-ta-kharakterystyky-d",
-      "title": "Xiaomi 18: розкрито ємність акумулятора, чип та характеристики дисплея",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-09T06:18:08Z",
-      "date_formatted": "9 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-live-images-specs-confirmed/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Офіційний анонс базової моделі лінійки відбудеться вже 10 грудня 2026 року.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
