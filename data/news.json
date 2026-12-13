@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37678,
+      "slug": "xiaomi-18-proty-xiaomi-18-pro-shcho-obraty-z-novynok",
+      "title": "Xiaomi 18 проти Xiaomi 18 Pro: що обрати з новинок?",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-13T10:22:31Z",
+      "date_formatted": "13 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Компанія представила базову модель серії, яка зовні та внутрішньо дуже нагадує старшу версію, проте має кілька ключових відмінностей у дисплеї та ціні.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 37675,
       "slug": "github-perlyna-dnya-keygraphhqshannon-avtonomnyy-ai-pentester-dly",
       "title": "GitHub-перлина дня: KeygraphHQ/shannon — автономний AI-пентестер для вебдодатків та API, що замінює дорогі послуги аудитів безпеки та корпоративні SaaS-сканери вразливостей!",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Ручна перевірка безпеки додатків перед релізом — це завжди вузьке місце, а традиційні статичні аналізатори (SAST) генерують тонни хибнопозитивних спрацьовувань. Shannon закриває цей біль, діючи як автономний агент: він аналізує вихідний код, будує вектори атак і проводить реальні експлойти проти запущеного додатка.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/KeygraphHQ/shannon",
       "github_repo": "KeygraphHQ/shannon"
@@ -59,7 +80,7 @@
       "summary": "Шахраї активно використовують календарні запрошення для поширення шкідливого ПЗ та фішингу, а безпекова компанія Sublime зафіксувала десятикратне зростання таких атак у період з липня по серпень 2026 року.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": null,
       "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
       "summary": "Лонгріди корисні, але часу на них часто немає. Цей гайд допоможе налаштувати перетворення будь-якого тексту на природне аудіо на смартфонах Android та iPhone за 5 хвилин.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 34369,
-      "slug": "redmagic-12-pro-otrymav-novyy-kolir-korpusu-skyfrost",
-      "title": "RedMagic 12 Pro отримав новий колір корпусу Skyfrost",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-08T13:41:16Z",
-      "date_formatted": "8 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmagic-12-pro-skyfrost/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Бренд представив третю варіацію забарвлення для свого геймерського флагмана, яка вирізняється стильним блакитним відтінком.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

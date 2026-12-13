@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:22:31 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Xiaomi 18 проти Xiaomi 18 Pro: що обрати з новинок?</title>
+      <link>https://yomaxxxi.github.io/news/xiaomi-18-proty-xiaomi-18-pro-shcho-obraty-z-novynok/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xiaomi-18-proty-xiaomi-18-pro-shcho-obraty-z-novynok/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:22:31 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія представила базову модель серії, яка зовні та внутрішньо дуже нагадує старшу версію, проте має кілька ключових відмінностей у дисплеї та ціні.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: KeygraphHQ/shannon — автономний AI-пентестер для вебдодатків та API, що замінює дорогі послуги аудитів безпеки та корпоративні SaaS-сканери вразливостей!</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-keygraphhqshannon-avtonomnyy-ai-pentester-dly/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 07:19:38 +0000</pubDate>
       <category>Техніка</category>
       <description>Студія Hazelight офіційно представила пряме продовження культової кооперативної пригоди It Takes Two.</description>
-    </item>
-    <item>
-      <title>Базова пам&#x27;ять Galaxy S27: інсайдер спростував повернення версії на 128 ГБ</title>
-      <link>https://yomaxxxi.github.io/news/bazova-pamyat-galaxy-s27-insayder-sprostuvav-povernennya-versiyi-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/bazova-pamyat-galaxy-s27-insayder-sprostuvav-povernennya-versiyi-/</guid>
-      <pubDate>Fri, 11 Dec 2026 06:07:42 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Нові витоки про майбутню лінійку смартфонів Samsung продовжують з&#x27;являтися в мережі перед офіційним анонсом.</description>
     </item>
   </channel>
 </rss>
