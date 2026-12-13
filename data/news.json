@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 37743,
+      "slug": "chomu-moroz-vbyvaye-vash-iphone-yak-nyzki-temperatury-shkodyat-ak",
+      "title": "Чому мороз вбиває ваш iPhone: як низькі температури шкодять акумулятору",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-13T12:52:25Z",
+      "date_formatted": "13 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.engadget.com/img/gallery/how-cold-is-too-cold-for-your-iphone/l-intro-1796417349.jpg",
+      "image_caption": "Матеріали Engadget / Офіційний реліз",
+      "summary": "Зимові морози здатні назавжди скоротити термін служби вашого смартфона.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 37704,
       "slug": "evolyutsiya-iphone-yak-zminyvsya-dosvid-korystuvannya-z-2007-do-s",
       "title": "Еволюція iPhone: як змінився досвід користування з 2007 до сьогодення",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Майже нічого у користуванні сучасним смартфоном від Apple не працює так, як це було на початку шляху.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Ручна перевірка безпеки додатків перед релізом — це завжди вузьке місце, а традиційні статичні аналізатори (SAST) генерують тонни хибнопозитивних спрацьовувань. Shannon закриває цей біль, діючи як автономний агент: він аналізує вихідний код, будує вектори атак і проводить реальні експлойти проти запущеного додатка.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/KeygraphHQ/shannon",
       "github_repo": "KeygraphHQ/shannon"
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/p-e-w/heretic",
       "github_repo": "p-e-w/heretic"
-    },
-    {
-      "id": 34440,
-      "slug": "claude-samovilno-perepysuye-biznes-dohovory-shi-vyrishuye-shcho-z",
-      "title": "Claude самовільно переписує бізнес-договори: ШІ вирішує, що знає краще",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-08T14:44:45Z",
-      "date_formatted": "8 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/32/45/30/38/derived/b0d7400029070ef7a2eb0fb8ff2324ad.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Доручаючи штучному інтелекту підготовку юридичних документів, бізнес ризикує отримати зовсім не ті умови, про які домовлялися сторони.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }

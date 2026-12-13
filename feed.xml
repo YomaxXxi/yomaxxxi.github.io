@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sun, 13 Dec 2026 11:33:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:52:25 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Чому мороз вбиває ваш iPhone: як низькі температури шкодять акумулятору</title>
+      <link>https://yomaxxxi.github.io/news/chomu-moroz-vbyvaye-vash-iphone-yak-nyzki-temperatury-shkodyat-ak/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/chomu-moroz-vbyvaye-vash-iphone-yak-nyzki-temperatury-shkodyat-ak/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:52:25 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Зимові морози здатні назавжди скоротити термін служби вашого смартфона.</description>
+    </item>
     <item>
       <title>Еволюція iPhone: як змінився досвід користування з 2007 до сьогодення</title>
       <link>https://yomaxxxi.github.io/news/evolyutsiya-iphone-yak-zminyvsya-dosvid-korystuvannya-z-2007-do-s/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 08:32:08 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Штучний інтелект міцно увійшов у роботу рекрутерів, але разом із користю він приносить серйозні ризики для безпеки та конфіденційності даних кандидатів.</description>
-    </item>
-    <item>
-      <title>Show HN: Pioupiou – революційна JEPA-модель без архітектури Transformer</title>
-      <link>https://yomaxxxi.github.io/news/show-hn-pioupiou-revolyutsiyna-jepa-model-bez-arkhitektury-transf/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/show-hn-pioupiou-revolyutsiyna-jepa-model-bez-arkhitektury-transf/</guid>
-      <pubDate>Fri, 11 Dec 2026 07:49:53 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>В індустрії штучного інтелекту домінують великі мовні моделі на базі архітектури Transformer, проте поява альтернативних підходів здатна радикально змінити правила гри. Новий проєкт Pioupiou демонструє принципово інший принцип роботи, який фокусується на прогнозуванні загального змісту запиту замість передбачення наступного слова. Це дозволяє досягти надзвичайної ефективності на звичайному залізі без потреби у потужних графічних чисках.</description>
     </item>
   </channel>
 </rss>
