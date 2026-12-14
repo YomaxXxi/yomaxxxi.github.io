@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38172,
+      "slug": "nvidia-ocholyla-reytynh-naybazhanishykh-robotodavtsiv-sered-ukray",
+      "title": "NVIDIA очолила рейтинг найбажаніших роботодавців серед українських айтівців",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-14T11:20:16Z",
+      "date_formatted": "14 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/34/27/45/88/derived/a7cb3e5864db49598880405cd86f0b33.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Сьогодні українське IT-спільнота отримало результати свіжого дослідження брендів tech-роботодавців від DOU та Employer Branding Community. Головною сенсацією стало те, що американський гігант NVIDIA вирвався на перше місце, обійшовши локальних улюбленців ринку.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38115,
       "slug": "google-vypuskaye-apksim-zapusk-dodatkiv-android-na-mac-bez-emulya",
       "title": "Google випускає apksim: запуск додатків Android на Mac без емулятора",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Компанія Google розробляє експериментальний інструмент apksim, який дозволяє запускати додатки Android 17 напряму в окремих вікнах на Apple Silicon Mac та Linux без важких віртуальних машин.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Користувачі консолей Microsoft зіткнулися з масовими блокуваннями через ігрові ачівки у грі Grand Theft Auto VI, але компанія вже вирішила проблему та знімає обмеження.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Nokia_N900%2C_type_RX-51-7969.jpg",
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "У золоту епоху мобільних експериментів Nokia N79 чи Sony Ericsson вміли те, про що сучасні флагмани навіть не мріють. Вони перетворювали ваш трек-лист на повноцінну радіохвилю, яку ловила будь-яка магнітола без дротів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 35135,
-      "slug": "airdrop-cherez-quick-share-pidtrymka-vzhe-na-ponad-60-android-pry",
-      "title": "AirDrop через Quick Share: підтримка вже на понад 60 Android-пристроях",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-09T12:23:41Z",
-      "date_formatted": "9 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/5/3/337568/53edc57f4f384b012e239c161fa57e6d.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Стіни між екосистемами остаточно руйнуються: обмін файлами з гаджетами Apple тепер доступний на величезній кількості пристроїв на базі Android без сторонніх застосунків.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
