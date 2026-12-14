@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:51:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:42:18 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Куди інвестувати бізнесу, коли штучний інтелект еволюціонує щомісяця?</title>
+      <link>https://yomaxxxi.github.io/news/kudy-investuvaty-biznesu-koly-shtuchnyy-intelekt-evolyutsionuye-s/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/kudy-investuvaty-biznesu-koly-shtuchnyy-intelekt-evolyutsionuye-s/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:42:18 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>З появою нових базових моделей і постійним зростанням їхньої складності компанії стикаються з питаннями ефективного вибору архітектур та адаптації інструментів під власні робочі процеси.</description>
+    </item>
     <item>
       <title>Мікро-ШІ дня: Zigzag — нативний Mac-браузер для тих, хто йде з Arc</title>
       <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-zigzag-natyvnyy-mac-brauzer-dlya-tykh-khto-yde-z-a/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 09:20:01 +0000</pubDate>
       <category>Open Source</category>
       <description>Більшість сучасних AI-агентів просто пам&#x27;ятають історію чату, забуваючи головне — вчитися на досвіді. Традиційні підходи на кшталт RAG та графів знань часто дають збій на довгих дистанціях. Hindsight вирішує цю проблему кардинально, створюючи агентам справжню довгострокову пам&#x27;ять із накопиченням знань.</description>
-    </item>
-    <item>
-      <title>Скандал навколо Nvidia: конгресмени закликають Дженсена Хуанга піти у відставку</title>
-      <link>https://yomaxxxi.github.io/news/skandal-navkolo-nvidia-konhresmeny-zaklykayut-dzhensena-khuanha-p/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/skandal-navkolo-nvidia-konhresmeny-zaklykayut-dzhensena-khuanha-p/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:42:13 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Американські законодавці вимагають змін на чолі технологічного гіганта після серії закритих слухань.</description>
     </item>
   </channel>
 </rss>

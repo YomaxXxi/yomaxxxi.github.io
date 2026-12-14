@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38426,
+      "slug": "kudy-investuvaty-biznesu-koly-shtuchnyy-intelekt-evolyutsionuye-s",
+      "title": "Куди інвестувати бізнесу, коли штучний інтелект еволюціонує щомісяця?",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-14T15:42:18Z",
+      "date_formatted": "14 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/03/nvidia-kv-2026-ari.jpg",
+      "image_caption": "Матеріали Nvidia Newsroom / Офіційний реліз",
+      "summary": "З появою нових базових моделей і постійним зростанням їхньої складності компанії стикаються з питаннями ефективного вибору архітектур та адаптації інструментів під власні робочі процеси.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38370,
       "slug": "mikro-shi-dnya-zigzag-natyvnyy-mac-brauzer-dlya-tykh-khto-yde-z-a",
       "title": "Мікро-ШІ дня: Zigzag — нативний Mac-браузер для тих, хто йде з Arc",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
       "summary": "Користувачі Arc Browser масово шукають легкі та швидкі альтернативи через складність і важкість останніх оновлень. Цей нативний браузер для macOS створений спеціально для того, щоб надати мінімалістичний інтерфейс та максимальну швидкість без зайвого навантаження на систему.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/ZigaoWang/zigzag",
       "github_repo": "ZigaoWang/zigzag"
@@ -80,7 +101,7 @@
       "summary": "Інсайдерські звіти розкривають агресивні плани компанії на наступний рік, які принесуть суттєві зміни у лінійку професійних ноутбуків.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 35674,
-      "slug": "lancet-potuzhna-ta-universalna-biblioteka-utility-funktsiy-dlya-g",
-      "title": "Lancet: потужна та універсальна бібліотека utility-функцій для Go",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-10T07:34:08Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/20ed513d446a90b542d7cac4187ff871100092888756fd2c2a68bae351ed264c/duke-git/lancet",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Екосистема Go довгий час потребувала комплексних та стандартизованих інструментів для повсякденних операцій, подібних до того, що пропонують lodash.js у світі JavaScript або Apache Commons у Java. Розробники часто змушені писати стандартний бойлерплейт для маніпуляцій з колекціями чи рядками самостійно. Новий проєкт вирішує цю проблему, пропонуючи готову та ефективну архітектуру для швидкої розробки без зайвого геморою.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/duke-git/lancet",
-      "github_repo": "duke-git/lancet"
     }
   ]
 }
