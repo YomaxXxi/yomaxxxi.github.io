@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:20:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:08:10 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google випускає apksim: запуск додатків Android на Mac без емулятора</title>
+      <link>https://yomaxxxi.github.io/news/google-vypuskaye-apksim-zapusk-dodatkiv-android-na-mac-bez-emulya/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-vypuskaye-apksim-zapusk-dodatkiv-android-na-mac-bez-emulya/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:08:10 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Google розробляє експериментальний інструмент apksim, який дозволяє запускати додатки Android 17 напряму в окремих вікнах на Apple Silicon Mac та Linux без важких віртуальних машин.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: Genymobile/scrcpy — потужний інструмент для керування Android-пристроями з ПК, який замінює закриті платні аналоги</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-genymobilescrcpy-potuzhnyy-instrument-dlya-ke/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 04:00:46 +0000</pubDate>
       <category>Техніка</category>
       <description>Популярний безекранний трекер отримав свіже програмне забезпечення, яке суттєво розширює спортивні можливості та покращує точність вимірювань під час тренувань.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: cloudflare/security-audit-skill — Агент безпеки для кодової бази, який замінює дорогих audit-експертів та перетворює ваш ШІ на сек&#x27;юрити-аудитора</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-cloudflaresecurity-audit-skill-ahent-bezpeky-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-cloudflaresecurity-audit-skill-ahent-bezpeky-/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:50:49 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Перевірка безпеки великих проєктів завжди влітає в копієчку — комерційні SaaS-сканери та послуги аудиторів коштують тисячі доларів. Цей інструмент від Cloudflare закриває біль пошуку вразливостей ще на етапі CI.</description>
     </item>
   </channel>
 </rss>

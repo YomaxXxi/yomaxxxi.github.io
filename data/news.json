@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38115,
+      "slug": "google-vypuskaye-apksim-zapusk-dodatkiv-android-na-mac-bez-emulya",
+      "title": "Google випускає apksim: запуск додатків Android на Mac без емулятора",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-14T10:08:10Z",
+      "date_formatted": "14 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2025/10/waydroid-apps-running-on-pc-scaled.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Компанія Google розробляє експериментальний інструмент apksim, який дозволяє запускати додатки Android 17 напряму в окремих вікнах на Apple Silicon Mac та Linux без важких віртуальних машин.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38082,
       "slug": "github-perlyna-dnya-genymobilescrcpy-potuzhnyy-instrument-dlya-ke",
       "title": "GitHub-перлина дня: Genymobile/scrcpy — потужний інструмент для керування Android-пристроями з ПК, який замінює закриті платні аналоги",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Розробники та тестувальники часто стикаються з болем відсутності швидкого та безшовного дублювання екрана смартфона на ПК. Комерційні утиліти просять підписку або впроваджують рекламу. Scrcpy вирішує це на сто відсотків, забезпечуючи нативне виведення екрана та керування через мишу і клавіатуру без жодних додатків на телефоні.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/Genymobile/scrcpy",
       "github_repo": "Genymobile/scrcpy"
@@ -59,7 +80,7 @@
       "summary": "Українські цифрові платформи готуються до масштабних змін у роботі з продавцями завдяки інтеграції державних сервісів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/5/3/337568/53edc57f4f384b012e239c161fa57e6d.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Стіни між екосистемами остаточно руйнуються: обмін файлами з гаджетами Apple тепер доступний на величезній кількості пристроїв на базі Android без сторонніх застосунків.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 35037,
-      "slug": "kosmos-u-vashiy-harnituri-stvoryuyemo-osobysti-seredovyshcha-appl",
-      "title": "Космос у вашій гарнітурі: створюємо особисті середовища Apple Vision Pro з фотографій NASA",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-09T11:16:57Z",
-      "date_formatted": "9 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/NASA-Roman-Vision-Pro-personal-Environment-Carina.png",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Власники гарнітури Apple Vision Pro тепер можуть використовувати приголомшливі знімки космічного телескопа NASA імені Roman для створення власних іммерсивних середовищ у visionOS 27.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
