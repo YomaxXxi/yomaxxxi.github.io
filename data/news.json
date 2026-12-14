@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38252,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-podviyni-batareyi-power-bridge",
+      "title": "Технології, які ми втратили: Подвійні батареї Power Bridge",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-14T12:50:28Z",
+      "date_formatted": "14 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Ця інженерна фіча у легендарних бізнес-ноутбукахThinkPad дарувала справжню свободу без розетки. Система поєднувала вбудований та другий знімний акумулятор, що забезпечувало до 20 годин автономності.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38203,
       "slug": "apple-hotuye-try-novi-macbook-pro-na-2027-rik-shcho-vidomo-pro-ma",
       "title": "Apple готує три нові MacBook Pro на 2027 рік: що відомо про майбутній реліз",
@@ -1233,27 +1254,6 @@
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Pixel-Camera-11.3-icon.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
       "summary": "Google випускає масове оновлення фірмового застосунку камери для пристроїв Pixel, приносячи функції, які раніше дебютували у серії Pixel 11.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 35210,
-      "slug": "ios-273-rc-holovni-onovlennya-tyzhnya",
-      "title": "iOS 27.3 RC: головні оновлення тижня",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-09T13:41:18Z",
-      "date_formatted": "9 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ios-27-3-iphone-fi.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Apple випустила збірку iOS 27.3 RC, яка принесла чимало цікавих нововведень для користувачів iPhone, а також оновлення для суміжних ОС.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
