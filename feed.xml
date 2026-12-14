@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:41:11 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Безплатний проїзд у Києві: реальність зіткнулася з бюрократією</title>
+      <link>https://yomaxxxi.github.io/news/bezplatnyy-proyizd-u-kyyevi-realnist-zitknulasya-z-byurokratiyeyu/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/bezplatnyy-proyizd-u-kyyevi-realnist-zitknulasya-z-byurokratiyeyu/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:41:11 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Обіцяна ініціатива з 15 грудня зіткнулася з фінансовими та організаційними перешкодами в КМДА.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Подвійні батареї Power Bridge</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-podviyni-batareyi-power-bridge/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 07:49:22 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Сучасні розробники та фахівці з автоматизації постійно стикаються з проблемою непередбачуваних витрат під час вебскрейпінгу. Особливо болючим це стає при роботі з великими масивами даних, коли бюджети зливаються на порожні, блоковані чи нульові результати. Новий проєкт на ринку пропонує принципово іншу модель монетизації та архітектури, яка повністю усуває цей фінансовий ризик.</description>
-    </item>
-    <item>
-      <title>Чіпи Exynos повертаються: чому Samsung знову робить ставку на власні процесори</title>
-      <link>https://yomaxxxi.github.io/news/chipy-exynos-povertayutsya-chomu-samsung-znovu-robyt-stavku-na-vl/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/chipy-exynos-povertayutsya-chomu-samsung-znovu-robyt-stavku-na-vl/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:33:13 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Зростання цін на ринку мобільного «заліза» змушує технологічних гейнтів переглядати свої стратегії закупівель.</description>
     </item>
   </channel>
 </rss>

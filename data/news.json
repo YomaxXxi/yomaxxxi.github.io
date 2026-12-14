@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38277,
+      "slug": "bezplatnyy-proyizd-u-kyyevi-realnist-zitknulasya-z-byurokratiyeyu",
+      "title": "Безплатний проїзд у Києві: реальність зіткнулася з бюрократією",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-14T13:41:11Z",
+      "date_formatted": "14 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://cdn4.telesco.pe/file/agQpLb-UFkSbegmP7HxRLj3aFhFxW0kwHRY5y4sp9Hu94R_3oO1BO_spfifO5iphqO7ZC_Kk_-X5MFelE6enj64BwpqgCFz_0RhJf0B2dmHmzRJGBrfMDu--ypruicndcia4on1qpiIiz0PH7nKz_9b3w_E7IGDzrsYL9RhM3EJbrCdtAisG5-iTKSVv9S6prKlv5jZBtMNrlycnETL0LCotig7Ey8Jd1Sxv-XPkVMkuV2yZp_1O5c4Bq6rBfeuK52-MkWfflORCBN_Jor2d9tDTsp7i_v1RgDNgEY-4R_yKd7EoOvGockuv4yOONJ6qgp92vrPe_WJ7l_G51S-FQQ.jpg",
+      "image_caption": "Матеріали ITC.ua (TG) (Telegram) / Офіційний реліз",
+      "summary": "Обіцяна ініціатива з 15 грудня зіткнулася з фінансовими та організаційними перешкодами в КМДА.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38252,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-podviyni-batareyi-power-bridge",
       "title": "Технології, які ми втратили: Подвійні батареї Power Bridge",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Інсайдерські звіти розкривають агресивні плани компанії на наступний рік, які принесуть суттєві зміни у лінійку професійних ноутбуків.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Компанія Google розробляє експериментальний інструмент apksim, який дозволяє запускати додатки Android 17 напряму в окремих вікнах на Apple Silicon Mac та Linux без важких віртуальних машин.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/15/39/69/10/derived/90a27d27bbec2b2fe27b128068255634.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Компанія Anthropic випустила важливе оновлення для свого чат-бота Claude, яке дозволяє користувачам ефективно знаходити та адаптувати матеріали, створені колегами.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 35602,
-      "slug": "pixel-camera-113-onovlenyy-dyzayn-slayderiv-ta-novi-rezhymy-zapus",
-      "title": "Pixel Camera 11.3: оновлений дизайн слайдерів та нові режими запуску",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-10T05:26:32Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Pixel-Camera-11.3-icon.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
-      "summary": "Google випускає масове оновлення фірмового застосунку камери для пристроїв Pixel, приносячи функції, які раніше дебютували у серії Pixel 11.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
