@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:42:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:50:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: heygen-com/hyperframes — потужний open-source AI-редактор відео, що перетворює HTML, CSS та JavaScript на детерміновані MP4-файли та замінює закриті SaaS-платформи для генерації контенту.</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-heygen-comhyperframes-potuzhnyy-open-source-a/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-heygen-comhyperframes-potuzhnyy-open-source-a/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:50:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Розробники та AI-агенти часто стикаються з проблемою програмованого створення та редагування відео. Замість дорогих хмарних сервісів та закритих API від HeyGen чи подібних платформ, тепер є повністю вільний self-hosted фреймворк. Він дозволяє писати відео за допомогою HTML/JS або генерувати їх через Claude Code, Cursor та AI-агентів.</description>
+    </item>
     <item>
       <title>Куди інвестувати бізнесу, коли штучний інтелект еволюціонує щомісяця?</title>
       <link>https://yomaxxxi.github.io/news/kudy-investuvaty-biznesu-koly-shtuchnyy-intelekt-evolyutsionuye-s/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 09:59:05 +0000</pubDate>
       <category>Техніка</category>
       <description>Головні події індустрії дивують несподіваними кроками: від запусків віртуальних середовищ до нових правил екосистеми Apple та свіжих релізів мобільних операційних систем.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: hindsightai/hindsight — Революційна система пам&#x27;яті для AI-агентів, що замінює традиційний RAG та будує довгостроковий контекст</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-hindsightaihindsight-revolyutsiyna-systema-pa/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-hindsightaihindsight-revolyutsiyna-systema-pa/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:20:01 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Більшість сучасних AI-агентів просто пам&#x27;ятають історію чату, забуваючи головне — вчитися на досвіді. Традиційні підходи на кшталт RAG та графів знань часто дають збій на довгих дистанціях. Hindsight вирішує цю проблему кардинально, створюючи агентам справжню довгострокову пам&#x27;ять із накопиченням знань.</description>
     </item>
   </channel>
 </rss>
