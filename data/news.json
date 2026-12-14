@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38025,
+      "slug": "marketpleysy-intehruyut-perevirku-prodavtsiv-cherez-diyu-shcho-va",
+      "title": "Маркетплейси інтегрують перевірку продавців через «Дію»: що важливо знати",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-14T07:57:31Z",
+      "date_formatted": "14 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/94/47/68/27/derived/2b522cca1dc8af6f638049acd3e7edcc.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Українські цифрові платформи готуються до масштабних змін у роботі з продавцями завдяки інтеграції державних сервісів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38026,
       "slug": "forward-tree-rozshyrennya-shcho-ryatuye-istoriyu-vkladok",
       "title": "Forward Tree — розширення, що рятує історію вкладок",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Класична кнопка «Вперед» у браузерах часто стає марною, коли ви робите кілька кроків назад і відкриваєте нові посилання. Стандартний алгоритм стирає альтернативні гілки пошуку, змушуючи втрачати важливі результати. Новий проєкт Forward Tree вирішує цю проблему раз і назавжди, фіксуючи кожну відкриту сторінку у вигляді зручного дерева переходів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Запуск сервісу безпілотних таксі Tesla Cybercab у Маямі 10 грудня 2026 року ознаменувався курйозним інцидентом. Пасажир роботаксі застряг посеред дороги через звичайного кота.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/elastic/elasticsearch",
       "github_repo": "elastic/elasticsearch"
-    },
-    {
-      "id": 34958,
-      "slug": "google-rozcharuvala-vlasnykiv-novykh-trekeriv-fitbit-edge-ta-air-",
-      "title": "Google розчарувала власників нових трекерів: Fitbit Edge та Air не отримали базової функції",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-09T08:51:47Z",
-      "date_formatted": "9 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/fitbit-edge-hands-on-2-scaled.jpg",
-      "image_caption": "Матеріали Android Authority / Офіційний реліз",
-      "summary": "Користувачі нових фітнес-трекерів від компанії Google зіткнулися з несподіваним обмеженням: моделі Fitbit Edge та Fitbit Air не підтримують нагадування про щогодинну рухову активність.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
