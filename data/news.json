@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38370,
+      "slug": "mikro-shi-dnya-zigzag-natyvnyy-mac-brauzer-dlya-tykh-khto-yde-z-a",
+      "title": "Мікро-ШІ дня: Zigzag — нативний Mac-браузер для тих, хто йде з Arc",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-14T14:51:32Z",
+      "date_formatted": "14 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://repository-images.githubusercontent.com/1433164653/5ae486cd-f2b6-49e2-a788-7f730a3a9823",
+      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
+      "summary": "Користувачі Arc Browser масово шукають легкі та швидкі альтернативи через складність і важкість останніх оновлень. Цей нативний браузер для macOS створений спеціально для того, щоб надати мінімалістичний інтерфейс та максимальну швидкість без зайвого навантаження на систему.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/ZigaoWang/zigzag",
+      "github_repo": "ZigaoWang/zigzag"
+    },
+    {
       "id": 38277,
       "slug": "bezplatnyy-proyizd-u-kyyevi-realnist-zitknulasya-z-byurokratiyeyu",
       "title": "Безплатний проїзд у Києві: реальність зіткнулася з бюрократією",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали ITC.ua (TG) (Telegram) / Офіційний реліз",
       "summary": "Обіцяна ініціатива з 15 грудня зіткнулася з фінансовими та організаційними перешкодами в КМДА.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Сьогодні українське IT-спільнота отримало результати свіжого дослідження брендів tech-роботодавців від DOU та Employer Branding Community. Головною сенсацією стало те, що американський гігант NVIDIA вирвався на перше місце, обійшовши локальних улюбленців ринку.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/duke-git/lancet",
       "github_repo": "duke-git/lancet"
-    },
-    {
-      "id": 35652,
-      "slug": "anthropic-zapuskaye-storinku-explore-u-claude-dlya-poshuku-korpor",
-      "title": "Anthropic запускає сторінку Explore у Claude для пошуку корпоративних артефактів",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-10T06:46:15Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/15/39/69/10/derived/90a27d27bbec2b2fe27b128068255634.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Компанія Anthropic випустила важливе оновлення для свого чат-бота Claude, яке дозволяє користувачам ефективно знаходити та адаптувати матеріали, створені колегами.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
