@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:03:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:20:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: Genymobile/scrcpy — потужний інструмент для керування Android-пристроями з ПК, який замінює закриті платні аналоги</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-genymobilescrcpy-potuzhnyy-instrument-dlya-ke/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-genymobilescrcpy-potuzhnyy-instrument-dlya-ke/</guid>
+      <pubDate>Mon, 14 Dec 2026 09:20:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Розробники та тестувальники часто стикаються з болем відсутності швидкого та безшовного дублювання екрана смартфона на ПК. Комерційні утиліти просять підписку або впроваджують рекламу. Scrcpy вирішує це на сто відсотків, забезпечуючи нативне виведення екрана та керування через мишу і клавіатуру без жодних додатків на телефоні.</description>
+    </item>
     <item>
       <title>Xbox скасовує бани за досягнення у GTA 6: помилку автоматичної модерації виправлено</title>
       <link>https://yomaxxxi.github.io/news/xbox-skasovuye-bany-za-dosyahnennya-u-gta-6-pomylku-avtomatychnoy/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 15:50:49 +0000</pubDate>
       <category>Open Source</category>
       <description>Перевірка безпеки великих проєктів завжди влітає в копієчку — комерційні SaaS-сканери та послуги аудиторів коштують тисячі доларів. Цей інструмент від Cloudflare закриває біль пошуку вразливостей ще на етапі CI.</description>
-    </item>
-    <item>
-      <title>Мікро-ШІ дня: Otter.ai — автоматичний запис та конспектування зустрічей</title>
-      <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-otterai-avtomatychnyy-zapys-ta-konspektuvannya-zus/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mikro-shi-dnya-otterai-avtomatychnyy-zapys-ta-konspektuvannya-zus/</guid>
-      <pubDate>Fri, 11 Dec 2026 14:52:11 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Зустрічі в Zoom та Google Meet забирають стільки часу, що на саму роботу його майже не залишається? Цей інструмент повністю позбавляє вас необхідності вести конспекти вручну, фіксуючи кожне слово та генеруючи чіткі підсумки з подальшими задачами за кілька кліків.</description>
     </item>
   </channel>
 </rss>
