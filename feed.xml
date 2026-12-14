@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:57:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:03:45 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Xbox скасовує бани за досягнення у GTA 6: помилку автоматичної модерації виправлено</title>
+      <link>https://yomaxxxi.github.io/news/xbox-skasovuye-bany-za-dosyahnennya-u-gta-6-pomylku-avtomatychnoy/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xbox-skasovuye-bany-za-dosyahnennya-u-gta-6-pomylku-avtomatychnoy/</guid>
+      <pubDate>Mon, 14 Dec 2026 09:03:45 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Користувачі консолей Microsoft зіткнулися з масовими блокуваннями через ігрові ачівки у грі Grand Theft Auto VI, але компанія вже вирішила проблему та знімає обмеження.</description>
+    </item>
     <item>
       <title>Маркетплейси інтегрують перевірку продавців через «Дію»: що важливо знати</title>
       <link>https://yomaxxxi.github.io/news/marketpleysy-intehruyut-perevirku-prodavtsiv-cherez-diyu-shcho-va/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 14:52:11 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Зустрічі в Zoom та Google Meet забирають стільки часу, що на саму роботу його майже не залишається? Цей інструмент повністю позбавляє вас необхідності вести конспекти вручну, фіксуючи кожне слово та генеруючи чіткі підсумки з подальшими задачами за кілька кліків.</description>
-    </item>
-    <item>
-      <title>Apple Wallet: 5 функцій застосунку, які роблять повсякденне життя зручнішим</title>
-      <link>https://yomaxxxi.github.io/news/apple-wallet-5-funktsiy-zastosunku-yaki-roblyat-povsyakdenne-zhyt/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-wallet-5-funktsiy-zastosunku-yaki-roblyat-povsyakdenne-zhyt/</guid>
-      <pubDate>Fri, 11 Dec 2026 13:42:23 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Еволюція Apple Wallet давно вийшла за межі звичайного сховища банківських карток. Сьогодні застосунок активно використовується для розблокування авто, керування розумним будинком, відстеження рейсів та посилок.</description>
     </item>
   </channel>
 </rss>

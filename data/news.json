@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38056,
+      "slug": "xbox-skasovuye-bany-za-dosyahnennya-u-gta-6-pomylku-avtomatychnoy",
+      "title": "Xbox скасовує бани за досягнення у GTA 6: помилку автоматичної модерації виправлено",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-14T09:03:45Z",
+      "date_formatted": "14 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "image_caption": "Матеріали The Verge / Офіційний реліз",
+      "summary": "Користувачі консолей Microsoft зіткнулися з масовими блокуваннями через ігрові ачівки у грі Grand Theft Auto VI, але компанія вже вирішила проблему та знімає обмеження.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38025,
       "slug": "marketpleysy-intehruyut-perevirku-prodavtsiv-cherez-diyu-shcho-va",
       "title": "Маркетплейси інтегрують перевірку продавців через «Дію»: що важливо знати",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Українські цифрові платформи готуються до масштабних змін у роботі з продавцями завдяки інтеграції державних сервісів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Інсайдерські дані вказують на те, що майбутні смартфони отримають спеціальну захисну технологію дисплея.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 34974,
-      "slug": "github-perlyna-dnya-elasticelasticsearch-rozpodilenyy-restful-pos",
-      "title": "GitHub-перлина дня: elastic/elasticsearch — Розподілений RESTful пошуковий рушій для повнотекстового пошуку",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-09T09:19:59Z",
-      "date_formatted": "9 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/elastic/elasticsearch",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "У чому суть: Проєкт вирішує проблеми швидкого пошуку, аналітики та обробки гігантських масивів неструктурованих даних у реальному часі. Це потужна альтернатива дорогим корпоративним SaaS-рішенням для пошуку та логування.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/elastic/elasticsearch",
-      "github_repo": "elastic/elasticsearch"
     }
   ]
 }
