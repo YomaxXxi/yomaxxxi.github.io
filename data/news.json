@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39094,
+      "slug": "kyyivstar-zapustyv-testuvannya-mesendzheriv-i-map-cherez-starlink",
+      "title": "Київстар запустив тестування месенджерів і мап через Starlink на iPhone: як це працює",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-15T13:41:20Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-15/motabXOtVpOPwH3PJNYeDxpJ3pZp5tWxy8kqoOVv.webp",
+      "image_caption": "Матеріали AIN.ua / Офіційний реліз",
+      "summary": "Компанія Київстар розпочала тестування нового режиму Light Data через супутникову технологію Starlink Direct to Cell для власників смартфонів від Apple. Тепер користувачі зможуть виходити в мережу в місцях повного відсутності звичайного мобільного покриття.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39048,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-transflektyvni-ekrany-memory-lcd",
       "title": "Технології, які ми втратили: Трансфлективні екрани Memory LCD",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Apple повністю розв'язала питання з дефіцитом постачань iPhone Duo, тому новинка стала доступною для негайного самовивозу з фірмових магазинів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Компанія Google тестує корисні нововведення для застосунку Google Play Books & Audiobooks на Android, які зроблять читання та прослуховування книг набагато комфортнішими.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 36087,
-      "slug": "github-perlyna-dnya-koala73worldmonitor-open-source-intelektualny",
-      "title": "GitHub-перлина дня: koala73/worldmonitor — Open-source інтелектуальний дашборд реального часу, який замінює дороговартісні термінали геополітичного та ринкового моніторингу.",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-10T15:50:00Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/koala73/worldmonitor",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Розробники, аналітики та трейдери часто потребують єдиного джерела сирих даних про світові конфлікти, логістичні колапси, ринки й безпеку. Замість того, щоб купувати закриті платні корпоративні платформи чи збирати кастомні пайплайни, World Monitor об'єднує все це в одному інтерфейсі.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/koala73/worldmonitor",
-      "github_repo": "koala73/worldmonitor"
     }
   ]
 }
