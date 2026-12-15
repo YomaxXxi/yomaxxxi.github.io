@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:57:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:03:19 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apple iPhone Duo: старт самовивозу та доставка перед святами</title>
+      <link>https://yomaxxxi.github.io/news/apple-iphone-duo-start-samovyvozu-ta-dostavka-pered-svyatamy/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-iphone-duo-start-samovyvozu-ta-dostavka-pered-svyatamy/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:03:19 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Apple повністю розв&#x27;язала питання з дефіцитом постачань iPhone Duo, тому новинка стала доступною для негайного самовивозу з фірмових магазинів.</description>
+    </item>
     <item>
       <title>Проблема повертається: в iOS 27.3 знову зафіксовано витік даних через iCloud Private Relay</title>
       <link>https://yomaxxxi.github.io/news/problema-povertayetsya-v-ios-273-znovu-zafiksovano-vytik-danykh-c/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 09:09:02 +0000</pubDate>
       <category>Техніка</category>
       <description>Шахраї активно використовують календарні запрошення для поширення шкідливого ПЗ та фішингу, а безпекова компанія Sublime зафіксувала десятикратне зростання таких атак у період з липня по серпень 2026 року.</description>
-    </item>
-    <item>
-      <title>Як прискорити вашу PlayStation 5: прості кроки для максимальної продуктивності</title>
-      <link>https://yomaxxxi.github.io/news/yak-pryskoryty-vashu-playstation-5-prosti-kroky-dlya-maksymalnoyi/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-pryskoryty-vashu-playstation-5-prosti-kroky-dlya-maksymalnoyi/</guid>
-      <pubDate>Sun, 13 Dec 2026 04:28:01 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Якщо ваша улюблена консоль почала гальмувати або видавати неприємні просадки кадрів, це зовсім не означає, що вона зламалася. Часто проблема криється у налаштуваннях.</description>
     </item>
   </channel>
 </rss>

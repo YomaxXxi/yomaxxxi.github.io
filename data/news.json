@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38980,
+      "slug": "apple-iphone-duo-start-samovyvozu-ta-dostavka-pered-svyatamy",
+      "title": "Apple iPhone Duo: старт самовивозу та доставка перед святами",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-15T12:03:19Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-duo-available-for-in-store-pickup/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Компанія Apple повністю розв'язала питання з дефіцитом постачань iPhone Duo, тому новинка стала доступною для негайного самовивозу з фірмових магазинів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38928,
       "slug": "problema-povertayetsya-v-ios-273-znovu-zafiksovano-vytik-danykh-c",
       "title": "Проблема повертається: в iOS 27.3 знову зафіксовано витік даних через iCloud Private Relay",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Популярна функція конфіденційності від Apple знову дає збій, розкриваючи реальні IP-адреси користувачів під час серфінгу через Safari.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Сучасні AI-агенти на кшталт Claude Code чи Copilot CLI постійно забивають контекстне вікно важкими результатами компіляції, дамбами та логами. Через це зростають витрати та падає якість відповідей. Цей проєкт вирішує цю проблему раз і назавжди.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/mksglu/context-mode",
       "github_repo": "mksglu/context-mode"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-watch-6-and-smart-glasses-announcement/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Xiaomi офіційно представила свій наступний розумний годинник на базі Wear OS, який отримав неймовірно ємну батарею та легкий титановий корпус.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 36008,
-      "slug": "yak-zablokuvaty-reklamu-na-smartfoni-bez-storonnikh-dodatkiv",
-      "title": "Як заблокувати рекламу на смартфоні без сторонніх додатків",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-10T14:23:00Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
-      "summary": "Блокуйте дратівливі банери, спливаючі вікна та трекери в мобільному браузері за кілька хвилин без завантаження сумнівних аппів із маркетів чи оформлення платних підписок. Спосіб працює як для Safari на iOS, так і для Chrome чи інших браузерів на Android через налаштування вбудованого приватного DNS.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
