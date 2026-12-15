@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39048,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-transflektyvni-ekrany-memory-lcd",
+      "title": "Технології, які ми втратили: Трансфлективні екрани Memory LCD",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-15T12:50:28Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "У золоту еру годинників Pebble та легендарних Game Boy ми мали унікальні дисплеї, які працювали за принципом відбиття світла. Чим яскравіше світило сонце, тим соковитішою і чіткішою ставала картинка без жодної зернистості чи сліпоти на пляжі.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38980,
       "slug": "apple-iphone-duo-start-samovyvozu-ta-dostavka-pered-svyatamy",
       "title": "Apple iPhone Duo: старт самовивозу та доставка перед святами",
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/koala73/worldmonitor",
       "github_repo": "koala73/worldmonitor"
-    },
-    {
-      "id": 36035,
-      "slug": "xiaomi-watch-6-novyy-hodynnyk-na-wear-os-iz-batareyeyu-na-1200-ma",
-      "title": "Xiaomi Watch 6: новий годинник на Wear OS із батареєю на 1,200 мА·год",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-10T15:13:37Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-watch-6-and-smart-glasses-announcement/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Компанія Xiaomi офіційно представила свій наступний розумний годинник на базі Wear OS, який отримав неймовірно ємну батарею та легкий титановий корпус.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
