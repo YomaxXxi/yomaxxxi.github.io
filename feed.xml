@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:37:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:57:18 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Проблема повертається: в iOS 27.3 знову зафіксовано витік даних через iCloud Private Relay</title>
+      <link>https://yomaxxxi.github.io/news/problema-povertayetsya-v-ios-273-znovu-zafiksovano-vytik-danykh-c/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/problema-povertayetsya-v-ios-273-znovu-zafiksovano-vytik-danykh-c/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:57:18 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Популярна функція конфіденційності від Apple знову дає збій, розкриваючи реальні IP-адреси користувачів під час серфінгу через Safari.</description>
+    </item>
     <item>
       <title>Google Play Books готує режим фокусування та нові індикатори прогресу</title>
       <link>https://yomaxxxi.github.io/news/google-play-books-hotuye-rezhym-fokusuvannya-ta-novi-indykatory-p/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 04:28:01 +0000</pubDate>
       <category>Геймінг</category>
       <description>Якщо ваша улюблена консоль почала гальмувати або видавати неприємні просадки кадрів, це зовсім не означає, що вона зламалася. Часто проблема криється у налаштуваннях.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: BaaRai/ARTEX — автономна система пентесту на базі AI звітністю та мультиагентною архітектурою</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-baaraiartex-avtonomna-systema-pentestu-na-baz/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-baaraiartex-avtonomna-systema-pentestu-na-baz/</guid>
-      <pubDate>Sat, 12 Dec 2026 15:50:01 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Ручний пентест забирає масу часу, а класичні сканери вразливостей генерують гори хибнопозитивних звітів. ARTEX закриває цей біль, пропонуючи повноцінний автономний цикл тестування безпеки на основі ШІ.</description>
     </item>
   </channel>
 </rss>

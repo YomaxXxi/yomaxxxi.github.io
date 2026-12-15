@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38928,
+      "slug": "problema-povertayetsya-v-ios-273-znovu-zafiksovano-vytik-danykh-c",
+      "title": "Проблема повертається: в iOS 27.3 знову зафіксовано витік даних через iCloud Private Relay",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-15T10:57:18Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/Apple-faces-class-action-lawsuit-for-fraud-over-iCloud-Private-Relay-flaw.webp",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Популярна функція конфіденційності від Apple знову дає збій, розкриваючи реальні IP-адреси користувачів під час серфінгу через Safari.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38872,
       "slug": "google-play-books-hotuye-rezhym-fokusuvannya-ta-novi-indykatory-p",
       "title": "Google Play Books готує режим фокусування та нові індикатори прогресу",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Компанія Google тестує корисні нововведення для застосунку Google Play Books & Audiobooks на Android, які зроблять читання та прослуховування книг набагато комфортнішими.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія OpenAI офіційно оголосила про стирання меж між повсякденними розмовами та складними агентськими задачами в своєму головному продукті.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": null,
       "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
       "summary": "Блокуйте дратівливі банери, спливаючі вікна та трекери в мобільному браузері за кілька хвилин без завантаження сумнівних аппів із маркетів чи оформлення платних підписок. Спосіб працює як для Safari на iOS, так і для Chrome чи інших браузерів на Android через налаштування вбудованого приватного DNS.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 35969,
-      "slug": "huawei-watch-air-ultratonkyy-tytanovyy-smarthodynnyk-vykhodyt-na-",
-      "title": "Huawei Watch Air: ультратонкий титановий смартгодинник виходить на міжнародний ринок",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-10T13:59:04Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-watch-air-global/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Компанія Huawei офіційно представила глобальну версію нового смартгодинника Huawei Watch Air, який вирізняється преміальними матеріалами та надзвичайно легким корпусом.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
