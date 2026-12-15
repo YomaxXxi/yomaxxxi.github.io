@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:17:16 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Keep тепер вміє створювати заголовки для нотаток за допомогою ШІ</title>
+      <link>https://yomaxxxi.github.io/news/google-keep-teper-vmiye-stvoryuvaty-zaholovky-dlya-notatok-za-dop/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-keep-teper-vmiye-stvoryuvaty-zaholovky-dlya-notatok-za-dop/</guid>
+      <pubDate>Tue, 15 Dec 2026 06:17:16 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Популярний сервіс для нотаток отримав функцію генерації назв на базі моделей Gemini, проте доступ до неї наразі обмежений.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: heygen-com/hyperframes — потужний open-source AI-редактор відео, що перетворює HTML, CSS та JavaScript на детерміновані MP4-файли та замінює закриті SaaS-платформи для генерації контенту.</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-heygen-comhyperframes-potuzhnyy-open-source-a/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 11:16:24 +0000</pubDate>
       <category>Техніка</category>
       <description>Серйозний системний збій залишав авторів open source проєктів без законних пожертв протягом тривалого часу.</description>
-    </item>
-    <item>
-      <title>Техноновини тижня: iOS на Android, контроль кредиторів та релізи Google і Xiaomi</title>
-      <link>https://yomaxxxi.github.io/news/tekhnonovyny-tyzhnya-ios-na-android-kontrol-kredytoriv-ta-relizy-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnonovyny-tyzhnya-ios-na-android-kontrol-kredytoriv-ta-relizy-/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:59:05 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Головні події індустрії дивують несподіваними кроками: від запусків віртуальних середовищ до нових правил екосистеми Apple та свіжих релізів мобільних операційних систем.</description>
     </item>
   </channel>
 </rss>

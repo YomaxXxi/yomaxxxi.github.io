@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38765,
+      "slug": "google-keep-teper-vmiye-stvoryuvaty-zaholovky-dlya-notatok-za-dop",
+      "title": "Google Keep тепер вміє створювати заголовки для нотаток за допомогою ШІ",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-15T06:17:16Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/06/Google-Keep-widget-on-Galaxy-S26-home-screen-scaled.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Популярний сервіс для нотаток отримав функцію генерації назв на базі моделей Gemini, проте доступ до неї наразі обмежений.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38438,
       "slug": "github-perlyna-dnya-heygen-comhyperframes-potuzhnyy-open-source-a",
       "title": "GitHub-перлина дня: heygen-com/hyperframes — потужний open-source AI-редактор відео, що перетворює HTML, CSS та JavaScript на детерміновані MP4-файли та замінює закриті SaaS-платформи для генерації контенту.",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Розробники та AI-агенти часто стикаються з проблемою програмованого створення та редагування відео. Замість дорогих хмарних сервісів та закритих API від HeyGen чи подібних платформ, тепер є повністю вільний self-hosted фреймворк. Він дозволяє писати відео за допомогою HTML/JS або генерувати їх через Claude Code, Cursor та AI-агентів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/heygen-com/hyperframes",
       "github_repo": "heygen-com/hyperframes"
@@ -59,7 +80,7 @@
       "summary": "Користувачі Arc Browser масово шукають легкі та швидкі альтернативи через складність і важкість останніх оновлень. Цей нативний браузер для macOS створений спеціально для того, щоб надати мінімалістичний інтерфейс та максимальну швидкість без зайвого навантаження на систему.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/ZigaoWang/zigzag",
       "github_repo": "ZigaoWang/zigzag"
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/NousResearch/hermes-agent",
       "github_repo": "NousResearch/hermes-agent"
-    },
-    {
-      "id": 35721,
-      "slug": "vyklyk-dlya-tsmc-startap-rapidus-obyednuyetsya-z-nvidia-zarady-re",
-      "title": "Виклик для TSMC: стартап Rapidus об'єднується з Nvidia заради рекордної швидкості виробництва чипів",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-10T09:13:45Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.mos.cms.futurecdn.net/y5wCHQoNSMbWsCzSYHhUEX-1920-80.jpg",
-      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
-      "summary": "Японський напівпровідниковий стартап Rapidus робить ставку на швидкість замість об'ємів та планує розгорнути віртуальний двійник своїх підприємств за підтримки Nvidia.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
