@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:17:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:34:13 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft переписала застосунок XBOX для ПК на Rust — тепер він запускається за 1,7 секунди</title>
+      <link>https://yomaxxxi.github.io/news/microsoft-perepysala-zastosunok-xbox-dlya-pk-na-rust-teper-vin-za/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/microsoft-perepysala-zastosunok-xbox-dlya-pk-na-rust-teper-vin-za/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:34:13 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Компанія Microsoft зробила справжній прорив в оптимізації десктопного софту, повністю переписавши застосунок XBOX для Windows мовою Rust. Результати вражають як швидкістю роботи, так і економією системних ресурсів.</description>
+    </item>
     <item>
       <title>Google Keep тепер вміє створювати заголовки для нотаток за допомогою ШІ</title>
       <link>https://yomaxxxi.github.io/news/google-keep-teper-vmiye-stvoryuvaty-zaholovky-dlya-notatok-za-dop/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 12:28:27 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Енергоефективність нейромереж є однією з найголовніших тем для дискусій, адже дата-центри створюють серйозне навантаження на комунікації. Дослідження та заяви компаній дозволяють точно оцінити витрати ресурсів на один звичайний запит.</description>
-    </item>
-    <item>
-      <title>З донату в $1000 розробник отримав лише $60: баг у GitHub Sponsors</title>
-      <link>https://yomaxxxi.github.io/news/z-donatu-v-1000-rozrobnyk-otrymav-lyshe-60-bah-u-github-sponsors/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/z-donatu-v-1000-rozrobnyk-otrymav-lyshe-60-bah-u-github-sponsors/</guid>
-      <pubDate>Sat, 12 Dec 2026 11:16:24 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Серйозний системний збій залишав авторів open source проєктів без законних пожертв протягом тривалого часу.</description>
     </item>
   </channel>
 </rss>

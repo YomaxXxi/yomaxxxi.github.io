@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38796,
+      "slug": "microsoft-perepysala-zastosunok-xbox-dlya-pk-na-rust-teper-vin-za",
+      "title": "Microsoft переписала застосунок XBOX для ПК на Rust — тепер він запускається за 1,7 секунди",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-15T07:34:13Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/1/6/338326/162eaddb461b61881d2647cc9f6a894d.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Компанія Microsoft зробила справжній прорив в оптимізації десктопного софту, повністю переписавши застосунок XBOX для Windows мовою Rust. Результати вражають як швидкістю роботи, так і економією системних ресурсів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38765,
       "slug": "google-keep-teper-vmiye-stvoryuvaty-zaholovky-dlya-notatok-za-dop",
       "title": "Google Keep тепер вміє створювати заголовки для нотаток за допомогою ШІ",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Популярний сервіс для нотаток отримав функцію генерації назв на базі моделей Gemini, проте доступ до неї наразі обмежений.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "З появою нових базових моделей і постійним зростанням їхньої складності компанії стикаються з питаннями ефективного вибору архітектур та адаптації інструментів під власні робочі процеси.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 35729,
-      "slug": "github-perlyna-dnya-nousresearchhermes-agent-potuzhnyy-avtonomnyy",
-      "title": "GitHub-перлина дня: NousResearch/hermes-agent — потужний автономний ШІ-агент із петлею самонавчання, який замінює дорогі платформи асистентів та кастомні пайплайни автоматизації!",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-10T09:20:04Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Розробники постійно стикаються з тим, що звичайні ШІ-агенти «забувають» контекст між сесіями, не вміють створювати нові навички «на льоту» та прив'язані до конкретного вендора чи ноутбука. Hermes Agent закриває цей біль, пропонуючи самонавчальну систему, яка еволюціонує разом із вами. Це безкоштовна self-hosted альтернатива закритим SaaS-рішенням для автоматизації.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/NousResearch/hermes-agent",
-      "github_repo": "NousResearch/hermes-agent"
     }
   ]
 }
