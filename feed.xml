@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:34:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:35:57 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI об’єднує режими Chat та Work в єдиний інтерфейс ChatGPT</title>
+      <link>https://yomaxxxi.github.io/news/openai-obyednuye-rezhymy-chat-ta-work-v-yedynyy-interfeys-chatgpt/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/openai-obyednuye-rezhymy-chat-ta-work-v-yedynyy-interfeys-chatgpt/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:35:57 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Компанія OpenAI офіційно оголосила про стирання меж між повсякденними розмовами та складними агентськими задачами в своєму головному продукті.</description>
+    </item>
     <item>
       <title>Show HN: Metafy – даруємо посилання прев&#x27;ю, на які вони заслуговують</title>
       <link>https://yomaxxxi.github.io/news/show-hn-metafy-daruyemo-posylannya-prevyu-na-yaki-vony-zasluhovuy/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 13:41:18 +0000</pubDate>
       <category>Техніка</category>
       <description>Одна з найгучніших новин індустрії — запропоноване злиття між SpaceX та Tesla було несподівано скасоване прямо перед тим, як ринок очікував офіційного анонсу.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Поворотна моторизована камера</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-povorotna-motoryzovana-kamera/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-povorotna-motoryzovana-kamera/</guid>
-      <pubDate>Sat, 12 Dec 2026 12:50:29 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Ця розробка перевернула уявлення про мобільну зйомку. Замість компромісних фронталок інженери запропонували геніальне рішення: єдиний блок топових сенсорів основної камери обертався за допомогою крокового мотора. Селфі, влоги та стріми нарештізнімалися на головну оптику найвищої якості. Тримаєш девайс нерухомо — і він сам повільно робить панораму, ідеально склеюючи кадр. Жодних чубчиків, дірок чи піддекранних плям на дисплеї, лише чистий бездоганний екран.</description>
     </item>
   </channel>
 </rss>
