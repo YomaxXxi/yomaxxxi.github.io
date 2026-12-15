@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38872,
+      "slug": "google-play-books-hotuye-rezhym-fokusuvannya-ta-novi-indykatory-p",
+      "title": "Google Play Books готує режим фокусування та нові індикатори прогресу",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-15T09:37:50Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/01/google-play-store-books-1.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Компанія Google тестує корисні нововведення для застосунку Google Play Books & Audiobooks на Android, які зроблять читання та прослуховування книг набагато комфортнішими.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 38864,
       "slug": "github-perlyna-dnya-mksglucontext-mode-bezplatnyy-lokalnyy-plahin",
       "title": "GitHub-перлина дня: mksglu/context-mode — безплатний локальний плагін, що економить до 99% токенів та контекстного вікна для AI-агентів розробки",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Сучасні AI-агенти на кшталт Claude Code чи Copilot CLI постійно забивають контекстне вікно важкими результатами компіляції, дамбами та логами. Через це зростають витрати та падає якість відповідей. Цей проєкт вирішує цю проблему раз і назавжди.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/mksglu/context-mode",
       "github_repo": "mksglu/context-mode"
@@ -59,7 +80,7 @@
       "summary": "Постити посилання в месенджерах чи на платформах із прев'ю-картками на кшталт Ghost CMS, WhatsApp чи Slack часто буває проблематично через відсутність або неправильно налаштовані Open Graph метадані. Без них генерація карток стає неможливою або видає хаотичні результати, що псує весь візуальний контекст публікації. Розробники зіткнулися з цією проблемою в щоденній роботі та вирішили створити власний інструмент для повного контролю над тим, як посилання виглядають у сторонніх сервісах.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-watch-air-global/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Huawei офіційно представила глобальну версію нового смартгодинника Huawei Watch Air, який вирізняється преміальними матеріалами та надзвичайно легким корпусом.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 35906,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-dvopozytsiyna-knopka-kamery",
-      "title": "Технології, які ми втратили: Двопозиційна кнопка камери",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-10T12:50:28Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sony_Xperia_1_Mk._V_with_a_White_Case.jpg",
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "Справжня фізична кнопка на торці смартфона була справжнім одкровенням. Вона дозволяла миттєво запускати камеру з заблокованого екрана всього за пів секунди.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
