@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 38864,
+      "slug": "github-perlyna-dnya-mksglucontext-mode-bezplatnyy-lokalnyy-plahin",
+      "title": "GitHub-перлина дня: mksglu/context-mode — безплатний локальний плагін, що економить до 99% токенів та контекстного вікна для AI-агентів розробки",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-15T09:20:03Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Сучасні AI-агенти на кшталт Claude Code чи Copilot CLI постійно забивають контекстне вікно важкими результатами компіляції, дамбами та логами. Через це зростають витрати та падає якість відповідей. Цей проєкт вирішує цю проблему раз і назавжди.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/mksglu/context-mode",
+      "github_repo": "mksglu/context-mode"
+    },
+    {
       "id": 38820,
       "slug": "openai-obyednuye-rezhymy-chat-ta-work-v-yedynyy-interfeys-chatgpt",
       "title": "OpenAI об’єднує режими Chat та Work в єдиний інтерфейс ChatGPT",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Компанія OpenAI офіційно оголосила про стирання меж між повсякденними розмовами та складними агентськими задачами в своєму головному продукті.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія Microsoft зробила справжній прорив в оптимізації десктопного софту, повністю переписавши застосунок XBOX для Windows мовою Rust. Результати вражають як швидкістю роботи, так і економією системних ресурсів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sony_Xperia_1_Mk._V_with_a_White_Case.jpg",
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "Справжня фізична кнопка на торці смартфона була справжнім одкровенням. Вона дозволяла миттєво запускати камеру з заблокованого екрана всього за пів секунди.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 35888,
-      "slug": "google-android-xr-audio-glasses-ohlyad-pershykh-rozumnykh-okulyar",
-      "title": "Google Android XR Audio Glasses: огляд перших розумних окулярів без екрана",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-10T12:41:03Z",
-      "date_formatted": "10 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Android-XR-audio-glasses-Gentle-Monster-3.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Google (Android & Google) / Офіційний реліз",
-      "summary": "Перший реліз від Google і Samsung, створений у співпраці з Gentle Monster та Warby Parker, пропонує аудіофокус та інтеграцію з Gemini замість екранів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

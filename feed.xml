@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:35:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:20:03 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: mksglu/context-mode — безплатний локальний плагін, що економить до 99% токенів та контекстного вікна для AI-агентів розробки</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-mksglucontext-mode-bezplatnyy-lokalnyy-plahin/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-mksglucontext-mode-bezplatnyy-lokalnyy-plahin/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:20:03 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Сучасні AI-агенти на кшталт Claude Code чи Copilot CLI постійно забивають контекстне вікно важкими результатами компіляції, дамбами та логами. Через це зростають витрати та падає якість відповідей. Цей проєкт вирішує цю проблему раз і назавжди.</description>
+    </item>
     <item>
       <title>OpenAI об’єднує режими Chat та Work в єдиний інтерфейс ChatGPT</title>
       <link>https://yomaxxxi.github.io/news/openai-obyednuye-rezhymy-chat-ta-work-v-yedynyy-interfeys-chatgpt/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 14:23:03 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Цей гайд допоможе вам повністю перейти на сторонній менеджер паролів (наприклад, Bitwarden або 1Password) та налаштувати його так, щоб iPhone автоматично підставляв дані з нової програми замість вбудованого сховища Apple.</description>
-    </item>
-    <item>
-      <title>Чому скасували злиття SpaceX та Tesla: деталі гуркого зриву угоди</title>
-      <link>https://yomaxxxi.github.io/news/chomu-skasuvaly-zlyttya-spacex-ta-tesla-detali-hurkoho-zryvu-uhod/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/chomu-skasuvaly-zlyttya-spacex-ta-tesla-detali-hurkoho-zryvu-uhod/</guid>
-      <pubDate>Sat, 12 Dec 2026 13:41:18 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Одна з найгучніших новин індустрії — запропоноване злиття між SpaceX та Tesla було несподівано скасоване прямо перед тим, як ринок очікував офіційного анонсу.</description>
     </item>
   </channel>
 </rss>
