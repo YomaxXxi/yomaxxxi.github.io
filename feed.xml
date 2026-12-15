@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:34:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:34:48 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Show HN: Metafy – даруємо посилання прев&#x27;ю, на які вони заслуговують</title>
+      <link>https://yomaxxxi.github.io/news/show-hn-metafy-daruyemo-posylannya-prevyu-na-yaki-vony-zasluhovuy/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/show-hn-metafy-daruyemo-posylannya-prevyu-na-yaki-vony-zasluhovuy/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:34:48 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Постити посилання в месенджерах чи на платформах із прев&#x27;ю-картками на кшталт Ghost CMS, WhatsApp чи Slack часто буває проблематично через відсутність або неправильно налаштовані Open Graph метадані. Без них генерація карток стає неможливою або видає хаотичні результати, що псує весь візуальний контекст публікації. Розробники зіткнулися з цією проблемою в щоденній роботі та вирішили створити власний інструмент для повного контролю над тим, як посилання виглядають у сторонніх сервісах.</description>
+    </item>
     <item>
       <title>Microsoft переписала застосунок XBOX для ПК на Rust — тепер він запускається за 1,7 секунди</title>
       <link>https://yomaxxxi.github.io/news/microsoft-perepysala-zastosunok-xbox-dlya-pk-na-rust-teper-vin-za/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Dec 2026 12:50:29 +0000</pubDate>
       <category>Техніка</category>
       <description>Ця розробка перевернула уявлення про мобільну зйомку. Замість компромісних фронталок інженери запропонували геніальне рішення: єдиний блок топових сенсорів основної камери обертався за допомогою крокового мотора. Селфі, влоги та стріми нарештізнімалися на головну оптику найвищої якості. Тримаєш девайс нерухомо — і він сам повільно робить панораму, ідеально склеюючи кадр. Жодних чубчиків, дірок чи піддекранних плям на дисплеї, лише чистий бездоганний екран.</description>
-    </item>
-    <item>
-      <title>Скільки енергії насправді споживає одне запитання до ШІ?</title>
-      <link>https://yomaxxxi.github.io/news/skilky-enerhiyi-naspravdi-spozhyvaye-odne-zapytannya-do-shi/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/skilky-enerhiyi-naspravdi-spozhyvaye-odne-zapytannya-do-shi/</guid>
-      <pubDate>Sat, 12 Dec 2026 12:28:27 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Енергоефективність нейромереж є однією з найголовніших тем для дискусій, адже дата-центри створюють серйозне навантаження на комунікації. Дослідження та заяви компаній дозволяють точно оцінити витрати ресурсів на один звичайний запит.</description>
     </item>
   </channel>
 </rss>
