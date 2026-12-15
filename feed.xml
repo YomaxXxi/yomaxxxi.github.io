@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:01:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:50:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: twobirdsfly/Hentai-Park — кросплатформний мультимедійний клієнт для агрегації контенту з розширеними можливостями пошуку та захисту приватності</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-twobirdsflyhentai-park-krosplatformnyy-multym/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-twobirdsflyhentai-park-krosplatformnyy-multym/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:50:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Проєкт закриває біль розробників та ентузіастів, які шукають єдиний уніфікований інтерфейс для роботи з різними типами медіаконтенту без зайвої реклами та трекерів. Це потужна альтернатива закритим платним веб-платформам і зграям небезпечних мобільних додатків.</description>
+    </item>
     <item>
       <title>ChatGPT проти Dark Souls: українець навчив нейромережу грати у хардкорну RPG</title>
       <link>https://yomaxxxi.github.io/news/chatgpt-proty-dark-souls-ukrayinets-navchyv-neyromerezhu-hraty-u-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 12:52:25 +0000</pubDate>
       <category>Техніка</category>
       <description>Зимові морози здатні назавжди скоротити термін служби вашого смартфона.</description>
-    </item>
-    <item>
-      <title>Еволюція iPhone: як змінився досвід користування з 2007 до сьогодення</title>
-      <link>https://yomaxxxi.github.io/news/evolyutsiya-iphone-yak-zminyvsya-dosvid-korystuvannya-z-2007-do-s/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/evolyutsiya-iphone-yak-zminyvsya-dosvid-korystuvannya-z-2007-do-s/</guid>
-      <pubDate>Sun, 13 Dec 2026 11:33:38 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Майже нічого у користуванні сучасним смартфоном від Apple не працює так, як це було на початку шляху.</description>
     </item>
   </channel>
 </rss>
