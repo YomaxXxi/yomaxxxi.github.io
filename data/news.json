@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39187,
+      "slug": "chatgpt-proty-dark-souls-ukrayinets-navchyv-neyromerezhu-hraty-u-",
+      "title": "ChatGPT проти Dark Souls: українець навчив нейромережу грати у хардкорну RPG",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-15T15:01:56Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/86/22/78/97/derived/584eaba19f1d1a29acdc6cad3fd688c5.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Автор українського Telegram-каналу «Ооо нейромережеве» провів незвичний експеримент, змусивши мовну модель ChatGPT грати у хардкорну екшн-RPG Dark Souls: Prepare to Die Edition за допомогою віртуальної клавіатури.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39148,
       "slug": "yak-shvydko-peretvoryty-holosovu-notatku-na-tekst-i-sammari-v-gem",
       "title": "Як швидко перетворити голосову нотатку на текст і саммарі в Gemini",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали AIN.ua / Офіційний реліз",
       "summary": "Компанія Київстар розпочала тестування нового режиму Light Data через супутникову технологію Starlink Direct to Cell для власників смартфонів від Apple. Тепер користувачі зможуть виходити в мережу в місцях повного відсутності звичайного мобільного покриття.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -101,7 +122,7 @@
       "summary": "Популярна функція конфіденційності від Apple знову дає збій, розкриваючи реальні IP-адреси користувачів під час серфінгу через Safari.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/2/9/337820/2951f131c577edc80b090b0b565511ee.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Студія Hazelight офіційно представила пряме продовження культової кооперативної пригоди It Takes Two.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 36294,
-      "slug": "bazova-pamyat-galaxy-s27-insayder-sprostuvav-povernennya-versiyi-",
-      "title": "Базова пам'ять Galaxy S27: інсайдер спростував повернення версії на 128 ГБ",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-11T06:07:42Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s27-128gb-base-leak/-952x498w6/gsmarena_00.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Нові витоки про майбутню лінійку смартфонів Samsung продовжують з'являтися в мережі перед офіційним анонсом.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

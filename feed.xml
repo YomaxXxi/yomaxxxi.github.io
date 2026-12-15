@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:22:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:01:56 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ChatGPT проти Dark Souls: українець навчив нейромережу грати у хардкорну RPG</title>
+      <link>https://yomaxxxi.github.io/news/chatgpt-proty-dark-souls-ukrayinets-navchyv-neyromerezhu-hraty-u-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/chatgpt-proty-dark-souls-ukrayinets-navchyv-neyromerezhu-hraty-u-/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:01:56 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Автор українського Telegram-каналу «Ооо нейромережеве» провів незвичний експеримент, змусивши мовну модель ChatGPT грати у хардкорну екшн-RPG Dark Souls: Prepare to Die Edition за допомогою віртуальної клавіатури.</description>
+    </item>
     <item>
       <title>Як швидко перетворити голосову нотатку на текст і саммарі в Gemini</title>
       <link>https://yomaxxxi.github.io/news/yak-shvydko-peretvoryty-holosovu-notatku-na-tekst-i-sammari-v-gem/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 11:33:38 +0000</pubDate>
       <category>Техніка</category>
       <description>Майже нічого у користуванні сучасним смартфоном від Apple не працює так, як це було на початку шляху.</description>
-    </item>
-    <item>
-      <title>Xiaomi 18 проти Xiaomi 18 Pro: що обрати з новинок?</title>
-      <link>https://yomaxxxi.github.io/news/xiaomi-18-proty-xiaomi-18-pro-shcho-obraty-z-novynok/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/xiaomi-18-proty-xiaomi-18-pro-shcho-obraty-z-novynok/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:22:31 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія представила базову модель серії, яка зовні та внутрішньо дуже нагадує старшу версію, проте має кілька ключових відмінностей у дисплеї та ціні.</description>
     </item>
   </channel>
 </rss>
