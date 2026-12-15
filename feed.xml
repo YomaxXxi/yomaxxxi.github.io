@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:02:29 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apple Home стає розумнішим: головні нововведення в оновленні iOS 27.3</title>
+      <link>https://yomaxxxi.github.io/news/apple-home-staye-rozumnishym-holovni-novovvedennya-v-onovlenni-io/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-home-staye-rozumnishym-holovni-novovvedennya-v-onovlenni-io/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:02:29 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Випущено свіже оновлення iOS 27.3, яке принесло одразу дві суттєві зміни для екосистеми розумного дому, роблячи керування пристроями значно гнучкішим.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: twobirdsfly/Hentai-Park — кросплатформний мультимедійний клієнт для агрегації контенту з розширеними можливостями пошуку та захисту приватності</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-twobirdsflyhentai-park-krosplatformnyy-multym/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 13:27:29 +0000</pubDate>
       <category>Геймінг</category>
       <description>У 2011 році Sony Ericsson спробувала неможливе — об&#x27;єднати світ мобільних телефонів та легендарну консольну екосистему PlayStation у кишеньковому форматі.</description>
-    </item>
-    <item>
-      <title>Чому мороз вбиває ваш iPhone: як низькі температури шкодять акумулятору</title>
-      <link>https://yomaxxxi.github.io/news/chomu-moroz-vbyvaye-vash-iphone-yak-nyzki-temperatury-shkodyat-ak/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/chomu-moroz-vbyvaye-vash-iphone-yak-nyzki-temperatury-shkodyat-ak/</guid>
-      <pubDate>Sun, 13 Dec 2026 12:52:25 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Зимові морози здатні назавжди скоротити термін служби вашого смартфона.</description>
     </item>
   </channel>
 </rss>

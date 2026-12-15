@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39259,
+      "slug": "apple-home-staye-rozumnishym-holovni-novovvedennya-v-onovlenni-io",
+      "title": "Apple Home стає розумнішим: головні нововведення в оновленні iOS 27.3",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-15T17:02:29Z",
+      "date_formatted": "15 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Випущено свіже оновлення iOS 27.3, яке принесло одразу дві суттєві зміни для екосистеми розумного дому, роблячи керування пристроями значно гнучкішим.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39246,
       "slug": "github-perlyna-dnya-twobirdsflyhentai-park-krosplatformnyy-multym",
       "title": "GitHub-перлина дня: twobirdsfly/Hentai-Park — кросплатформний мультимедійний клієнт для агрегації контенту з розширеними можливостями пошуку та захисту приватності",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Проєкт закриває біль розробників та ентузіастів, які шукають єдиний уніфікований інтерфейс для роботи з різними типами медіаконтенту без зайвої реклами та трекерів. Це потужна альтернатива закритим платним веб-платформам і зграям небезпечних мобільних додатків.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/twobirdsfly/Hentai-Park",
       "github_repo": "twobirdsfly/Hentai-Park"
@@ -80,7 +101,7 @@
       "summary": "Компанія Київстар розпочала тестування нового режиму Light Data через супутникову технологію Starlink Direct to Cell для власників смартфонів від Apple. Тепер користувачі зможуть виходити в мережу в місцях повного відсутності звичайного мобільного покриття.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/blogs/storage/images/12/45/36/90/derived/84b34f7559b215d4d89f6920f8919682.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Штучний інтелект міцно увійшов у роботу рекрутерів, але разом із користю він приносить серйозні ризики для безпеки та конфіденційності даних кандидатів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 36677,
-      "slug": "show-hn-pioupiou-revolyutsiyna-jepa-model-bez-arkhitektury-transf",
-      "title": "Show HN: Pioupiou – революційна JEPA-модель без архітектури Transformer",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-11T07:49:53Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Ricuicui/pioupiou-jepa-1.8.png",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "В індустрії штучного інтелекту домінують великі мовні моделі на базі архітектури Transformer, проте поява альтернативних підходів здатна радикально змінити правила гри. Новий проєкт Pioupiou демонструє принципово інший принцип роботи, який фокусується на прогнозуванні загального змісту запиту замість передбачення наступного слова. Це дозволяє досягти надзвичайної ефективності на звичайному залізі без потреби у потужних графічних чисках.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
