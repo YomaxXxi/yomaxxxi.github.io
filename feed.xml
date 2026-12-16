@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:06:37 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>YouTube Music нарешті отримує функцію crossfade</title>
+      <link>https://yomaxxxi.github.io/news/youtube-music-nareshti-otrymuye-funktsiyu-crossfade/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/youtube-music-nareshti-otrymuye-funktsiyu-crossfade/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:06:37 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Довгоочікувана можливість плавно змішувати треки почала з&#x27;являтися у користувачів додатку.</description>
+    </item>
     <item>
       <title>Apple Home стає розумнішим: головні нововведення в оновленні iOS 27.3</title>
       <link>https://yomaxxxi.github.io/news/apple-home-staye-rozumnishym-holovni-novovvedennya-v-onovlenni-io/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 16:50:05 +0000</pubDate>
       <category>Open Source</category>
       <description>Фінансові ринки славляться високим рівнем шуму та складністю прогнозування. Класичні моделі часових рядів часто падають на реальних даних. Kronos закриває цей біль, пропонуючи повноцінну foundation-модель для K-line (OHLCV) свічок, натреновану на біржах з усього світу. Проєкт стрімко увірвався в тренди та прийнятий на AAAI 2026.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Sony Ericsson Xperia Play</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-sony-ericsson-xperia-play/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-sony-ericsson-xperia-play/</guid>
-      <pubDate>Sun, 13 Dec 2026 13:27:29 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>У 2011 році Sony Ericsson спробувала неможливе — об&#x27;єднати світ мобільних телефонів та легендарну консольну екосистему PlayStation у кишеньковому форматі.</description>
     </item>
   </channel>
 </rss>

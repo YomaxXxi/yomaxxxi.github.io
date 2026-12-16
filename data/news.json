@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39519,
+      "slug": "youtube-music-nareshti-otrymuye-funktsiyu-crossfade",
+      "title": "YouTube Music нарешті отримує функцію crossfade",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-16T06:06:37Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/youtube-music-logo-phone-hero-feb-2026-3-scaled.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Довгоочікувана можливість плавно змішувати треки почала з'являтися у користувачів додатку.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39259,
       "slug": "apple-home-staye-rozumnishym-holovni-novovvedennya-v-onovlenni-io",
       "title": "Apple Home стає розумнішим: головні нововведення в оновленні iOS 27.3",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Випущено свіже оновлення iOS 27.3, яке принесло одразу дві суттєві зміни для екосистеми розумного дому, роблячи керування пристроями значно гнучкішим.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Автор українського Telegram-каналу «Ооо нейромережеве» провів незвичний експеримент, змусивши мовну модель ChatGPT грати у хардкорну екшн-RPG Dark Souls: Prepare to Die Edition за допомогою віртуальної клавіатури.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/DietrichGebert/ponytail",
       "github_repo": "DietrichGebert/ponytail"
-    },
-    {
-      "id": 36689,
-      "slug": "ai-v-rekrutynhu-de-prokhodyt-mezha-mizh-avtomatyzatsiyeyu-ta-vyto",
-      "title": "AI в рекрутингу: де проходить межа між автоматизацією та витоком персональних даних",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-11T08:32:08Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/blogs/storage/images/12/45/36/90/derived/84b34f7559b215d4d89f6920f8919682.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Штучний інтелект міцно увійшов у роботу рекрутерів, але разом із користю він приносить серйозні ризики для безпеки та конфіденційності даних кандидатів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
