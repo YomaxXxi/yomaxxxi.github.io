@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39922,
+      "slug": "mikro-shi-dnya-recraftai-stvoryuye-vektory-ta-ilyustratsiyi-bez-o",
+      "title": "Мікро-ШІ дня: Recraft.ai — створює вектори та ілюстрації без обмежень",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-16T14:51:42Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://static.recraft.ai/apps/images/home/og.jpg",
+      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
+      "summary": "Створення якісної графіки та векторів тепер не вимагає складного софту.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39913,
       "slug": "viewsonic-vx2726-ihrovyy-monitor-iz-chastotoyu-240-hts-za-tsinoyu",
       "title": "ViewSonic VX2726: ігровий монітор із частотою 240 Гц за ціною миші",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
       "summary": "Новий бюджетний монітор від ViewSonic доводить, що висока продуктивність у геймінгу більше не вимагає величезних витрат.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Компанія береться за завдання, якими традиційним фармацевтичним гігантам займатися економічно невигідно.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-exynos-more-appealing/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Зростання цін на ринку мобільного «заліза» змушує технологічних гейнтів переглядати свої стратегії закупівель.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37211,
-      "slug": "tse-ne-sproba-zalyakaty-bill-heyts-zaklykav-hotuvatys-do-shchotyz",
-      "title": "\"Це не спроба залякати\": Білл Гейтс закликав готуватись до щотижневих кібератак із ШІ",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-12T06:21:12Z",
-      "date_formatted": "12 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/b/e/337947/be7e3e62b8a0d4d64e7becf6cb39e07d.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Співзасновник Microsoft попереджає про новий рівень загроз: найближчим часом цифровій інфраструктурі доведеться зіткнутися з безпрецедентною хвилею автоматизованих зламів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

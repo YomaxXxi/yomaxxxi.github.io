@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:44:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:51:42 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Мікро-ШІ дня: Recraft.ai — створює вектори та ілюстрації без обмежень</title>
+      <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-recraftai-stvoryuye-vektory-ta-ilyustratsiyi-bez-o/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mikro-shi-dnya-recraftai-stvoryuye-vektory-ta-ilyustratsiyi-bez-o/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:51:42 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Створення якісної графіки та векторів тепер не вимагає складного софту.</description>
+    </item>
     <item>
       <title>ViewSonic VX2726: ігровий монітор із частотою 240 Гц за ціною миші</title>
       <link>https://yomaxxxi.github.io/news/viewsonic-vx2726-ihrovyy-monitor-iz-chastotoyu-240-hts-za-tsinoyu/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 13:41:11 +0000</pubDate>
       <category>Техніка</category>
       <description>Обіцяна ініціатива з 15 грудня зіткнулася з фінансовими та організаційними перешкодами в КМДА.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Подвійні батареї Power Bridge</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-podviyni-batareyi-power-bridge/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-podviyni-batareyi-power-bridge/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Ця інженерна фіча у легендарних бізнес-ноутбукахThinkPad дарувала справжню свободу без розетки. Система поєднувала вбудований та другий знімний акумулятор, що забезпечувало до 20 годин автономності.</description>
     </item>
   </channel>
 </rss>
