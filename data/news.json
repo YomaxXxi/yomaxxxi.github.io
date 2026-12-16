@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39619,
+      "slug": "github-perlyna-dnya-shanraisshanclaude-code-best-practice-vycherp",
+      "title": "GitHub-перлина дня: shanraisshan/claude-code-best-practice — вичерпний збірник паттернів від vibe coding до agentic engineering",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-16T09:20:01Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Сучасні AI-агенти пишуть код швидко, але часто хаотично, перетворюючи розробку на «vibe coding». Цей репозиторій закриває біль інженерів, які прагнуть контролювати поведінку Claude Code та будувати надійні агенти.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "github_repo": "shanraisshan/claude-code-best-practice"
+    },
+    {
       "id": 39570,
       "slug": "nothing-os-50-vyklykaye-zatrymky-interfeysu-kompaniya-vzhe-vypusk",
       "title": "Nothing OS 5.0 викликає затримки інтерфейсу: компанія вже випускає виправлення",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Свіже оновлення програмного забезпечення принесло деяким користувачам неприємні проблеми з продуктивністю анімацій.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Дослідник безпеки lostfnm публічно оприлюднив експлойт hotd0g, який дозволяє обходити механізм ізоляції застосунків в iOS. Проблема залишається не вирішеною ще з моменту звернення у липні 2026 року.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Touchstone_Palm.JPG",
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "У 2009 році інженери Palm зробили те, до чого світ доходив більше десятиліття. Їхній культовий девайс Palm Pre магнітно притягувався до підставки Touchstone і одразу починав заряджатись без дротів, перетворюючись на стильтестий приліжковий годинник.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 36801,
-      "slug": "waze-proty-google-maps-chomu-nayshvydshyy-marshrut-ne-zavzhdy-ye-",
-      "title": "Waze проти Google Maps: чому найшвидший маршрут не завжди є найкращим вибором під час заторів",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-11T12:00:58Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/using-waze-google-maps-during-rush-hours-2.jpg",
-      "image_caption": "Матеріали XDA Developers / Офіційний реліз",
-      "summary": "Порівняння популярних навігаторів в Android Auto під час години пік показало чимало цікавих деталей про їхні алгоритми та підхід до побудови шляхів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

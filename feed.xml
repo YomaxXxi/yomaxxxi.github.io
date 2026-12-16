@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:43:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:20:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: shanraisshan/claude-code-best-practice — вичерпний збірник паттернів від vibe coding до agentic engineering</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-shanraisshanclaude-code-best-practice-vycherp/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-shanraisshanclaude-code-best-practice-vycherp/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:20:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Сучасні AI-агенти пишуть код швидко, але часто хаотично, перетворюючи розробку на «vibe coding». Цей репозиторій закриває біль інженерів, які прагнуть контролювати поведінку Claude Code та будувати надійні агенти.</description>
+    </item>
     <item>
       <title>Nothing OS 5.0 викликає затримки інтерфейсу: компанія вже випускає виправлення</title>
       <link>https://yomaxxxi.github.io/news/nothing-os-50-vyklykaye-zatrymky-interfeysu-kompaniya-vzhe-vypusk/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 07:57:31 +0000</pubDate>
       <category>Техніка</category>
       <description>Українські цифрові платформи готуються до масштабних змін у роботі з продавцями завдяки інтеграції державних сервісів.</description>
-    </item>
-    <item>
-      <title>Forward Tree — розширення, що рятує історію вкладок</title>
-      <link>https://yomaxxxi.github.io/news/forward-tree-rozshyrennya-shcho-ryatuye-istoriyu-vkladok/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/forward-tree-rozshyrennya-shcho-ryatuye-istoriyu-vkladok/</guid>
-      <pubDate>Mon, 14 Dec 2026 07:34:19 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Класична кнопка «Вперед» у браузерах часто стає марною, коли ви робите кілька кроків назад і відкриваєте нові посилання. Стандартний алгоритм стирає альтернативні гілки пошуку, змушуючи втрачати важливі результати. Новий проєкт Forward Tree вирішує цю проблему раз і назавжди, фіксуючи кожну відкриту сторінку у вигляді зручного дерева переходів.</description>
     </item>
   </channel>
 </rss>
