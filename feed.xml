@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:40:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:44:58 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ViewSonic VX2726: ігровий монітор із частотою 240 Гц за ціною миші</title>
+      <link>https://yomaxxxi.github.io/news/viewsonic-vx2726-ihrovyy-monitor-iz-chastotoyu-240-hts-za-tsinoyu/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/viewsonic-vx2726-ihrovyy-monitor-iz-chastotoyu-240-hts-za-tsinoyu/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:44:58 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Новий бюджетний монітор від ViewSonic доводить, що висока продуктивність у геймінгу більше не вимагає величезних витрат.</description>
+    </item>
     <item>
       <title>Nvidia Shield 2 засвітився у відкритому коді: що відомо про новинку</title>
       <link>https://yomaxxxi.github.io/news/nvidia-shield-2-zasvityvsya-u-vidkrytomu-kodi-shcho-vidomo-pro-no/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 12:50:28 +0000</pubDate>
       <category>Техніка</category>
       <description>Ця інженерна фіча у легендарних бізнес-ноутбукахThinkPad дарувала справжню свободу без розетки. Система поєднувала вбудований та другий знімний акумулятор, що забезпечувало до 20 годин автономності.</description>
-    </item>
-    <item>
-      <title>Apple готує три нові MacBook Pro на 2027 рік: що відомо про майбутній реліз</title>
-      <link>https://yomaxxxi.github.io/news/apple-hotuye-try-novi-macbook-pro-na-2027-rik-shcho-vidomo-pro-ma/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-hotuye-try-novi-macbook-pro-na-2027-rik-shcho-vidomo-pro-ma/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:26:14 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Інсайдерські звіти розкривають агресивні плани компанії на наступний рік, які принесуть суттєві зміни у лінійку професійних ноутбуків.</description>
     </item>
   </channel>
 </rss>

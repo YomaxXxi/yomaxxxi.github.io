@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39913,
+      "slug": "viewsonic-vx2726-ihrovyy-monitor-iz-chastotoyu-240-hts-za-tsinoyu",
+      "title": "ViewSonic VX2726: ігровий монітор із частотою 240 Гц за ціною миші",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-16T14:44:58Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://cdn.mos.cms.futurecdn.net/eaaWaPwsF34dEi6UkRHVwG-1280-80.jpg",
+      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
+      "summary": "Новий бюджетний монітор від ViewSonic доводить, що висока продуктивність у геймінгу більше не вимагає величезних витрат.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39841,
       "slug": "nvidia-shield-2-zasvityvsya-u-vidkrytomu-kodi-shcho-vidomo-pro-no",
       "title": "Nvidia Shield 2 засвітився у відкритому коді: що відомо про новинку",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
       "summary": "Легендарна медіаприставка від Nvidia, здавалося б, залишилася без наступників із 2019 року, проте новий витік вказує на розробку довгоочікуваного пристрою.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Експерименти показали, що сучасні штучні інтелекти здатні зчитувати пін-коди смартфонів через звичайну веб-камеру ноутбука, аналізуючи рухи рук.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/b/e/337947/be7e3e62b8a0d4d64e7becf6cb39e07d.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Співзасновник Microsoft попереджає про новий рівень загроз: найближчим часом цифровій інфраструктурі доведеться зіткнутися з безпрецедентною хвилею автоматизованих зламів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37213,
-      "slug": "proshchavay-nvidia-broadcast-yak-nalashtuvaty-bezkoshtovni-vst-pl",
-      "title": "Прощавай, Nvidia Broadcast: як налаштувати безкоштовні VST-плагіни заради ідеального голосу",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-12T05:02:15Z",
-      "date_formatted": "12 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/akg-c44-lyra-feature-image.jpg",
-      "image_caption": "Матеріали XDA Developers / Офіційний реліз",
-      "summary": "Багато користувачів скаржаться на роботітизований звук та металевий відтінок через популярні AI-фільтри. Автор оригінальної статті вирішив відмовитися від ресурсомісткого софту на користь кастомного ланцюжка з безкоштовних інструментів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
