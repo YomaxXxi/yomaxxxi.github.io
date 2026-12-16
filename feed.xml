@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:50:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:40:55 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nvidia Shield 2 засвітився у відкритому коді: що відомо про новинку</title>
+      <link>https://yomaxxxi.github.io/news/nvidia-shield-2-zasvityvsya-u-vidkrytomu-kodi-shcho-vidomo-pro-no/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nvidia-shield-2-zasvityvsya-u-vidkrytomu-kodi-shcho-vidomo-pro-no/</guid>
+      <pubDate>Wed, 16 Dec 2026 13:40:55 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Легендарна медіаприставка від Nvidia, здавалося б, залишилася без наступників із 2019 року, проте новий витік вказує на розробку довгоочікуваного пристрою.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Фізичний трипозиційний перемикач звуку</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-fizychnyy-trypozytsiynyy-peremykach/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 12:26:14 +0000</pubDate>
       <category>Техніка</category>
       <description>Інсайдерські звіти розкривають агресивні плани компанії на наступний рік, які принесуть суттєві зміни у лінійку професійних ноутбуків.</description>
-    </item>
-    <item>
-      <title>NVIDIA очолила рейтинг найбажаніших роботодавців серед українських айтівців</title>
-      <link>https://yomaxxxi.github.io/news/nvidia-ocholyla-reytynh-naybazhanishykh-robotodavtsiv-sered-ukray/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nvidia-ocholyla-reytynh-naybazhanishykh-robotodavtsiv-sered-ukray/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:20:16 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Сьогодні українське IT-спільнота отримало результати свіжого дослідження брендів tech-роботодавців від DOU та Employer Branding Community. Головною сенсацією стало те, що американський гігант NVIDIA вирвався на перше місце, обійшовши локальних улюбленців ринку.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39841,
+      "slug": "nvidia-shield-2-zasvityvsya-u-vidkrytomu-kodi-shcho-vidomo-pro-no",
+      "title": "Nvidia Shield 2 засвітився у відкритому коді: що відомо про новинку",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-16T13:40:55Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://cdn.mos.cms.futurecdn.net/Gws6NqtMvNXZKEr4PnFGeD-2034-80.jpg",
+      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
+      "summary": "Легендарна медіаприставка від Nvidia, здавалося б, залишилася без наступників із 2019 року, проте новий витік вказує на розробку довгоочікуваного пристрою.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39785,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-fizychnyy-trypozytsiynyy-peremykach",
       "title": "Технології, які ми втратили: Фізичний трипозиційний перемикач звуку",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Компанія береться за завдання, якими традиційним фармацевтичним гігантам займатися економічно невигідно.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Компанія GitHub викотила новий браузерний інструмент GitHub Noodles, який об'єднує планування проєктів, створення прототипів та фіксацію технічних рішень безпосередньо поруч із кодом.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/akg-c44-lyra-feature-image.jpg",
       "image_caption": "Матеріали XDA Developers / Офіційний реліз",
       "summary": "Багато користувачів скаржаться на роботітизований звук та металевий відтінок через популярні AI-фільтри. Автор оригінальної статті вирішив відмовитися від ресурсомісткого софту на користь кастомного ланцюжка з безкоштовних інструментів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37223,
-      "slug": "google-vypustyla-masshtabne-onovlennya-dlya-fitnes-trekera-fitbit",
-      "title": "Google випустила масштабне оновлення для фітнес-трекера Fitbit Air",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-12T04:00:46Z",
-      "date_formatted": "12 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/google-fitbit-air-update/-952x498w6/gsmarena_00.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Популярний безекранний трекер отримав свіже програмне забезпечення, яке суттєво розширює спортивні можливості та покращує точність вимірювань під час тренувань.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
