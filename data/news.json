@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39624,
+      "slug": "github-predstavyla-noodles-spilnyy-prostir-dlya-rozrobnykiv-ta-sh",
+      "title": "GitHub представила Noodles: спільний простір для розробників та ШІ-агентів",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-16T09:57:27Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/24/50/31/52/derived/901e5d61c15aaab5d5b3571e92430404.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Компанія GitHub викотила новий браузерний інструмент GitHub Noodles, який об'єднує планування проєктів, створення прототипів та фіксацію технічних рішень безпосередньо поруч із кодом.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39619,
       "slug": "github-perlyna-dnya-shanraisshanclaude-code-best-practice-vycherp",
       "title": "GitHub-перлина дня: shanraisshan/claude-code-best-practice — вичерпний збірник паттернів від vibe coding до agentic engineering",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Сучасні AI-агенти пишуть код швидко, але часто хаотично, перетворюючи розробку на «vibe coding». Цей репозиторій закриває біль інженерів, які прагнуть контролювати поведінку Claude Code та будувати надійні агенти.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/shanraisshan/claude-code-best-practice",
       "github_repo": "shanraisshan/claude-code-best-practice"
@@ -59,7 +80,7 @@
       "summary": "Екосистема локальних мовних моделей стрімко розвивається, і користувачі все частіше шукають зручні способи взаємодії з власним «залізом» поза межами комп'ютера. Новий проєкт LocalGPT пропонує повноцінний мобільний інтерфейс, що повністю повторює знайомий досвід роботи з хмарними чатами, але працює виключно з локальними серверами на вашому ПК.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/yazinsai/localgpt",
       "github_repo": "yazinsai/localgpt"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-wallet-ios-27-red-bg.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Еволюція Apple Wallet давно вийшла за межі звичайного сховища банківських карток. Сьогодні застосунок активно використовується для розблокування авто, керування розумним будинком, відстеження рейсів та посилок.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 36848,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-palm-touchstone-ta-webos",
-      "title": "Технології, які ми втратили: Palm Touchstone та WebOS",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-11T12:51:40Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Touchstone_Palm.JPG",
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "У 2009 році інженери Palm зробили те, до чого світ доходив більше десятиліття. Їхній культовий девайс Palm Pre магнітно притягувався до підставки Touchstone і одразу починав заряджатись без дротів, перетворюючись на стильтестий приліжковий годинник.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

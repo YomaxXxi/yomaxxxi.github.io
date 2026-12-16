@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:20:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:57:27 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub представила Noodles: спільний простір для розробників та ШІ-агентів</title>
+      <link>https://yomaxxxi.github.io/news/github-predstavyla-noodles-spilnyy-prostir-dlya-rozrobnykiv-ta-sh/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-predstavyla-noodles-spilnyy-prostir-dlya-rozrobnykiv-ta-sh/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:57:27 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Компанія GitHub викотила новий браузерний інструмент GitHub Noodles, який об&#x27;єднує планування проєктів, створення прототипів та фіксацію технічних рішень безпосередньо поруч із кодом.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: shanraisshan/claude-code-best-practice — вичерпний збірник паттернів від vibe coding до agentic engineering</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-shanraisshanclaude-code-best-practice-vycherp/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 09:03:45 +0000</pubDate>
       <category>Геймінг</category>
       <description>Користувачі консолей Microsoft зіткнулися з масовими блокуваннями через ігрові ачівки у грі Grand Theft Auto VI, але компанія вже вирішила проблему та знімає обмеження.</description>
-    </item>
-    <item>
-      <title>Маркетплейси інтегрують перевірку продавців через «Дію»: що важливо знати</title>
-      <link>https://yomaxxxi.github.io/news/marketpleysy-intehruyut-perevirku-prodavtsiv-cherez-diyu-shcho-va/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/marketpleysy-intehruyut-perevirku-prodavtsiv-cherez-diyu-shcho-va/</guid>
-      <pubDate>Mon, 14 Dec 2026 07:57:31 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Українські цифрові платформи готуються до масштабних змін у роботі з продавцями завдяки інтеграції державних сервісів.</description>
     </item>
   </channel>
 </rss>
