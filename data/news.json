@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39570,
+      "slug": "nothing-os-50-vyklykaye-zatrymky-interfeysu-kompaniya-vzhe-vypusk",
+      "title": "Nothing OS 5.0 викликає затримки інтерфейсу: компанія вже випускає виправлення",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-16T08:43:49Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2025/07/IMG_20250724_151834-scaled.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Свіже оновлення програмного забезпечення принесло деяким користувачам неприємні проблеми з продуктивністю анімацій.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39571,
       "slug": "localgpt-mobilnyy-dodatok-u-styli-chatgpt-dlya-vashykh-vlasnykh-l",
       "title": "LocalGPT: мобільний додаток у стилі ChatGPT для ваших власних локальних LLM-моделей",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Екосистема локальних мовних моделей стрімко розвивається, і користувачі все частіше шукають зручні способи взаємодії з власним «залізом» поза межами комп'ютера. Новий проєкт LocalGPT пропонує повноцінний мобільний інтерфейс, що повністю повторює знайомий досвід роботи з хмарними чатами, але працює виключно з локальними серверами на вашому ПК.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/yazinsai/localgpt",
       "github_repo": "yazinsai/localgpt"
@@ -59,7 +80,7 @@
       "summary": "Довгоочікувана можливість плавно змішувати треки почала з'являтися у користувачів додатку.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/using-waze-google-maps-during-rush-hours-2.jpg",
       "image_caption": "Матеріали XDA Developers / Офіційний реліз",
       "summary": "Порівняння популярних навігаторів в Android Auto під час години пік показало чимало цікавих деталей про їхні алгоритми та підхід до побудови шляхів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 36770,
-      "slug": "fromsoftware-anonsuvala-armored-core-prisoners-vigil-masshtabna-e",
-      "title": "FromSoftware анонсувала Armored Core Prisoner's Vigil: масштабна еволюція культової серії мехів",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-11T10:53:40Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/0/5/337829/0569d952ef241e81d6b18e60e9ee04d0.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Студія FromSoftware під час The Game Awards 2026 представила свій новий амбітний проєкт Armored Core Prisoner's Vigil, реліз якого заплановано на 2027 рік для PlayStation 5, Xbox Series X|S та ПК у Steam.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
