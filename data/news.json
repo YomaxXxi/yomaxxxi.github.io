@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39989,
+      "slug": "github-perlyna-dnya-gofiberfiber-nadshvydkyy-vebfreymvork-dlya-go",
+      "title": "GitHub-перлина дня: gofiber/fiber — надшвидкий вебфреймворк для Go, створений на базі Fasthttp та натхненний культовим Express.js",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-16T15:50:01Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/gofiber/fiber",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Розробники на Go часто стикаються з дилемою: стандартний net/http простий, але потребує багато бойлерплейту для створення повноцінного API, а важкі фреймворки роздувають бізнес-логіку. Fiber закриває цей біль, пропонуючи знайомий синтаксис Express із Node.js, але на надпотужному рушії Fasthttp.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/gofiber/fiber",
+      "github_repo": "gofiber/fiber"
+    },
+    {
       "id": 39922,
       "slug": "mikro-shi-dnya-recraftai-stvoryuye-vektory-ta-ilyustratsiyi-bez-o",
       "title": "Мікро-ШІ дня: Recraft.ai — створює вектори та ілюстрації без обмежень",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
       "summary": "Створення якісної графіки та векторів тепер не вимагає складного софту.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Легендарна медіаприставка від Nvidia, здавалося б, залишилася без наступників із 2019 року, проте новий витік вказує на розробку довгоочікуваного пристрою.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1234,27 +1255,6 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Сучасні розробники та фахівці з автоматизації постійно стикаються з проблемою непередбачуваних витрат під час вебскрейпінгу. Особливо болючим це стає при роботі з великими масивами даних, коли бюджети зливаються на порожні, блоковані чи нульові результати. Новий проєкт на ринку пропонує принципово іншу модель монетизації та архітектури, яка повністю усуває цей фінансовий ризик.",
       "reading_time": "3 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37257,
-      "slug": "chipy-exynos-povertayutsya-chomu-samsung-znovu-robyt-stavku-na-vl",
-      "title": "Чіпи Exynos повертаються: чому Samsung знову робить ставку на власні процесори",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-12T07:33:13Z",
-      "date_formatted": "12 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-exynos-more-appealing/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Зростання цін на ринку мобільного «заліза» змушує технологічних гейнтів переглядати свої стратегії закупівель.",
-      "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
       "github_url": null,

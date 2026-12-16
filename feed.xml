@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:51:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:50:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: gofiber/fiber — надшвидкий вебфреймворк для Go, створений на базі Fasthttp та натхненний культовим Express.js</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-gofiberfiber-nadshvydkyy-vebfreymvork-dlya-go/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-gofiberfiber-nadshvydkyy-vebfreymvork-dlya-go/</guid>
+      <pubDate>Wed, 16 Dec 2026 15:50:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Розробники на Go часто стикаються з дилемою: стандартний net/http простий, але потребує багато бойлерплейту для створення повноцінного API, а важкі фреймворки роздувають бізнес-логіку. Fiber закриває цей біль, пропонуючи знайомий синтаксис Express із Node.js, але на надпотужному рушії Fasthttp.</description>
+    </item>
     <item>
       <title>Мікро-ШІ дня: Recraft.ai — створює вектори та ілюстрації без обмежень</title>
       <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-recraftai-stvoryuye-vektory-ta-ilyustratsiyi-bez-o/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 14:51:32 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Користувачі Arc Browser масово шукають легкі та швидкі альтернативи через складність і важкість останніх оновлень. Цей нативний браузер для macOS створений спеціально для того, щоб надати мінімалістичний інтерфейс та максимальну швидкість без зайвого навантаження на систему.</description>
-    </item>
-    <item>
-      <title>Безплатний проїзд у Києві: реальність зіткнулася з бюрократією</title>
-      <link>https://yomaxxxi.github.io/news/bezplatnyy-proyizd-u-kyyevi-realnist-zitknulasya-z-byurokratiyeyu/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/bezplatnyy-proyizd-u-kyyevi-realnist-zitknulasya-z-byurokratiyeyu/</guid>
-      <pubDate>Mon, 14 Dec 2026 13:41:11 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Обіцяна ініціатива з 15 грудня зіткнулася з фінансовими та організаційними перешкодами в КМДА.</description>
     </item>
   </channel>
 </rss>
