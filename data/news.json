@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39571,
+      "slug": "localgpt-mobilnyy-dodatok-u-styli-chatgpt-dlya-vashykh-vlasnykh-l",
+      "title": "LocalGPT: мобільний додаток у стилі ChatGPT для ваших власних локальних LLM-моделей",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-16T07:49:06Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://repository-images.githubusercontent.com/1497306300/7b105776-a429-4a35-9849-5ad702d8b8e8",
+      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
+      "summary": "Екосистема локальних мовних моделей стрімко розвивається, і користувачі все частіше шукають зручні способи взаємодії з власним «залізом» поза межами комп'ютера. Новий проєкт LocalGPT пропонує повноцінний мобільний інтерфейс, що повністю повторює знайомий досвід роботи з хмарними чатами, але працює виключно з локальними серверами на вашому ПК.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/yazinsai/localgpt",
+      "github_repo": "yazinsai/localgpt"
+    },
+    {
       "id": 39540,
       "slug": "apple-misyatsyamy-ihnoruye-krytychnu-vrazlyvist-v-ios-doslidnyk-o",
       "title": "Apple місяцями ігнорує критичну вразливість в iOS: дослідник опублікував експлойт",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Дослідник безпеки lostfnm публічно оприлюднив експлойт hotd0g, який дозволяє обходити механізм ізоляції застосунків в iOS. Проблема залишається не вирішеною ще з моменту звернення у липні 2026 року.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Випущено свіже оновлення iOS 27.3, яке принесло одразу дві суттєві зміни для екосистеми розумного дому, роблячи керування пристроями значно гнучкішим.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://img.mezha.ua/mezha/images/doc/0/5/337829/0569d952ef241e81d6b18e60e9ee04d0.jpeg",
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Студія FromSoftware під час The Game Awards 2026 представила свій новий амбітний проєкт Armored Core Prisoner's Vigil, реліз якого заплановано на 2027 рік для PlayStation 5, Xbox Series X|S та ПК у Steam.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 36708,
-      "slug": "peanuts-native-020-emulyator-nintendo-switch-prynosyt-red-dead-re",
-      "title": "Peanuts Native 0.2.0: емулятор Nintendo Switch приносить Red Dead Redemption на Android",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-11T09:38:59Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.androidauthority.com/wp-content/uploads/2022/05/Nintendo-Switch-Header-17.jpg",
-      "image_caption": "Матеріали Android Authority / Офіційний реліз",
-      "summary": "Вийшло масове оновлення відкритому проєкту Peanuts Native версії 0.2.0 (кодова назва Peanut Butter), яке перетворює ігри з консолі Nintendo Switch на нативні застосунки для Android-пристроїв.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
