@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39751,
+      "slug": "anthropic-spryamuye-model-claude-na-poshuk-likiv-proty-ridkisnykh",
+      "title": "Anthropic спрямує модель Claude на пошук ліків проти рідкісних хвороб",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-16T12:13:23Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/63/56/26/75/derived/2f6b3be5cb53421fe16a7e78313f60ed.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Компанія береться за завдання, якими традиційним фармацевтичним гігантам займатися економічно невигідно.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39681,
       "slug": "nova-zahroza-bezpetsi-yak-shi-rozhaduye-paroli-iphone-za-rukhom-v",
       "title": "Нова загроза безпеці: як ШІ розгадує паролі iPhone за рухом великого пальця",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Експерименти показали, що сучасні штучні інтелекти здатні зчитувати пін-коди смартфонів через звичайну веб-камеру ноутбука, аналізуючи рухи рук.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Сучасні AI-агенти пишуть код швидко, але часто хаотично, перетворюючи розробку на «vibe coding». Цей репозиторій закриває біль інженерів, які прагнуть контролювати поведінку Claude Code та будувати надійні агенти.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/shanraisshan/claude-code-best-practice",
       "github_repo": "shanraisshan/claude-code-best-practice"
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/cloudflare/security-audit-skill",
       "github_repo": "cloudflare/security-audit-skill"
-    },
-    {
-      "id": 36956,
-      "slug": "mikro-shi-dnya-otterai-avtomatychnyy-zapys-ta-konspektuvannya-zus",
-      "title": "Мікро-ШІ дня: Otter.ai — автоматичний запис та конспектування зустрічей",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-11T14:52:11Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.prod.website-files.com/618e9316785b3582a5178502/67dd5a945aeed07e329d4e10_fb6d82f0792801a1a0d814599859e23e_og-image-otter-optim.jpg",
-      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
-      "summary": "Зустрічі в Zoom та Google Meet забирають стільки часу, що на саму роботу його майже не залишається? Цей інструмент повністю позбавляє вас необхідності вести конспекти вручну, фіксуючи кожне слово та генеруючи чіткі підсумки з подальшими задачами за кілька кліків.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }

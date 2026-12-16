@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:04:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:13:23 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic спрямує модель Claude на пошук ліків проти рідкісних хвороб</title>
+      <link>https://yomaxxxi.github.io/news/anthropic-spryamuye-model-claude-na-poshuk-likiv-proty-ridkisnykh/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/anthropic-spryamuye-model-claude-na-poshuk-likiv-proty-ridkisnykh/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:13:23 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Компанія береться за завдання, якими традиційним фармацевтичним гігантам займатися економічно невигідно.</description>
+    </item>
     <item>
       <title>Нова загроза безпеці: як ШІ розгадує паролі iPhone за рухом великого пальця</title>
       <link>https://yomaxxxi.github.io/news/nova-zahroza-bezpetsi-yak-shi-rozhaduye-paroli-iphone-za-rukhom-v/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 10:08:10 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Google розробляє експериментальний інструмент apksim, який дозволяє запускати додатки Android 17 напряму в окремих вікнах на Apple Silicon Mac та Linux без важких віртуальних машин.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: Genymobile/scrcpy — потужний інструмент для керування Android-пристроями з ПК, який замінює закриті платні аналоги</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-genymobilescrcpy-potuzhnyy-instrument-dlya-ke/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-genymobilescrcpy-potuzhnyy-instrument-dlya-ke/</guid>
-      <pubDate>Mon, 14 Dec 2026 09:20:01 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Розробники та тестувальники часто стикаються з болем відсутності швидкого та безшовного дублювання екрана смартфона на ПК. Комерційні утиліти просять підписку або впроваджують рекламу. Scrcpy вирішує це на сто відсотків, забезпечуючи нативне виведення екрана та керування через мишу і клавіатуру без жодних додатків на телефоні.</description>
     </item>
   </channel>
 </rss>
