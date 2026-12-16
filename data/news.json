@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39540,
+      "slug": "apple-misyatsyamy-ihnoruye-krytychnu-vrazlyvist-v-ios-doslidnyk-o",
+      "title": "Apple місяцями ігнорує критичну вразливість в iOS: дослідник опублікував експлойт",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-16T07:27:15Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/5/5/338424/55d738a579dcf6b1128355d472c05a71.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Дослідник безпеки lostfnm публічно оприлюднив експлойт hotd0g, який дозволяє обходити механізм ізоляції застосунків в iOS. Проблема залишається не вирішеною ще з моменту звернення у липні 2026 року.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39519,
       "slug": "youtube-music-nareshti-otrymuye-funktsiyu-crossfade",
       "title": "YouTube Music нарешті отримує функцію crossfade",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Довгоочікувана можливість плавно змішувати треки почала з'являтися у користувачів додатку.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Проєкт закриває біль розробників та ентузіастів, які шукають єдиний уніфікований інтерфейс для роботи з різними типами медіаконтенту без зайвої реклами та трекерів. Це потужна альтернатива закритим платним веб-платформам і зграям небезпечних мобільних додатків.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/twobirdsfly/Hentai-Park",
       "github_repo": "twobirdsfly/Hentai-Park"
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 36713,
-      "slug": "github-perlyna-dnya-dietrichgebertponytail-ahentnyy-skil-yakyy-zm",
-      "title": "GitHub-перлина дня: DietrichGebert/ponytail — Агентний скіл, який змушує ШІ мислити як найлінивіший сеньйор: пише втричі менше коду, але покриває все тестами!",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-11T09:20:01Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/DietrichGebert/ponytail",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Сучасні ШІ-агенти (Claude Code, Cursor тощо) мають погану звичку: пишуть надто багато зайвого коду, тягнуть важкі NPM-пакети заради банальних речей і роздувають проєкти. Ponytail перетворює вашого ШІ-агента на досвідченого лінивого тімліда з хвостиком, який знає кожну бібліотеку в репо і каже одне слово: «Нащо?».",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/DietrichGebert/ponytail",
-      "github_repo": "DietrichGebert/ponytail"
     }
   ]
 }

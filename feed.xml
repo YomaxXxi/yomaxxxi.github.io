@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:06:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:27:15 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apple місяцями ігнорує критичну вразливість в iOS: дослідник опублікував експлойт</title>
+      <link>https://yomaxxxi.github.io/news/apple-misyatsyamy-ihnoruye-krytychnu-vrazlyvist-v-ios-doslidnyk-o/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-misyatsyamy-ihnoruye-krytychnu-vrazlyvist-v-ios-doslidnyk-o/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:27:15 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Дослідник безпеки lostfnm публічно оприлюднив експлойт hotd0g, який дозволяє обходити механізм ізоляції застосунків в iOS. Проблема залишається не вирішеною ще з моменту звернення у липні 2026 року.</description>
+    </item>
     <item>
       <title>YouTube Music нарешті отримує функцію crossfade</title>
       <link>https://yomaxxxi.github.io/news/youtube-music-nareshti-otrymuye-funktsiyu-crossfade/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 16:52:51 +0000</pubDate>
       <category>Техніка</category>
       <description>Запуск сервісу безпілотних таксі Tesla Cybercab у Маямі 10 грудня 2026 року ознаменувався курйозним інцидентом. Пасажир роботаксі застряг посеред дороги через звичайного кота.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: shiyu-coder/Kronos — перша відкрита базова модель для фінансових ринків та аналізу свічок, що замінює дорогі пропрієтарні квант-платформи!</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-shiyu-coderkronos-persha-vidkryta-bazova-mode/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-shiyu-coderkronos-persha-vidkryta-bazova-mode/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:50:05 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Фінансові ринки славляться високим рівнем шуму та складністю прогнозування. Класичні моделі часових рядів часто падають на реальних даних. Kronos закриває цей біль, пропонуючи повноцінну foundation-модель для K-line (OHLCV) свічок, натреновану на біржах з усього світу. Проєкт стрімко увірвався в тренди та прийнятий на AAAI 2026.</description>
     </item>
   </channel>
 </rss>
