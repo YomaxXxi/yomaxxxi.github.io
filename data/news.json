@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 39785,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-fizychnyy-trypozytsiynyy-peremykach",
+      "title": "Технології, які ми втратили: Фізичний трипозиційний перемикач звуку",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-16T12:50:27Z",
+      "date_formatted": "16 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Заходите на нараду чи до кінотеатру — сунули руку в кишеню, клацнули важіль і пальцем чітко відчули, що телефон гарантовано замовк. Жодних зайвих рухів, розблокувань екрана чи заглядання в шторку налаштувань. Інженери створили ідеальний тактильний інтерфейс, який дарував абсолютний контроль над гаджетом в будь-якій ситуації наосліп.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39751,
       "slug": "anthropic-spryamuye-model-claude-na-poshuk-likiv-proty-ridkisnykh",
       "title": "Anthropic спрямує модель Claude на пошук ліків проти рідкісних хвороб",
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 37017,
-      "slug": "github-perlyna-dnya-cloudflaresecurity-audit-skill-ahent-bezpeky-",
-      "title": "GitHub-перлина дня: cloudflare/security-audit-skill — Агент безпеки для кодової бази, який замінює дорогих audit-експертів та перетворює ваш ШІ на сек'юрити-аудитора",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-11T15:50:49Z",
-      "date_formatted": "11 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Перевірка безпеки великих проєктів завжди влітає в копієчку — комерційні SaaS-сканери та послуги аудиторів коштують тисячі доларів. Цей інструмент від Cloudflare закриває біль пошуку вразливостей ще на етапі CI.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/cloudflare/security-audit-skill",
-      "github_repo": "cloudflare/security-audit-skill"
     }
   ]
 }

@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:13:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:50:27 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Фізичний трипозиційний перемикач звуку</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-fizychnyy-trypozytsiynyy-peremykach/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-fizychnyy-trypozytsiynyy-peremykach/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:50:27 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Заходите на нараду чи до кінотеатру — сунули руку в кишеню, клацнули важіль і пальцем чітко відчули, що телефон гарантовано замовк. Жодних зайвих рухів, розблокувань екрана чи заглядання в шторку налаштувань. Інженери створили ідеальний тактильний інтерфейс, який дарував абсолютний контроль над гаджетом в будь-якій ситуації наосліп.</description>
+    </item>
     <item>
       <title>Anthropic спрямує модель Claude на пошук ліків проти рідкісних хвороб</title>
       <link>https://yomaxxxi.github.io/news/anthropic-spryamuye-model-claude-na-poshuk-likiv-proty-ridkisnykh/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 11:20:16 +0000</pubDate>
       <category>Техніка</category>
       <description>Сьогодні українське IT-спільнота отримало результати свіжого дослідження брендів tech-роботодавців від DOU та Employer Branding Community. Головною сенсацією стало те, що американський гігант NVIDIA вирвався на перше місце, обійшовши локальних улюбленців ринку.</description>
-    </item>
-    <item>
-      <title>Google випускає apksim: запуск додатків Android на Mac без емулятора</title>
-      <link>https://yomaxxxi.github.io/news/google-vypuskaye-apksim-zapusk-dodatkiv-android-na-mac-bez-emulya/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-vypuskaye-apksim-zapusk-dodatkiv-android-na-mac-bez-emulya/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:08:10 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Google розробляє експериментальний інструмент apksim, який дозволяє запускати додатки Android 17 напряму в окремих вікнах на Apple Silicon Mac та Linux без важких віртуальних машин.</description>
     </item>
   </channel>
 </rss>
