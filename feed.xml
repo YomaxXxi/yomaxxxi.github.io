@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:53:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:50:00 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: aquasecurity/trivy — Універсальний сканер безпеки контейнерів, Kubernetes та IaC, що замінює дорогі комерційні SaaS-рішення з аудит-безпеки</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-aquasecuritytrivy-universalnyy-skaner-bezpeky/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-aquasecuritytrivy-universalnyy-skaner-bezpeky/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:50:00 +0000</pubDate>
+      <category>Open Source</category>
+      <description>У сучасній розробці критично важливо знаходити вразливості до того, як вони потраплять у продакшен. Trivy закриває головний біль DevOps-інженерів та розробників, забезпечуючи комплексний аудит безпеки всього стека.</description>
+    </item>
     <item>
       <title>iOS 27.3: оновлення Apple Photos та нові масові функції Siri</title>
       <link>https://yomaxxxi.github.io/news/ios-273-onovlennya-apple-photos-ta-novi-masovi-funktsiyi-siri/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 14:22:59 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Цей інструмент економить час на розшифровку довгих лекцій, нарад чи інтерв&#x27;ю. За кілька хвилин ви отримаєте не просто текст «слово в слово», а чіткі тези та список завдань.</description>
-    </item>
-    <item>
-      <title>Київстар запустив тестування месенджерів і мап через Starlink на iPhone: як це працює</title>
-      <link>https://yomaxxxi.github.io/news/kyyivstar-zapustyv-testuvannya-mesendzheriv-i-map-cherez-starlink/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/kyyivstar-zapustyv-testuvannya-mesendzheriv-i-map-cherez-starlink/</guid>
-      <pubDate>Tue, 15 Dec 2026 13:41:20 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Київстар розпочала тестування нового режиму Light Data через супутникову технологію Starlink Direct to Cell для власників смартфонів від Apple. Тепер користувачі зможуть виходити в мережу в місцях повного відсутності звичайного мобільного покриття.</description>
     </item>
   </channel>
 </rss>

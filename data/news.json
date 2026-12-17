@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 40777,
+      "slug": "github-perlyna-dnya-aquasecuritytrivy-universalnyy-skaner-bezpeky",
+      "title": "GitHub-перлина дня: aquasecurity/trivy — Універсальний сканер безпеки контейнерів, Kubernetes та IaC, що замінює дорогі комерційні SaaS-рішення з аудит-безпеки",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-17T15:50:00Z",
+      "date_formatted": "17 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/aquasecurity/trivy",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "У сучасній розробці критично важливо знаходити вразливості до того, як вони потраплять у продакшен. Trivy закриває головний біль DevOps-інженерів та розробників, забезпечуючи комплексний аудит безпеки всього стека.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/aquasecurity/trivy",
+      "github_repo": "aquasecurity/trivy"
+    },
+    {
       "id": 40615,
       "slug": "ios-273-onovlennya-apple-photos-ta-novi-masovi-funktsiyi-siri",
       "title": "iOS 27.3: оновлення Apple Photos та нові масові функції Siri",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Apple випустила оновлення iOS 27.3, яке принесло потужне покращення для застосунку Apple Photos та можливостей штучного інтелекту Siri.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -101,7 +122,7 @@
       "summary": "Реліз GTA VI відкрив для геймерів не лише кримінальний світ, а й неймовірні можливості для творчості завдяки інструменту Photo Studio.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/KeygraphHQ/shannon",
       "github_repo": "KeygraphHQ/shannon"
-    },
-    {
-      "id": 37647,
-      "slug": "router-sentinel-audyt-openminion-0126-remote-mcp-ta-x402-api",
-      "title": "Router Sentinel: аудит OpenMinion 0.1.26, Remote MCP та X402 API",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-13T09:32:25Z",
-      "date_formatted": "13 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/ebffbdc5f1338ec8f2640b1ee1f09fec1d448fdb7ede27c305ad193b253f43c2/buibuibui9527/cortensor-router-sentinel",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "В індустрії автономних ШІ-агентів та децентралізованих обчислень безпека зовнішніх ендпоїнтів стає критичним елементом архітектури. Інженери представили спеціалізований мульти-інструмент Router Sentinel, розв'язуючи завдання перевірки інфраструктури Cortensor Hackathon #5. Реліз фокусується на аудиті шлюзів та серверів без ризику несанкціонованих змін у робочих середовищах.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/buibuibui9527/cortensor-router-sentinel",
-      "github_repo": "buibuibui9527/cortensor-router-sentinel"
     }
   ]
 }
