@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 40554,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-fizychni-trekboly-ta-optychni-trekp",
+      "title": "Технології, які ми втратили: Фізичні трекболи та оптичні трекпади",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-17T12:50:28Z",
+      "date_formatted": "17 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Пам'ятаєте часи, коли щоб виправити одну літеру в слові, не треба було тицяти пальцем у хаос екрана? У золоту еру BlackBerry та HTC інженери подарували нам крихітні кульки навігації та оптичні сенсори, які змінили все.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 40526,
       "slug": "gta-vi-chomu-virtualna-fotohrafiya-stala-holovnoyu-maniyeyu-hravt",
       "title": "GTA VI: чому віртуальна фотографія стала головною манією гравців",
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/BaaRai/ARTEX",
       "github_repo": "BaaRai/ARTEX"
-    },
-    {
-      "id": 37414,
-      "slug": "yak-nalashtuvaty-storonniy-menedzher-paroliv-na-iphone-zamist-icl",
-      "title": "Як налаштувати сторонній менеджер паролів на iPhone замість iCloud Keychain",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-12T14:23:03Z",
-      "date_formatted": "12 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
-      "summary": "Цей гайд допоможе вам повністю перейти на сторонній менеджер паролів (наприклад, Bitwarden або 1Password) та налаштувати його так, щоб iPhone автоматично підставляв дані з нової програми замість вбудованого сховища Apple.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
