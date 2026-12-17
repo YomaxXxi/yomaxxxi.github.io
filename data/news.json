@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 40457,
+      "slug": "one-ui-95-hotuye-osoblyvyy-interfeys-dlya-ai-beta-versiya-mistyt-",
+      "title": "One UI 9.5 готує особливий інтерфейс для AI: бета-версія містить список із 20 агентів",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-17T11:06:07Z",
+      "date_formatted": "17 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/All-the-apps-on-Samsung-Galaxy-S26-Ultra.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Samsung активно готує програмне забезпечення для майбутніх пристроїв, адаптуючи систему під взаємодію зі штучним інтелектом. У новій бета-версії інтерфейсу з'явилися згадки спеціальних сповіщень для популярних нейромереж.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 40412,
       "slug": "openai-khoche-skhovaty-skladnist-shi-ahentiv-za-yedynym-interfeys",
       "title": "OpenAI хоче сховати складність ШІ-агентів за єдиним інтерфейсом ChatGPT",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Компанія готується кардинально змінити підхід до взаємодії зі штучним інтелектом, об'єднавши складні агентські інструменти в єдиному та знайомому кожному інтерфейсі ChatGPT.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія Realme готує до виходу першу Ultra-модель у своїй номерній серії, зробивши головний акцент на мовимо геймінгу та мобільному кіберспорті.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Одна з найгучніших новин індустрії — запропоноване злиття між SpaceX та Tesla було несподівано скасоване прямо перед тим, як ринок очікував офіційного анонсу.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37347,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-povorotna-motoryzovana-kamera",
-      "title": "Технології, які ми втратили: Поворотна моторизована камера",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-12T12:50:29Z",
-      "date_formatted": "12 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "Ця розробка перевернула уявлення про мобільну зйомку. Замість компромісних фронталок інженери запропонували геніальне рішення: єдиний блок топових сенсорів основної камери обертався за допомогою крокового мотора. Селфі, влоги та стріми нарештізнімалися на головну оптику найвищої якості. Тримаєш девайс нерухомо — і він сам повільно робить панораму, ідеально склеюючи кадр. Жодних чубчиків, дірок чи піддекранних плям на дисплеї, лише чистий бездоганний екран.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

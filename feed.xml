@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:59:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:06:07 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>One UI 9.5 готує особливий інтерфейс для AI: бета-версія містить список із 20 агентів</title>
+      <link>https://yomaxxxi.github.io/news/one-ui-95-hotuye-osoblyvyy-interfeys-dlya-ai-beta-versiya-mistyt-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/one-ui-95-hotuye-osoblyvyy-interfeys-dlya-ai-beta-versiya-mistyt-/</guid>
+      <pubDate>Thu, 17 Dec 2026 11:06:07 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Samsung активно готує програмне забезпечення для майбутніх пристроїв, адаптуючи систему під взаємодію зі штучним інтелектом. У новій бета-версії інтерфейсу з&#x27;явилися згадки спеціальних сповіщень для популярних нейромереж.</description>
+    </item>
     <item>
       <title>OpenAI хоче сховати складність ШІ-агентів за єдиним інтерфейсом ChatGPT</title>
       <link>https://yomaxxxi.github.io/news/openai-khoche-skhovaty-skladnist-shi-ahentiv-za-yedynym-interfeys/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 09:20:03 +0000</pubDate>
       <category>Open Source</category>
       <description>Сучасні AI-агенти на кшталт Claude Code чи Copilot CLI постійно забивають контекстне вікно важкими результатами компіляції, дамбами та логами. Через це зростають витрати та падає якість відповідей. Цей проєкт вирішує цю проблему раз і назавжди.</description>
-    </item>
-    <item>
-      <title>OpenAI об’єднує режими Chat та Work в єдиний інтерфейс ChatGPT</title>
-      <link>https://yomaxxxi.github.io/news/openai-obyednuye-rezhymy-chat-ta-work-v-yedynyy-interfeys-chatgpt/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/openai-obyednuye-rezhymy-chat-ta-work-v-yedynyy-interfeys-chatgpt/</guid>
-      <pubDate>Tue, 15 Dec 2026 08:35:57 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Компанія OpenAI офіційно оголосила про стирання меж між повсякденними розмовами та складними агентськими задачами в своєму головному продукті.</description>
     </item>
   </channel>
 </rss>
