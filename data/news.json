@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 40269,
+      "slug": "platizhnyy-servis-x-money-stav-dostupnyy-usim-korystuvacham-u-ssh",
+      "title": "Платіжний сервіс X Money став доступний усім користувачам у США",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-17T06:11:20Z",
+      "date_formatted": "17 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/x-money-expands/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Платформа Ілона Маска відкрила доступ до фінансових послуг для власників навіть безплатних облікових записів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 39989,
       "slug": "github-perlyna-dnya-gofiberfiber-nadshvydkyy-vebfreymvork-dlya-go",
       "title": "GitHub-перлина дня: gofiber/fiber — надшвидкий вебфреймворк для Go, створений на базі Fasthttp та натхненний культовим Express.js",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Розробники на Go часто стикаються з дилемою: стандартний net/http простий, але потребує багато бойлерплейту для створення повноцінного API, а важкі фреймворки роздувають бізнес-логіку. Fiber закриває цей біль, пропонуючи знайомий синтаксис Express із Node.js, але на надпотужному рушії Fasthttp.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/gofiber/fiber",
       "github_repo": "gofiber/fiber"
@@ -59,7 +80,7 @@
       "summary": "Новий бюджетний монітор від ViewSonic доводить, що висока продуктивність у геймінгу більше не вимагає величезних витрат.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1234,27 +1255,6 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Американські законодавці вимагають змін на чолі технологічного гіганта після серії закритих слухань.",
       "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37264,
-      "slug": "cost-capped-mcp-ta-n8n-skrepery-novyy-pidkhid-do-ekonomiyi-pry-zb",
-      "title": "Cost-capped MCP та n8n скрепери: новий підхід до економії при зборі даних",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-12T07:49:22Z",
-      "date_formatted": "12 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://flymilkbear.com/demo/og-before-after-1270x760.png",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Сучасні розробники та фахівці з автоматизації постійно стикаються з проблемою непередбачуваних витрат під час вебскрейпінгу. Особливо болючим це стає при роботі з великими масивами даних, коли бюджети зливаються на порожні, блоковані чи нульові результати. Новий проєкт на ринку пропонує принципово іншу модель монетизації та архітектури, яка повністю усуває цей фінансовий ризик.",
-      "reading_time": "3 хв",
       "featured": false,
       "breaking": false,
       "github_url": null,

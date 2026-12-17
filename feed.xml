@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:11:20 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Платіжний сервіс X Money став доступний усім користувачам у США</title>
+      <link>https://yomaxxxi.github.io/news/platizhnyy-servis-x-money-stav-dostupnyy-usim-korystuvacham-u-ssh/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/platizhnyy-servis-x-money-stav-dostupnyy-usim-korystuvacham-u-ssh/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:11:20 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Платформа Ілона Маска відкрила доступ до фінансових послуг для власників навіть безплатних облікових записів.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: gofiber/fiber — надшвидкий вебфреймворк для Go, створений на базі Fasthttp та натхненний культовим Express.js</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-gofiberfiber-nadshvydkyy-vebfreymvork-dlya-go/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 15:42:18 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>З появою нових базових моделей і постійним зростанням їхньої складності компанії стикаються з питаннями ефективного вибору архітектур та адаптації інструментів під власні робочі процеси.</description>
-    </item>
-    <item>
-      <title>Мікро-ШІ дня: Zigzag — нативний Mac-браузер для тих, хто йде з Arc</title>
-      <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-zigzag-natyvnyy-mac-brauzer-dlya-tykh-khto-yde-z-a/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mikro-shi-dnya-zigzag-natyvnyy-mac-brauzer-dlya-tykh-khto-yde-z-a/</guid>
-      <pubDate>Mon, 14 Dec 2026 14:51:32 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Користувачі Arc Browser масово шукають легкі та швидкі альтернативи через складність і важкість останніх оновлень. Цей нативний браузер для macOS створений спеціально для того, щоб надати мінімалістичний інтерфейс та максимальну швидкість без зайвого навантаження на систему.</description>
     </item>
   </channel>
 </rss>
