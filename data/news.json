@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 40616,
+      "slug": "moder-perenis-nvidia-dlss-5-na-snapdragon-x2-neyronnyy-renderynh-",
+      "title": "Модер переніс NVIDIA DLSS 5 на Snapdragon X2: нейронний рендеринг працює на NPU замість GPU",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-17T13:41:10Z",
+      "date_formatted": "17 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/b/f/338982/bf15c210ce6abb3953e0ebcd75a7836b.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Проєкт HexEn демонструє новий підхід до мобільного геймінгу, змусивши технологію масштабування працювати на нейронному співпроцесорі без залучення графічного чипа.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 40554,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-fizychni-trekboly-ta-optychni-trekp",
       "title": "Технології, які ми втратили: Фізичні трекболи та оптичні трекпади",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Реліз GTA VI відкрив для геймерів не лише кримінальний світ, а й неймовірні можливості для творчості завдяки інструменту Photo Studio.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Компанія готується кардинально змінити підхід до взаємодії зі штучним інтелектом, об'єднавши складні агентські інструменти в єдиному та знайомому кожному інтерфейсі ChatGPT.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 37454,
-      "slug": "github-perlyna-dnya-baaraiartex-avtonomna-systema-pentestu-na-baz",
-      "title": "GitHub-перлина дня: BaaRai/ARTEX — автономна система пентесту на базі AI звітністю та мультиагентною архітектурою",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-12T15:50:01Z",
-      "date_formatted": "12 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Ручний пентест забирає масу часу, а класичні сканери вразливостей генерують гори хибнопозитивних звітів. ARTEX закриває цей біль, пропонуючи повноцінний автономний цикл тестування безпеки на основі ШІ.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/BaaRai/ARTEX",
-      "github_repo": "BaaRai/ARTEX"
     }
   ]
 }

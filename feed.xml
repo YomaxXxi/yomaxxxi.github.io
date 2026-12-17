@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:41:10 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Модер переніс NVIDIA DLSS 5 на Snapdragon X2: нейронний рендеринг працює на NPU замість GPU</title>
+      <link>https://yomaxxxi.github.io/news/moder-perenis-nvidia-dlss-5-na-snapdragon-x2-neyronnyy-renderynh-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/moder-perenis-nvidia-dlss-5-na-snapdragon-x2-neyronnyy-renderynh-/</guid>
+      <pubDate>Thu, 17 Dec 2026 13:41:10 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Проєкт HexEn демонструє новий підхід до мобільного геймінгу, змусивши технологію масштабування працювати на нейронному співпроцесорі без залучення графічного чипа.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Фізичні трекболи та оптичні трекпади</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-fizychni-trekboly-ta-optychni-trekp/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 12:03:19 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Apple повністю розв&#x27;язала питання з дефіцитом постачань iPhone Duo, тому новинка стала доступною для негайного самовивозу з фірмових магазинів.</description>
-    </item>
-    <item>
-      <title>Проблема повертається: в iOS 27.3 знову зафіксовано витік даних через iCloud Private Relay</title>
-      <link>https://yomaxxxi.github.io/news/problema-povertayetsya-v-ios-273-znovu-zafiksovano-vytik-danykh-c/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/problema-povertayetsya-v-ios-273-znovu-zafiksovano-vytik-danykh-c/</guid>
-      <pubDate>Tue, 15 Dec 2026 10:57:18 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Популярна функція конфіденційності від Apple знову дає збій, розкриваючи реальні IP-адреси користувачів під час серфінгу через Safari.</description>
     </item>
   </channel>
 </rss>
