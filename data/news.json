@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 40668,
+      "slug": "yak-zvilnyty-mistse-na-dysku-windows-za-dopomohoyu-vbudovanoho-sk",
+      "title": "Як звільнити місце на диску Windows за допомогою вбудованого сховища",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-17T14:22:59Z",
+      "date_formatted": "17 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Tech & AI Guide / Офіційний реліз",
+      "summary": "Цей інструмент допоможе знайти старі файли, тимчасові дані та залишки попередніх оновлень системи без використання сторонніх програм для очищення. Ви дізнаєтесь, які категорії можна сміливо видаляти, а які краще залишити.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 40616,
       "slug": "moder-perenis-nvidia-dlss-5-na-snapdragon-x2-neyronnyy-renderynh-",
       "title": "Модер переніс NVIDIA DLSS 5 на Snapdragon X2: нейронний рендеринг працює на NPU замість GPU",
@@ -1233,27 +1254,6 @@
       "image": "https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/l-intro-1796674496.jpg",
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Шахраї активно використовують календарні запрошення для поширення шкідливого ПЗ та фішингу, а безпекова компанія Sublime зафіксувала десятикратне зростання таких атак у період з липня по серпень 2026 року.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37583,
-      "slug": "yak-pryskoryty-vashu-playstation-5-prosti-kroky-dlya-maksymalnoyi",
-      "title": "Як прискорити вашу PlayStation 5: прості кроки для максимальної продуктивності",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-13T04:28:01Z",
-      "date_formatted": "13 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.engadget.com/img/gallery/way-to-make-your-playstation-5-run-faster/l-intro-1795382851.jpg",
-      "image_caption": "Матеріали Engadget / Офіційний реліз",
-      "summary": "Якщо ваша улюблена консоль почала гальмувати або видавати неприємні просадки кадрів, це зовсім не означає, що вона зламалася. Часто проблема криється у налаштуваннях.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

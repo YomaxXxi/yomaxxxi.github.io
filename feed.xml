@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:41:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:22:59 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Як звільнити місце на диску Windows за допомогою вбудованого сховища</title>
+      <link>https://yomaxxxi.github.io/news/yak-zvilnyty-mistse-na-dysku-windows-za-dopomohoyu-vbudovanoho-sk/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-zvilnyty-mistse-na-dysku-windows-za-dopomohoyu-vbudovanoho-sk/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:22:59 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Цей інструмент допоможе знайти старі файли, тимчасові дані та залишки попередніх оновлень системи без використання сторонніх програм для очищення. Ви дізнаєтесь, які категорії можна сміливо видаляти, а які краще залишити.</description>
+    </item>
     <item>
       <title>Модер переніс NVIDIA DLSS 5 на Snapdragon X2: нейронний рендеринг працює на NPU замість GPU</title>
       <link>https://yomaxxxi.github.io/news/moder-perenis-nvidia-dlss-5-na-snapdragon-x2-neyronnyy-renderynh-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 12:50:28 +0000</pubDate>
       <category>Техніка</category>
       <description>У золоту еру годинників Pebble та легендарних Game Boy ми мали унікальні дисплеї, які працювали за принципом відбиття світла. Чим яскравіше світило сонце, тим соковитішою і чіткішою ставала картинка без жодної зернистості чи сліпоти на пляжі.</description>
-    </item>
-    <item>
-      <title>Apple iPhone Duo: старт самовивозу та доставка перед святами</title>
-      <link>https://yomaxxxi.github.io/news/apple-iphone-duo-start-samovyvozu-ta-dostavka-pered-svyatamy/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-iphone-duo-start-samovyvozu-ta-dostavka-pered-svyatamy/</guid>
-      <pubDate>Tue, 15 Dec 2026 12:03:19 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Компанія Apple повністю розв&#x27;язала питання з дефіцитом постачань iPhone Duo, тому новинка стала доступною для негайного самовивозу з фірмових магазинів.</description>
     </item>
   </channel>
 </rss>
