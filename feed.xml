@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:43:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:20:00 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: commaai/openpilot — відкрита операційна система для робототехніки та автопілотування, що замінює закриті дорогі системи Tesla Autopilot та заводські асистенти в 325+ авто</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-commaaiopenpilot-vidkryta-operatsiyna-systema/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-commaaiopenpilot-vidkryta-operatsiyna-systema/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:20:00 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Сучасні автомобілі переповнені закритим софтом із млявими оновленнями та заоблачними цінами на додаткові опції безпеки. openpilot закриває цей біль, перетворюючи звичайні автівки на розумні роботизовані системи.</description>
+    </item>
     <item>
       <title>Realme 17 Ultra: анонсовано дисплей із підтримкою 185 AceFPS</title>
       <link>https://yomaxxxi.github.io/news/realme-17-ultra-anonsovano-dyspley-iz-pidtrymkoyu-185-acefps/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 07:34:48 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Постити посилання в месенджерах чи на платформах із прев&#x27;ю-картками на кшталт Ghost CMS, WhatsApp чи Slack часто буває проблематично через відсутність або неправильно налаштовані Open Graph метадані. Без них генерація карток стає неможливою або видає хаотичні результати, що псує весь візуальний контекст публікації. Розробники зіткнулися з цією проблемою в щоденній роботі та вирішили створити власний інструмент для повного контролю над тим, як посилання виглядають у сторонніх сервісах.</description>
-    </item>
-    <item>
-      <title>Microsoft переписала застосунок XBOX для ПК на Rust — тепер він запускається за 1,7 секунди</title>
-      <link>https://yomaxxxi.github.io/news/microsoft-perepysala-zastosunok-xbox-dlya-pk-na-rust-teper-vin-za/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/microsoft-perepysala-zastosunok-xbox-dlya-pk-na-rust-teper-vin-za/</guid>
-      <pubDate>Tue, 15 Dec 2026 07:34:13 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Компанія Microsoft зробила справжній прорив в оптимізації десктопного софту, повністю переписавши застосунок XBOX для Windows мовою Rust. Результати вражають як швидкістю роботи, так і економією системних ресурсів.</description>
     </item>
   </channel>
 </rss>
