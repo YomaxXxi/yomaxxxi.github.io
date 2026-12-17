@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:05:37 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GTA 6 стала найбільшим ігровим запуском в історії США</title>
+      <link>https://yomaxxxi.github.io/news/gta-6-stala-naybilshym-ihrovym-zapuskom-v-istoriyi-ssha/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/gta-6-stala-naybilshym-ihrovym-zapuskom-v-istoriyi-ssha/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:05:37 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Довгоочікуваний блокбастер від Rockstar Games встановив історичний рекорд, перевершивши всі попередні релізи на ринку США та очоливши чарти продажів на PlayStation 5 і Xbox Series X|S.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: aquasecurity/trivy — Універсальний сканер безпеки контейнерів, Kubernetes та IaC, що замінює дорогі комерційні SaaS-рішення з аудит-безпеки</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-aquasecuritytrivy-universalnyy-skaner-bezpeky/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 15:01:56 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Автор українського Telegram-каналу «Ооо нейромережеве» провів незвичний експеримент, змусивши мовну модель ChatGPT грати у хардкорну екшн-RPG Dark Souls: Prepare to Die Edition за допомогою віртуальної клавіатури.</description>
-    </item>
-    <item>
-      <title>Як швидко перетворити голосову нотатку на текст і саммарі в Gemini</title>
-      <link>https://yomaxxxi.github.io/news/yak-shvydko-peretvoryty-holosovu-notatku-na-tekst-i-sammari-v-gem/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/yak-shvydko-peretvoryty-holosovu-notatku-na-tekst-i-sammari-v-gem/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:22:59 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Цей інструмент економить час на розшифровку довгих лекцій, нарад чи інтерв&#x27;ю. За кілька хвилин ви отримаєте не просто текст «слово в слово», а чіткі тези та список завдань.</description>
     </item>
   </channel>
 </rss>

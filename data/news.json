@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 40775,
+      "slug": "gta-6-stala-naybilshym-ihrovym-zapuskom-v-istoriyi-ssha",
+      "title": "GTA 6 стала найбільшим ігровим запуском в історії США",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-17T16:05:37Z",
+      "date_formatted": "17 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://img.mezha.ua/mezha/images/doc/a/9/338987/a9962f43c892d180a28e9e9cc1af4756.jpeg",
+      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
+      "summary": "Довгоочікуваний блокбастер від Rockstar Games встановив історичний рекорд, перевершивши всі попередні релізи на ринку США та очоливши чарти продажів на PlayStation 5 і Xbox Series X|S.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 40777,
       "slug": "github-perlyna-dnya-aquasecuritytrivy-universalnyy-skaner-bezpeky",
       "title": "GitHub-перлина дня: aquasecurity/trivy — Універсальний сканер безпеки контейнерів, Kubernetes та IaC, що замінює дорогі комерційні SaaS-рішення з аудит-безпеки",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "У сучасній розробці критично важливо знаходити вразливості до того, як вони потраплять у продакшен. Trivy закриває головний біль DevOps-інженерів та розробників, забезпечуючи комплексний аудит безпеки всього стека.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/aquasecurity/trivy",
       "github_repo": "aquasecurity/trivy"
@@ -80,7 +101,7 @@
       "summary": "Проєкт HexEn демонструє новий підхід до мобільного геймінгу, змусивши технологію масштабування працювати на нейронному співпроцесорі без залучення графічного чипа.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 37675,
-      "slug": "github-perlyna-dnya-keygraphhqshannon-avtonomnyy-ai-pentester-dly",
-      "title": "GitHub-перлина дня: KeygraphHQ/shannon — автономний AI-пентестер для вебдодатків та API, що замінює дорогі послуги аудитів безпеки та корпоративні SaaS-сканери вразливостей!",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-13T09:50:01Z",
-      "date_formatted": "13 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Ручна перевірка безпеки додатків перед релізом — це завжди вузьке місце, а традиційні статичні аналізатори (SAST) генерують тонни хибнопозитивних спрацьовувань. Shannon закриває цей біль, діючи як автономний агент: він аналізує вихідний код, будує вектори атак і проводить реальні експлойти проти запущеного додатка.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/KeygraphHQ/shannon",
-      "github_repo": "KeygraphHQ/shannon"
     }
   ]
 }
