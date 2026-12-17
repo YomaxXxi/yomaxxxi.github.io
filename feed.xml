@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:06:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:16:53 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GTA VI: чому віртуальна фотографія стала головною манією гравців</title>
+      <link>https://yomaxxxi.github.io/news/gta-vi-chomu-virtualna-fotohrafiya-stala-holovnoyu-maniyeyu-hravt/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/gta-vi-chomu-virtualna-fotohrafiya-stala-holovnoyu-maniyeyu-hravt/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:16:53 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Реліз GTA VI відкрив для геймерів не лише кримінальний світ, а й неймовірні можливості для творчості завдяки інструменту Photo Studio.</description>
+    </item>
     <item>
       <title>One UI 9.5 готує особливий інтерфейс для AI: бета-версія містить список із 20 агентів</title>
       <link>https://yomaxxxi.github.io/news/one-ui-95-hotuye-osoblyvyy-interfeys-dlya-ai-beta-versiya-mistyt-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 09:37:50 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Google тестує корисні нововведення для застосунку Google Play Books &amp; Audiobooks на Android, які зроблять читання та прослуховування книг набагато комфортнішими.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: mksglu/context-mode — безплатний локальний плагін, що економить до 99% токенів та контекстного вікна для AI-агентів розробки</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-mksglucontext-mode-bezplatnyy-lokalnyy-plahin/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-mksglucontext-mode-bezplatnyy-lokalnyy-plahin/</guid>
-      <pubDate>Tue, 15 Dec 2026 09:20:03 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Сучасні AI-агенти на кшталт Claude Code чи Copilot CLI постійно забивають контекстне вікно важкими результатами компіляції, дамбами та логами. Через це зростають витрати та падає якість відповідей. Цей проєкт вирішує цю проблему раз і назавжди.</description>
     </item>
   </channel>
 </rss>
