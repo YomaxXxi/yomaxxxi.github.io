@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:28:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:34:12 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rev.ng Studio: декомпілятор нового покоління, створений спеціально для роботи з вашими ШІ-агентами</title>
+      <link>https://yomaxxxi.github.io/news/revng-studio-dekompilyator-novoho-pokolinnya-stvorenyy-spetsialno/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/revng-studio-dekompilyator-novoho-pokolinnya-stvorenyy-spetsialno/</guid>
+      <pubDate>Thu, 17 Dec 2026 07:34:12 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Сфера комп&#x27;ютерної безпеки стрімко змінюється, і великі мовні моделі тепер беруть на себе рутинні інтелектуальні завдання, серед яких читання та аналіз декомпільованого коду займає одне з центральних місць. Команда розробників представила Rev.ng Studio — оновлений офлайн-декомпілятор для настільних ПК, який розроблений як надійна відправна точка для ШІ-агентів у задачах зворотного інжинірингу. Цей інструмент працює поверх відкритого рушія rev.ng та пропонує принципово новий підхід до взаємодії людини з автоматизованими системами аналізу бінарних файлів.</description>
+    </item>
     <item>
       <title>OnePlus 11 отримує стабільне оновлення ColorOS 17 з Android 17 раніше графіку</title>
       <link>https://yomaxxxi.github.io/news/oneplus-11-otrymuye-stabilne-onovlennya-coloros-17-z-android-17-r/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 06:17:16 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Популярний сервіс для нотаток отримав функцію генерації назв на базі моделей Gemini, проте доступ до неї наразі обмежений.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: heygen-com/hyperframes — потужний open-source AI-редактор відео, що перетворює HTML, CSS та JavaScript на детерміновані MP4-файли та замінює закриті SaaS-платформи для генерації контенту.</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-heygen-comhyperframes-potuzhnyy-open-source-a/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-heygen-comhyperframes-potuzhnyy-open-source-a/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:50:01 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Розробники та AI-агенти часто стикаються з проблемою програмованого створення та редагування відео. Замість дорогих хмарних сервісів та закритих API від HeyGen чи подібних платформ, тепер є повністю вільний self-hosted фреймворк. Він дозволяє писати відео за допомогою HTML/JS або генерувати їх через Claude Code, Cursor та AI-агентів.</description>
     </item>
   </channel>
 </rss>
