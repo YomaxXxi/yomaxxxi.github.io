@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 40615,
+      "slug": "ios-273-onovlennya-apple-photos-ta-novi-masovi-funktsiyi-siri",
+      "title": "iOS 27.3: оновлення Apple Photos та нові масові функції Siri",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-17T14:53:38Z",
+      "date_formatted": "17 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Apple випустила оновлення iOS 27.3, яке принесло потужне покращення для застосунку Apple Photos та можливостей штучного інтелекту Siri.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 40668,
       "slug": "yak-zvilnyty-mistse-na-dysku-windows-za-dopomohoyu-vbudovanoho-sk",
       "title": "Як звільнити місце на диску Windows за допомогою вбудованого сховища",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Проєкт HexEn демонструє новий підхід до мобільного геймінгу, змусивши технологію масштабування працювати на нейронному співпроцесорі без залучення графічного чипа.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -101,7 +122,7 @@
       "summary": "Samsung активно готує програмне забезпечення для майбутніх пристроїв, адаптуючи систему під взаємодію зі штучним інтелектом. У новій бета-версії інтерфейсу з'явилися згадки спеціальних сповіщень для популярних нейромереж.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/buibuibui9527/cortensor-router-sentinel",
       "github_repo": "buibuibui9527/cortensor-router-sentinel"
-    },
-    {
-      "id": 37572,
-      "slug": "spam-u-kalendari-apple-yak-rozpiznaty-zahrozu-ta-zakhystyty-svoyi",
-      "title": "Спам у календарі Apple: як розпізнати загрозу та захистити свої пристрої",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-13T09:09:02Z",
-      "date_formatted": "13 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.engadget.com/img/gallery/how-to-recognize-and-stop-spam-calendar-invites-on-your-apple-devices/l-intro-1796674496.jpg",
-      "image_caption": "Матеріали Engadget / Офіційний реліз",
-      "summary": "Шахраї активно використовують календарні запрошення для поширення шкідливого ПЗ та фішингу, а безпекова компанія Sublime зафіксувала десятикратне зростання таких атак у період з липня по серпень 2026 року.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }

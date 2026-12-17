@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:22:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:53:38 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>iOS 27.3: оновлення Apple Photos та нові масові функції Siri</title>
+      <link>https://yomaxxxi.github.io/news/ios-273-onovlennya-apple-photos-ta-novi-masovi-funktsiyi-siri/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/ios-273-onovlennya-apple-photos-ta-novi-masovi-funktsiyi-siri/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:53:38 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Apple випустила оновлення iOS 27.3, яке принесло потужне покращення для застосунку Apple Photos та можливостей штучного інтелекту Siri.</description>
+    </item>
     <item>
       <title>Як звільнити місце на диску Windows за допомогою вбудованого сховища</title>
       <link>https://yomaxxxi.github.io/news/yak-zvilnyty-mistse-na-dysku-windows-za-dopomohoyu-vbudovanoho-sk/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 13:41:20 +0000</pubDate>
       <category>Техніка</category>
       <description>Компанія Київстар розпочала тестування нового режиму Light Data через супутникову технологію Starlink Direct to Cell для власників смартфонів від Apple. Тепер користувачі зможуть виходити в мережу в місцях повного відсутності звичайного мобільного покриття.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Трансфлективні екрани Memory LCD</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-transflektyvni-ekrany-memory-lcd/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-transflektyvni-ekrany-memory-lcd/</guid>
-      <pubDate>Tue, 15 Dec 2026 12:50:28 +0000</pubDate>
-      <category>Техніка</category>
-      <description>У золоту еру годинників Pebble та легендарних Game Boy ми мали унікальні дисплеї, які працювали за принципом відбиття світла. Чим яскравіше світило сонце, тим соковитішою і чіткішою ставала картинка без жодної зернистості чи сліпоти на пляжі.</description>
     </item>
   </channel>
 </rss>
