@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:11:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:28:34 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OnePlus 11 отримує стабільне оновлення ColorOS 17 з Android 17 раніше графіку</title>
+      <link>https://yomaxxxi.github.io/news/oneplus-11-otrymuye-stabilne-onovlennya-coloros-17-z-android-17-r/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/oneplus-11-otrymuye-stabilne-onovlennya-coloros-17-z-android-17-r/</guid>
+      <pubDate>Thu, 17 Dec 2026 07:28:34 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Користувачі флагмана 2023 року починають масово отримувати нову версію ОС із випередженням офіційного розкладу.</description>
+    </item>
     <item>
       <title>Платіжний сервіс X Money став доступний усім користувачам у США</title>
       <link>https://yomaxxxi.github.io/news/platizhnyy-servis-x-money-stav-dostupnyy-usim-korystuvacham-u-ssh/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 15:50:01 +0000</pubDate>
       <category>Open Source</category>
       <description>Розробники та AI-агенти часто стикаються з проблемою програмованого створення та редагування відео. Замість дорогих хмарних сервісів та закритих API від HeyGen чи подібних платформ, тепер є повністю вільний self-hosted фреймворк. Він дозволяє писати відео за допомогою HTML/JS або генерувати їх через Claude Code, Cursor та AI-агентів.</description>
-    </item>
-    <item>
-      <title>Куди інвестувати бізнесу, коли штучний інтелект еволюціонує щомісяця?</title>
-      <link>https://yomaxxxi.github.io/news/kudy-investuvaty-biznesu-koly-shtuchnyy-intelekt-evolyutsionuye-s/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/kudy-investuvaty-biznesu-koly-shtuchnyy-intelekt-evolyutsionuye-s/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:42:18 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>З появою нових базових моделей і постійним зростанням їхньої складності компанії стикаються з питаннями ефективного вибору архітектур та адаптації інструментів під власні робочі процеси.</description>
     </item>
   </channel>
 </rss>
