@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 40371,
+      "slug": "realme-17-ultra-anonsovano-dyspley-iz-pidtrymkoyu-185-acefps",
+      "title": "Realme 17 Ultra: анонсовано дисплей із підтримкою 185 AceFPS",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-17T08:43:59Z",
+      "date_formatted": "17 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/realme-17-ultra-185acefps/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Компанія Realme готує до виходу першу Ultra-модель у своїй номерній серії, зробивши головний акцент на мовимо геймінгу та мобільному кіберспорті.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 40342,
       "slug": "revng-studio-dekompilyator-novoho-pokolinnya-stvorenyy-spetsialno",
       "title": "Rev.ng Studio: декомпілятор нового покоління, створений спеціально для роботи з вашими ШІ-агентами",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Сфера комп'ютерної безпеки стрімко змінюється, і великі мовні моделі тепер беруть на себе рутинні інтелектуальні завдання, серед яких читання та аналіз декомпільованого коду займає одне з центральних місць. Команда розробників представила Rev.ng Studio — оновлений офлайн-декомпілятор для настільних ПК, який розроблений як надійна відправна точка для ШІ-агентів у задачах зворотного інжинірингу. Цей інструмент працює поверх відкритого рушія rev.ng та пропонує принципово новий підхід до взаємодії людини з автоматизованими системами аналізу бінарних файлів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Платформа Ілона Маска відкрила доступ до фінансових послуг для власників навіть безплатних облікових записів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/40/92/78/72/derived/7c5978567f9a25dc892031556ad95ba7.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Серйозний системний збій залишав авторів open source проєктів без законних пожертв протягом тривалого часу.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37285,
-      "slug": "tekhnonovyny-tyzhnya-ios-na-android-kontrol-kredytoriv-ta-relizy-",
-      "title": "Техноновини тижня: iOS на Android, контроль кредиторів та релізи Google і Xiaomi",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-12T09:59:05Z",
-      "date_formatted": "12 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://img.mezha.ua/mezha/images/doc/0/a/338102/0a282915be6cd48bac7f8c336bf6b64b.jpeg",
-      "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
-      "summary": "Головні події індустрії дивують несподіваними кроками: від запусків віртуальних середовищ до нових правил екосистеми Apple та свіжих релізів мобільних операційних систем.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
