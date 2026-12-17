@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:59:44 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI хоче сховати складність ШІ-агентів за єдиним інтерфейсом ChatGPT</title>
+      <link>https://yomaxxxi.github.io/news/openai-khoche-skhovaty-skladnist-shi-ahentiv-za-yedynym-interfeys/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/openai-khoche-skhovaty-skladnist-shi-ahentiv-za-yedynym-interfeys/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:59:44 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Компанія готується кардинально змінити підхід до взаємодії зі штучним інтелектом, об&#x27;єднавши складні агентські інструменти в єдиному та знайомому кожному інтерфейсі ChatGPT.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: commaai/openpilot — відкрита операційна система для робототехніки та автопілотування, що замінює закриті дорогі системи Tesla Autopilot та заводські асистенти в 325+ авто</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-commaaiopenpilot-vidkryta-operatsiyna-systema/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 08:35:57 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Компанія OpenAI офіційно оголосила про стирання меж між повсякденними розмовами та складними агентськими задачами в своєму головному продукті.</description>
-    </item>
-    <item>
-      <title>Show HN: Metafy – даруємо посилання прев&#x27;ю, на які вони заслуговують</title>
-      <link>https://yomaxxxi.github.io/news/show-hn-metafy-daruyemo-posylannya-prevyu-na-yaki-vony-zasluhovuy/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/show-hn-metafy-daruyemo-posylannya-prevyu-na-yaki-vony-zasluhovuy/</guid>
-      <pubDate>Tue, 15 Dec 2026 07:34:48 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Постити посилання в месенджерах чи на платформах із прев&#x27;ю-картками на кшталт Ghost CMS, WhatsApp чи Slack часто буває проблематично через відсутність або неправильно налаштовані Open Graph метадані. Без них генерація карток стає неможливою або видає хаотичні результати, що псує весь візуальний контекст публікації. Розробники зіткнулися з цією проблемою в щоденній роботі та вирішили створити власний інструмент для повного контролю над тим, як посилання виглядають у сторонніх сервісах.</description>
     </item>
   </channel>
 </rss>
