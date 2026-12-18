@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:41:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:50:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: fastrepl/anarlog — потужний open-source блокнот для приватних зустрічей на базі ШІ без ботів у мітах</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-fastreplanarlog-potuzhnyy-open-source-bloknot/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-fastreplanarlog-potuzhnyy-open-source-bloknot/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:50:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Роздратовані тим, що сторонні AI-боти постійно вриваються в Zoom, Meet чи Teams записувати розмови? Anarlog вирішує це радикально: він слухає аудіо на рівні вашої ОС, транскрибує все локально та повністю замінює дорогі платні SaaS-сервіси на кшталт Granola. Жодних чужих ботів на дзвінках — повна конфіденційність.</description>
+    </item>
     <item>
       <title>Тести на міцність від Sony: чому PS5 «курить» сигарети, а PlayStation Portal купається в борошні?</title>
       <link>https://yomaxxxi.github.io/news/testy-na-mitsnist-vid-sony-chomu-ps5-kuryt-syharety-a-playstation/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 14:44:58 +0000</pubDate>
       <category>Геймінг</category>
       <description>Новий бюджетний монітор від ViewSonic доводить, що висока продуктивність у геймінгу більше не вимагає величезних витрат.</description>
-    </item>
-    <item>
-      <title>Nvidia Shield 2 засвітився у відкритому коді: що відомо про новинку</title>
-      <link>https://yomaxxxi.github.io/news/nvidia-shield-2-zasvityvsya-u-vidkrytomu-kodi-shcho-vidomo-pro-no/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nvidia-shield-2-zasvityvsya-u-vidkrytomu-kodi-shcho-vidomo-pro-no/</guid>
-      <pubDate>Wed, 16 Dec 2026 13:40:55 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Легендарна медіаприставка від Nvidia, здавалося б, залишилася без наступників із 2019 року, проте новий витік вказує на розробку довгоочікуваного пристрою.</description>
     </item>
   </channel>
 </rss>

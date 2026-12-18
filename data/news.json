@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41525,
+      "slug": "github-perlyna-dnya-fastreplanarlog-potuzhnyy-open-source-bloknot",
+      "title": "GitHub-перлина дня: fastrepl/anarlog — потужний open-source блокнот для приватних зустрічей на базі ШІ без ботів у мітах",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-18T15:50:01Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "Роздратовані тим, що сторонні AI-боти постійно вриваються в Zoom, Meet чи Teams записувати розмови? Anarlog вирішує це радикально: він слухає аудіо на рівні вашої ОС, транскрибує все локально та повністю замінює дорогі платні SaaS-сервіси на кшталт Granola. Жодних чужих ботів на дзвінках — повна конфіденційність.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/fastrepl/anarlog",
+      "github_repo": "fastrepl/anarlog"
+    },
+    {
       "id": 41505,
       "slug": "testy-na-mitsnist-vid-sony-chomu-ps5-kuryt-syharety-a-playstation",
       "title": "Тести на міцність від Sony: чому PS5 «курить» сигарети, а PlayStation Portal купається в борошні?",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
       "summary": "Компанія Sony розкрила секрети брутального стрес-тестування своїх пристроїв на підприємстві SGMO Kisarazu Site. Виявляється, інженери випробовують залізо найнесподіванішими методами.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Легендарна відеокарта епохи Pascal продовжує дивувати своєю витривалістю навіть через десятиліття після релізу.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-hero-angle-2.jpg?quality=82&strip=all&resize=1200,628",
       "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
       "summary": "Інсайдерські звіти розкривають агресивні плани компанії на наступний рік, які принесуть суттєві зміни у лінійку професійних ноутбуків.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 38172,
-      "slug": "nvidia-ocholyla-reytynh-naybazhanishykh-robotodavtsiv-sered-ukray",
-      "title": "NVIDIA очолила рейтинг найбажаніших роботодавців серед українських айтівців",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-14T11:20:16Z",
-      "date_formatted": "14 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/34/27/45/88/derived/a7cb3e5864db49598880405cd86f0b33.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Сьогодні українське IT-спільнота отримало результати свіжого дослідження брендів tech-роботодавців від DOU та Employer Branding Community. Головною сенсацією стало те, що американський гігант NVIDIA вирвався на перше місце, обійшовши локальних улюбленців ринку.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
