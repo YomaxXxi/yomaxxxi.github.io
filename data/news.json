@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41323,
+      "slug": "neofitsiynyy-pk-port-gta-vi-zapustyly-na-10-richniy-geforce-gtx-1",
+      "title": "Неофіційний ПК-порт GTA VI запустили на 10-річній GeForce GTX 1060: як працює гра",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-18T13:41:14Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/93/09/84/27/derived/d543bd42d970e47d30f000857d7a584b.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Легендарна відеокарта епохи Pascal продовжує дивувати своєю витривалістю навіть через десятиліття після релізу.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41325,
       "slug": "tekhnolohiyi-yaki-my-vtratyly-mekhanichna-podviyna-diafrahma",
       "title": "Технології, які ми втратили: Механічна подвійна діафрагма",
@@ -37,7 +58,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Популярний інструмент випустив масштабне оновлення OpenCode 2.6.0, у якому розробники повністю замінили важкий фреймворк Electron на нативний десктопний застосунок на базі Rust і фреймворку Rune.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Австралійський ритейлер випадково розкрив усі головні характеристики майбутнього доступного флагмана від Google задовго до офіційного релізу.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/Genymobile/scrcpy",
       "github_repo": "Genymobile/scrcpy"
-    },
-    {
-      "id": 38056,
-      "slug": "xbox-skasovuye-bany-za-dosyahnennya-u-gta-6-pomylku-avtomatychnoy",
-      "title": "Xbox скасовує бани за досягнення у GTA 6: помилку автоматичної модерації виправлено",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-14T09:03:45Z",
-      "date_formatted": "14 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-      "image_caption": "Матеріали The Verge / Офіційний реліз",
-      "summary": "Користувачі консолей Microsoft зіткнулися з масовими блокуваннями через ігрові ачівки у грі Grand Theft Auto VI, але компанія вже вирішила проблему та знімає обмеження.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }

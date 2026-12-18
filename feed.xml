@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:41:14 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Неофіційний ПК-порт GTA VI запустили на 10-річній GeForce GTX 1060: як працює гра</title>
+      <link>https://yomaxxxi.github.io/news/neofitsiynyy-pk-port-gta-vi-zapustyly-na-10-richniy-geforce-gtx-1/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/neofitsiynyy-pk-port-gta-vi-zapustyly-na-10-richniy-geforce-gtx-1/</guid>
+      <pubDate>Fri, 18 Dec 2026 13:41:14 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Легендарна відеокарта епохи Pascal продовжує дивувати своєю витривалістю навіть через десятиліття після релізу.</description>
+    </item>
     <item>
       <title>Технології, які ми втратили: Механічна подвійна діафрагма</title>
       <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-mekhanichna-podviyna-diafrahma/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 12:13:23 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Компанія береться за завдання, якими традиційним фармацевтичним гігантам займатися економічно невигідно.</description>
-    </item>
-    <item>
-      <title>Нова загроза безпеці: як ШІ розгадує паролі iPhone за рухом великого пальця</title>
-      <link>https://yomaxxxi.github.io/news/nova-zahroza-bezpetsi-yak-shi-rozhaduye-paroli-iphone-za-rukhom-v/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nova-zahroza-bezpetsi-yak-shi-rozhaduye-paroli-iphone-za-rukhom-v/</guid>
-      <pubDate>Wed, 16 Dec 2026 11:04:18 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Експерименти показали, що сучасні штучні інтелекти здатні зчитувати пін-коди смартфонів через звичайну веб-камеру ноутбука, аналізуючи рухи рук.</description>
     </item>
   </channel>
 </rss>
