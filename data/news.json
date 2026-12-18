@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41219,
+      "slug": "meta-vidkryla-dostup-rozrobnykam-do-holosovoyi-modeli-muse-realti",
+      "title": "Meta відкрила доступ розробникам до голосової моделі Muse Realtime Voice: вона дешевша за Gemini Live від Google",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-18T10:58:48Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/32/54/44/90/derived/86b8b54a3a192d74a40d92ce20c78d02.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Компанія Meta зробила важливий крок на ринку розмовного штучного інтелекту, надали розробникам повний доступ до своєї передової моделі мовлення Muse Realtime Voice.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41174,
       "slug": "google-pixel-11a-zasvityvsya-u-mahazyni-potuzhnyy-tensor-g6-ta-ya",
       "title": "Google Pixel 11a засвітився у магазині: потужний Tensor G6 та яскравий екран",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Android Authority / Офіційний реліз",
       "summary": "Австралійський ритейлер випадково розкрив усі головні характеристики майбутнього доступного флагмана від Google задовго до офіційного релізу.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Федеральний суд виніс вирок у справі про масштабну змову проти критичної інфраструктури.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://1vcian.me/ForwardTree/img/icon.png",
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Класична кнопка «Вперед» у браузерах часто стає марною, коли ви робите кілька кроків назад і відкриваєте нові посилання. Стандартний алгоритм стирає альтернативні гілки пошуку, змушуючи втрачати важливі результати. Новий проєкт Forward Tree вирішує цю проблему раз і назавжди, фіксуючи кожну відкриту сторінку у вигляді зручного дерева переходів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37909,
-      "slug": "apple-hotuye-ekrany-z-pidvyshchenoyu-konfidentsiynistyu-dlya-mayb",
-      "title": "Apple готує екрани з підвищеною конфіденційністю для майбутніх флагманів",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-14T06:39:07Z",
-      "date_formatted": "14 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-21-pro-privacy-display-rumor/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Інсайдерські дані вказують на те, що майбутні смартфони отримають спеціальну захисну технологію дисплея.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

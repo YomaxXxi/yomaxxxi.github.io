@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:56:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:58:48 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta відкрила доступ розробникам до голосової моделі Muse Realtime Voice: вона дешевша за Gemini Live від Google</title>
+      <link>https://yomaxxxi.github.io/news/meta-vidkryla-dostup-rozrobnykam-do-holosovoyi-modeli-muse-realti/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/meta-vidkryla-dostup-rozrobnykam-do-holosovoyi-modeli-muse-realti/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:58:48 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Компанія Meta зробила важливий крок на ринку розмовного штучного інтелекту, надали розробникам повний доступ до своєї передової моделі мовлення Muse Realtime Voice.</description>
+    </item>
     <item>
       <title>Google Pixel 11a засвітився у магазині: потужний Tensor G6 та яскравий екран</title>
       <link>https://yomaxxxi.github.io/news/google-pixel-11a-zasvityvsya-u-mahazyni-potuzhnyy-tensor-g6-ta-ya/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 09:20:01 +0000</pubDate>
       <category>Open Source</category>
       <description>Сучасні AI-агенти пишуть код швидко, але часто хаотично, перетворюючи розробку на «vibe coding». Цей репозиторій закриває біль інженерів, які прагнуть контролювати поведінку Claude Code та будувати надійні агенти.</description>
-    </item>
-    <item>
-      <title>Nothing OS 5.0 викликає затримки інтерфейсу: компанія вже випускає виправлення</title>
-      <link>https://yomaxxxi.github.io/news/nothing-os-50-vyklykaye-zatrymky-interfeysu-kompaniya-vzhe-vypusk/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/nothing-os-50-vyklykaye-zatrymky-interfeysu-kompaniya-vzhe-vypusk/</guid>
-      <pubDate>Wed, 16 Dec 2026 08:43:49 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Свіже оновлення програмного забезпечення принесло деяким користувачам неприємні проблеми з продуктивністю анімацій.</description>
     </item>
   </channel>
 </rss>
