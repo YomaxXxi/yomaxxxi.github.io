@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:42:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:52:35 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>У США засудили хакера за план блекауту в Україні</title>
+      <link>https://yomaxxxi.github.io/news/u-ssha-zasudyly-khakera-za-plan-blekautu-v-ukrayini/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/u-ssha-zasudyly-khakera-za-plan-blekautu-v-ukrayini/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:52:35 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Федеральний суд виніс вирок у справі про масштабну змову проти критичної інфраструктури.</description>
+    </item>
     <item>
       <title>Samsung Galaxy XCover8 Pro Scan: захищений смартфон зі вбудованим лазерним сканером для бізнесу</title>
       <link>https://yomaxxxi.github.io/news/samsung-galaxy-xcover8-pro-scan-zakhyshchenyy-smartfon-zi-vbudova/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 07:27:15 +0000</pubDate>
       <category>Техніка</category>
       <description>Дослідник безпеки lostfnm публічно оприлюднив експлойт hotd0g, який дозволяє обходити механізм ізоляції застосунків в iOS. Проблема залишається не вирішеною ще з моменту звернення у липні 2026 року.</description>
-    </item>
-    <item>
-      <title>YouTube Music нарешті отримує функцію crossfade</title>
-      <link>https://yomaxxxi.github.io/news/youtube-music-nareshti-otrymuye-funktsiyu-crossfade/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/youtube-music-nareshti-otrymuye-funktsiyu-crossfade/</guid>
-      <pubDate>Wed, 16 Dec 2026 06:06:37 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Довгоочікувана можливість плавно змішувати треки почала з&#x27;являтися у користувачів додатку.</description>
     </item>
   </channel>
 </rss>

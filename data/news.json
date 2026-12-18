@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41143,
+      "slug": "u-ssha-zasudyly-khakera-za-plan-blekautu-v-ukrayini",
+      "title": "У США засудили хакера за план блекауту в Україні",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-18T08:52:35Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/36/71/14/48/derived/f1347890f6818be66186cebc5e6493ef.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Федеральний суд виніс вирок у справі про масштабну змову проти критичної інфраструктури.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41122,
       "slug": "samsung-galaxy-xcover8-pro-scan-zakhyshchenyy-smartfon-zi-vbudova",
       "title": "Samsung Galaxy XCover8 Pro Scan: захищений смартфон зі вбудованим лазерним сканером для бізнесу",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Компанія Samsung готує до випуску новий захищений пристрій, створений спеціально для роботи на складах, у магазинах і на доставці.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Популярний техноблогер Маркес Браунлі (MKBHD) випустив традиційне щорічне відео зі своїми Smartphone Awards, де головну нагороду несподівано забрав гнучкий iPhone Duo.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": "https://github.com/shiyu-coder/Kronos",
       "github_repo": "shiyu-coder/Kronos"
-    },
-    {
-      "id": 37747,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-sony-ericsson-xperia-play",
-      "title": "Технології, які ми втратили: Sony Ericsson Xperia Play",
-      "category": "Геймінг",
-      "category_slug": "gaming",
-      "date": "2026-12-13T13:27:29Z",
-      "date_formatted": "13 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "У 2011 році Sony Ericsson спробувала неможливе — об'єднати світ мобільних телефонів та легендарну консольну екосистему PlayStation у кишеньковому форматі.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
     }
   ]
 }
