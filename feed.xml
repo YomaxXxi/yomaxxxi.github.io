@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:34:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:42:36 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Samsung Galaxy XCover8 Pro Scan: захищений смартфон зі вбудованим лазерним сканером для бізнесу</title>
+      <link>https://yomaxxxi.github.io/news/samsung-galaxy-xcover8-pro-scan-zakhyshchenyy-smartfon-zi-vbudova/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/samsung-galaxy-xcover8-pro-scan-zakhyshchenyy-smartfon-zi-vbudova/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:42:36 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія Samsung готує до випуску новий захищений пристрій, створений спеціально для роботи на складах, у магазинах і на доставці.</description>
+    </item>
     <item>
       <title>CodeSculpt: новий 3D-моделер для AI-агентів замість важкого Blender</title>
       <link>https://yomaxxxi.github.io/news/codesculpt-novyy-3d-modeler-dlya-ai-ahentiv-zamist-vazhkoho-blend/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 06:06:37 +0000</pubDate>
       <category>Техніка</category>
       <description>Довгоочікувана можливість плавно змішувати треки почала з&#x27;являтися у користувачів додатку.</description>
-    </item>
-    <item>
-      <title>Apple Home стає розумнішим: головні нововведення в оновленні iOS 27.3</title>
-      <link>https://yomaxxxi.github.io/news/apple-home-staye-rozumnishym-holovni-novovvedennya-v-onovlenni-io/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-home-staye-rozumnishym-holovni-novovvedennya-v-onovlenni-io/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:02:29 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Випущено свіже оновлення iOS 27.3, яке принесло одразу дві суттєві зміни для екосистеми розумного дому, роблячи керування пристроями значно гнучкішим.</description>
     </item>
   </channel>
 </rss>

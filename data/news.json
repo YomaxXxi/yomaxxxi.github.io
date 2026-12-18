@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41122,
+      "slug": "samsung-galaxy-xcover8-pro-scan-zakhyshchenyy-smartfon-zi-vbudova",
+      "title": "Samsung Galaxy XCover8 Pro Scan: захищений смартфон зі вбудованим лазерним сканером для бізнесу",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-18T07:42:36Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-xcover8-pro-scan/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Компанія Samsung готує до випуску новий захищений пристрій, створений спеціально для роботи на складах, у магазинах і на доставці.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41123,
       "slug": "codesculpt-novyy-3d-modeler-dlya-ai-ahentiv-zamist-vazhkoho-blend",
       "title": "CodeSculpt: новий 3D-моделер для AI-агентів замість важкого Blender",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
       "summary": "Екосистема інструментів для автономних LLM-агентів стрімко еволюціонує: розробники представили CodeSculpt — спеціалізований бінарник розміром усього 4.6 МБ, створений як альтернатива громіздким САПР та Blender. Проєкт є форком Sculta та пропонує розширений набор інструментів для проєктування, генерації рендерів та підготовки моделей до 3D-друку без використання графічного інтерфейсу.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/AmChuri/codesculpt",
       "github_repo": "AmChuri/codesculpt"
@@ -59,7 +80,7 @@
       "summary": "Довгоочікуваний блокбастер від Rockstar Games встановив історичний рекорд, перевершивши всі попередні релізи на ринку США та очоливши чарти продажів на PlayStation 5 і Xbox Series X|S.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": null,
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "У 2011 році Sony Ericsson спробувала неможливе — об'єднати світ мобільних телефонів та легендарну консольну екосистему PlayStation у кишеньковому форматі.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37743,
-      "slug": "chomu-moroz-vbyvaye-vash-iphone-yak-nyzki-temperatury-shkodyat-ak",
-      "title": "Чому мороз вбиває ваш iPhone: як низькі температури шкодять акумулятору",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-13T12:52:25Z",
-      "date_formatted": "13 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.engadget.com/img/gallery/how-cold-is-too-cold-for-your-iphone/l-intro-1796417349.jpg",
-      "image_caption": "Матеріали Engadget / Офіційний реліз",
-      "summary": "Зимові морози здатні назавжди скоротити термін служби вашого смартфона.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
