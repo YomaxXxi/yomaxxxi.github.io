@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41165,
+      "slug": "github-perlyna-dnya-phpphp-src-ofitsiynyy-interpretator-movy-php-",
+      "title": "GitHub-перлина дня: php/php-src — офіційний інтерпретатор мови PHP, що рухає більшу частину веб-додатків світу",
+      "category": "Open Source",
+      "category_slug": "opensource",
+      "date": "2026-12-18T09:20:01Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://opengraph.githubassets.com/1/php/php-src",
+      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
+      "summary": "PHP залишається фундаментом сучасного вебпрограмування, живлячи все — від невеликих блогів на WordPress до величезних платформ типу Wikipedia. Цей репозиторій містить вихідний код та інтерпретатор мови, дозволяючи зазирнути під капот виконання скриптів.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": "https://github.com/php/php-src",
+      "github_repo": "php/php-src"
+    },
+    {
       "id": 41143,
       "slug": "u-ssha-zasudyly-khakera-za-plan-blekautu-v-ukrayini",
       "title": "У США засудили хакера за план блекауту в Україні",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Федеральний суд виніс вирок у справі про масштабну змову проти критичної інфраструктури.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Екосистема інструментів для автономних LLM-агентів стрімко еволюціонує: розробники представили CodeSculpt — спеціалізований бінарник розміром усього 4.6 МБ, створений як альтернатива громіздким САПР та Blender. Проєкт є форком Sculta та пропонує розширений набор інструментів для проєктування, генерації рендерів та підготовки моделей до 3D-друку без використання графічного інтерфейсу.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/AmChuri/codesculpt",
       "github_repo": "AmChuri/codesculpt"
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 37789,
-      "slug": "github-perlyna-dnya-shiyu-coderkronos-persha-vidkryta-bazova-mode",
-      "title": "GitHub-перлина дня: shiyu-coder/Kronos — перша відкрита базова модель для фінансових ринків та аналізу свічок, що замінює дорогі пропрієтарні квант-платформи!",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-13T16:50:05Z",
-      "date_formatted": "13 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/shiyu-coder/Kronos",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Фінансові ринки славляться високим рівнем шуму та складністю прогнозування. Класичні моделі часових рядів часто падають на реальних даних. Kronos закриває цей біль, пропонуючи повноцінну foundation-модель для K-line (OHLCV) свічок, натреновану на біржах з усього світу. Проєкт стрімко увірвався в тренди та прийнятий на AAAI 2026.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/shiyu-coder/Kronos",
-      "github_repo": "shiyu-coder/Kronos"
     }
   ]
 }

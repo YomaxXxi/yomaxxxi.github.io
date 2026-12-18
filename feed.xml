@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:52:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:20:01 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub-перлина дня: php/php-src — офіційний інтерпретатор мови PHP, що рухає більшу частину веб-додатків світу</title>
+      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-phpphp-src-ofitsiynyy-interpretator-movy-php-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-phpphp-src-ofitsiynyy-interpretator-movy-php-/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:20:01 +0000</pubDate>
+      <category>Open Source</category>
+      <description>PHP залишається фундаментом сучасного вебпрограмування, живлячи все — від невеликих блогів на WordPress до величезних платформ типу Wikipedia. Цей репозиторій містить вихідний код та інтерпретатор мови, дозволяючи зазирнути під капот виконання скриптів.</description>
+    </item>
     <item>
       <title>У США засудили хакера за план блекауту в Україні</title>
       <link>https://yomaxxxi.github.io/news/u-ssha-zasudyly-khakera-za-plan-blekautu-v-ukrayini/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 07:49:06 +0000</pubDate>
       <category>Open Source</category>
       <description>Екосистема локальних мовних моделей стрімко розвивається, і користувачі все частіше шукають зручні способи взаємодії з власним «залізом» поза межами комп&#x27;ютера. Новий проєкт LocalGPT пропонує повноцінний мобільний інтерфейс, що повністю повторює знайомий досвід роботи з хмарними чатами, але працює виключно з локальними серверами на вашому ПК.</description>
-    </item>
-    <item>
-      <title>Apple місяцями ігнорує критичну вразливість в iOS: дослідник опублікував експлойт</title>
-      <link>https://yomaxxxi.github.io/news/apple-misyatsyamy-ihnoruye-krytychnu-vrazlyvist-v-ios-doslidnyk-o/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/apple-misyatsyamy-ihnoruye-krytychnu-vrazlyvist-v-ios-doslidnyk-o/</guid>
-      <pubDate>Wed, 16 Dec 2026 07:27:15 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Дослідник безпеки lostfnm публічно оприлюднив експлойт hotd0g, який дозволяє обходити механізм ізоляції застосунків в iOS. Проблема залишається не вирішеною ще з моменту звернення у липні 2026 року.</description>
     </item>
   </channel>
 </rss>
