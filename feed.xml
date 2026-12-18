@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:50:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:41:22 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Тести на міцність від Sony: чому PS5 «курить» сигарети, а PlayStation Portal купається в борошні?</title>
+      <link>https://yomaxxxi.github.io/news/testy-na-mitsnist-vid-sony-chomu-ps5-kuryt-syharety-a-playstation/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/testy-na-mitsnist-vid-sony-chomu-ps5-kuryt-syharety-a-playstation/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:41:22 +0000</pubDate>
+      <category>Геймінг</category>
+      <description>Компанія Sony розкрила секрети брутального стрес-тестування своїх пристроїв на підприємстві SGMO Kisarazu Site. Виявляється, інженери випробовують залізо найнесподіванішими методами.</description>
+    </item>
     <item>
       <title>Мікро-ШІ дня: Lorca Editor — Перевірка тексту та SEO-аналіз за 60 секунд</title>
       <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-lorca-editor-perevirka-tekstu-ta-seo-analiz-za-60-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 13:40:55 +0000</pubDate>
       <category>Техніка</category>
       <description>Легендарна медіаприставка від Nvidia, здавалося б, залишилася без наступників із 2019 року, проте новий витік вказує на розробку довгоочікуваного пристрою.</description>
-    </item>
-    <item>
-      <title>Технології, які ми втратили: Фізичний трипозиційний перемикач звуку</title>
-      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-fizychnyy-trypozytsiynyy-peremykach/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-fizychnyy-trypozytsiynyy-peremykach/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:50:27 +0000</pubDate>
-      <category>Техніка</category>
-      <description>Заходите на нараду чи до кінотеатру — сунули руку в кишеню, клацнули важіль і пальцем чітко відчули, що телефон гарантовано замовк. Жодних зайвих рухів, розблокувань екрана чи заглядання в шторку налаштувань. Інженери створили ідеальний тактильний інтерфейс, який дарував абсолютний контроль над гаджетом в будь-якій ситуації наосліп.</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41505,
+      "slug": "testy-na-mitsnist-vid-sony-chomu-ps5-kuryt-syharety-a-playstation",
+      "title": "Тести на міцність від Sony: чому PS5 «курить» сигарети, а PlayStation Portal купається в борошні?",
+      "category": "Геймінг",
+      "category_slug": "gaming",
+      "date": "2026-12-18T15:41:22Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://cdn.mos.cms.futurecdn.net/maFgwMQTUaeEQ5LabmVSsW-1920-80.jpg",
+      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
+      "summary": "Компанія Sony розкрила секрети брутального стрес-тестування своїх пристроїв на підприємстві SGMO Kisarazu Site. Виявляється, інженери випробовують залізо найнесподіванішими методами.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41457,
       "slug": "mikro-shi-dnya-lorca-editor-perevirka-tekstu-ta-seo-analiz-za-60-",
       "title": "Мікро-ШІ дня: Lorca Editor — Перевірка тексту та SEO-аналіз за 60 секунд",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
       "summary": "Забудьте про дорогі підписки на закордонні редактори. Цей інструмент безплатно виконує глибоку перевірку орфографії, шукає тавтологію, перевіряє унікальність і робить повноцінний SEO-аналіз тексту за кілька кліків прямо у браузері.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Популярний інструмент випустив масштабне оновлення OpenCode 2.6.0, у якому розробники повністю замінили важкий фреймворк Electron на нативний десктопний застосунок на базі Rust і фреймворку Rune.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/34/27/45/88/derived/a7cb3e5864db49598880405cd86f0b33.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Сьогодні українське IT-спільнота отримало результати свіжого дослідження брендів tech-роботодавців від DOU та Employer Branding Community. Головною сенсацією стало те, що американський гігант NVIDIA вирвався на перше місце, обійшовши локальних улюбленців ринку.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 38115,
-      "slug": "google-vypuskaye-apksim-zapusk-dodatkiv-android-na-mac-bez-emulya",
-      "title": "Google випускає apksim: запуск додатків Android на Mac без емулятора",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-14T10:08:10Z",
-      "date_formatted": "14 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://www.androidauthority.com/wp-content/uploads/2025/10/waydroid-apps-running-on-pc-scaled.jpg",
-      "image_caption": "Матеріали Android Authority / Офіційний реліз",
-      "summary": "Компанія Google розробляє експериментальний інструмент apksim, який дозволяє запускати додатки Android 17 напряму в окремих вікнах на Apple Silicon Mac та Linux без важких віртуальних машин.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
