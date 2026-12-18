@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:41:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:50:57 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Мікро-ШІ дня: Lorca Editor — Перевірка тексту та SEO-аналіз за 60 секунд</title>
+      <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-lorca-editor-perevirka-tekstu-ta-seo-analiz-za-60-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mikro-shi-dnya-lorca-editor-perevirka-tekstu-ta-seo-analiz-za-60-/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:50:57 +0000</pubDate>
+      <category>Штучний Інтелект</category>
+      <description>Забудьте про дорогі підписки на закордонні редактори. Цей інструмент безплатно виконує глибоку перевірку орфографії, шукає тавтологію, перевіряє унікальність і робить повноцінний SEO-аналіз тексту за кілька кліків прямо у браузері.</description>
+    </item>
     <item>
       <title>Неофіційний ПК-порт GTA VI запустили на 10-річній GeForce GTX 1060: як працює гра</title>
       <link>https://yomaxxxi.github.io/news/neofitsiynyy-pk-port-gta-vi-zapustyly-na-10-richniy-geforce-gtx-1/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 12:50:27 +0000</pubDate>
       <category>Техніка</category>
       <description>Заходите на нараду чи до кінотеатру — сунули руку в кишеню, клацнули важіль і пальцем чітко відчули, що телефон гарантовано замовк. Жодних зайвих рухів, розблокувань екрана чи заглядання в шторку налаштувань. Інженери створили ідеальний тактильний інтерфейс, який дарував абсолютний контроль над гаджетом в будь-якій ситуації наосліп.</description>
-    </item>
-    <item>
-      <title>Anthropic спрямує модель Claude на пошук ліків проти рідкісних хвороб</title>
-      <link>https://yomaxxxi.github.io/news/anthropic-spryamuye-model-claude-na-poshuk-likiv-proty-ridkisnykh/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/anthropic-spryamuye-model-claude-na-poshuk-likiv-proty-ridkisnykh/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:13:23 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Компанія береться за завдання, якими традиційним фармацевтичним гігантам займатися економічно невигідно.</description>
     </item>
   </channel>
 </rss>

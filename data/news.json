@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41457,
+      "slug": "mikro-shi-dnya-lorca-editor-perevirka-tekstu-ta-seo-analiz-za-60-",
+      "title": "Мікро-ШІ дня: Lorca Editor — Перевірка тексту та SEO-аналіз за 60 секунд",
+      "category": "Штучний Інтелект",
+      "category_slug": "ai",
+      "date": "2026-12-18T14:50:57Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://text.ru/images/social/share/text_ru.jpg",
+      "image_caption": "Матеріали Micro-AI Tools / Офіційний реліз",
+      "summary": "Забудьте про дорогі підписки на закордонні редактори. Цей інструмент безплатно виконує глибоку перевірку орфографії, шукає тавтологію, перевіряє унікальність і робить повноцінний SEO-аналіз тексту за кілька кліків прямо у браузері.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41323,
       "slug": "neofitsiynyy-pk-port-gta-vi-zapustyly-na-10-richniy-geforce-gtx-1",
       "title": "Неофіційний ПК-порт GTA VI запустили на 10-річній GeForce GTX 1060: як працює гра",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Легендарна відеокарта епохи Pascal продовжує дивувати своєю витривалістю навіть через десятиліття після релізу.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -80,7 +101,7 @@
       "summary": "Компанія Meta зробила важливий крок на ринку розмовного штучного інтелекту, надали розробникам повний доступ до своєї передової моделі мовлення Muse Realtime Voice.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1238,27 +1259,6 @@
       "breaking": false,
       "github_url": null,
       "github_repo": null
-    },
-    {
-      "id": 38082,
-      "slug": "github-perlyna-dnya-genymobilescrcpy-potuzhnyy-instrument-dlya-ke",
-      "title": "GitHub-перлина дня: Genymobile/scrcpy — потужний інструмент для керування Android-пристроями з ПК, який замінює закриті платні аналоги",
-      "category": "Open Source",
-      "category_slug": "opensource",
-      "date": "2026-12-14T09:20:01Z",
-      "date_formatted": "14 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://opengraph.githubassets.com/1/Genymobile/scrcpy",
-      "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
-      "summary": "Розробники та тестувальники часто стикаються з болем відсутності швидкого та безшовного дублювання екрана смартфона на ПК. Комерційні утиліти просять підписку або впроваджують рекламу. Scrcpy вирішує це на сто відсотків, забезпечуючи нативне виведення екрана та керування через мишу і клавіатуру без жодних додатків на телефоні.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": "https://github.com/Genymobile/scrcpy",
-      "github_repo": "Genymobile/scrcpy"
     }
   ]
 }
