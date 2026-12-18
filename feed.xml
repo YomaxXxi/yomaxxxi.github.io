@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:20:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:56:10 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Pixel 11a засвітився у магазині: потужний Tensor G6 та яскравий екран</title>
+      <link>https://yomaxxxi.github.io/news/google-pixel-11a-zasvityvsya-u-mahazyni-potuzhnyy-tensor-g6-ta-ya/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/google-pixel-11a-zasvityvsya-u-mahazyni-potuzhnyy-tensor-g6-ta-ya/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:56:10 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Австралійський ритейлер випадково розкрив усі головні характеристики майбутнього доступного флагмана від Google задовго до офіційного релізу.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: php/php-src — офіційний інтерпретатор мови PHP, що рухає більшу частину веб-додатків світу</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-phpphp-src-ofitsiynyy-interpretator-movy-php-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 08:43:49 +0000</pubDate>
       <category>Техніка</category>
       <description>Свіже оновлення програмного забезпечення принесло деяким користувачам неприємні проблеми з продуктивністю анімацій.</description>
-    </item>
-    <item>
-      <title>LocalGPT: мобільний додаток у стилі ChatGPT для ваших власних локальних LLM-моделей</title>
-      <link>https://yomaxxxi.github.io/news/localgpt-mobilnyy-dodatok-u-styli-chatgpt-dlya-vashykh-vlasnykh-l/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/localgpt-mobilnyy-dodatok-u-styli-chatgpt-dlya-vashykh-vlasnykh-l/</guid>
-      <pubDate>Wed, 16 Dec 2026 07:49:06 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Екосистема локальних мовних моделей стрімко розвивається, і користувачі все частіше шукають зручні способи взаємодії з власним «залізом» поза межами комп&#x27;ютера. Новий проєкт LocalGPT пропонує повноцінний мобільний інтерфейс, що повністю повторює знайомий досвід роботи з хмарними чатами, але працює виключно з локальними серверами на вашому ПК.</description>
     </item>
   </channel>
 </rss>

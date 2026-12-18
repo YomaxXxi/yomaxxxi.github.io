@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41174,
+      "slug": "google-pixel-11a-zasvityvsya-u-mahazyni-potuzhnyy-tensor-g6-ta-ya",
+      "title": "Google Pixel 11a засвітився у магазині: потужний Tensor G6 та яскравий екран",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-18T09:56:10Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Google-Pixel-11a-render-4.jpg",
+      "image_caption": "Матеріали Android Authority / Офіційний реліз",
+      "summary": "Австралійський ритейлер випадково розкрив усі головні характеристики майбутнього доступного флагмана від Google задовго до офіційного релізу.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41165,
       "slug": "github-perlyna-dnya-phpphp-src-ofitsiynyy-interpretator-movy-php-",
       "title": "GitHub-перлина дня: php/php-src — офіційний інтерпретатор мови PHP, що рухає більшу частину веб-додатків світу",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "PHP залишається фундаментом сучасного вебпрограмування, живлячи все — від невеликих блогів на WordPress до величезних платформ типу Wikipedia. Цей репозиторій містить вихідний код та інтерпретатор мови, дозволяючи зазирнути під капот виконання скриптів.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/php/php-src",
       "github_repo": "php/php-src"
@@ -59,7 +80,7 @@
       "summary": "Компанія Samsung готує до випуску новий захищений пристрій, створений спеціально для роботи на складах, у магазинах і на доставці.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-21-pro-privacy-display-rumor/-952x498w6/gsmarena_000.jpg",
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Інсайдерські дані вказують на те, що майбутні смартфони отримають спеціальну захисну технологію дисплея.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37788,
-      "slug": "tesla-cybercab-proty-kota-pasazhyr-stav-zaruchnykom-pid-chas-zapu",
-      "title": "Tesla Cybercab проти кота: пасажир став заручником під час запуску в Маямі",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-13T16:52:51Z",
-      "date_formatted": "13 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://cdn.mos.cms.futurecdn.net/TPCEbrppPQ8xUSEKy9Y9g5-1920-80.jpg",
-      "image_caption": "Матеріали Tom's Hardware / Офіційний реліз",
-      "summary": "Запуск сервісу безпілотних таксі Tesla Cybercab у Маямі 10 грудня 2026 року ознаменувався курйозним інцидентом. Пасажир роботаксі застряг посеред дороги через звичайного кота.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
