@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:07:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:50:28 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Технології, які ми втратили: Механічна подвійна діафрагма</title>
+      <link>https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-mekhanichna-podviyna-diafrahma/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/tekhnolohiyi-yaki-my-vtratyly-mekhanichna-podviyna-diafrahma/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:50:28 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Пам&#x27;ятаєте час, коли смартфони вміли змінювати геометрію оптики прямо на ваших очах? У 2018 році Samsung Galaxy S9 отримав унікальну фічу — фізичну подвійну діафрагму f/1.5-f/2.4. Це було справжнє диво механіки в мініатюрному корпусі.</description>
+    </item>
     <item>
       <title>OpenCode переходить на Rust: реліз версії 2.6.0 та відмова від Electron</title>
       <link>https://yomaxxxi.github.io/news/opencode-perekhodyt-na-rust-reliz-versiyi-260-ta-vidmova-vid-elec/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 11:04:18 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Експерименти показали, що сучасні штучні інтелекти здатні зчитувати пін-коди смартфонів через звичайну веб-камеру ноутбука, аналізуючи рухи рук.</description>
-    </item>
-    <item>
-      <title>GitHub представила Noodles: спільний простір для розробників та ШІ-агентів</title>
-      <link>https://yomaxxxi.github.io/news/github-predstavyla-noodles-spilnyy-prostir-dlya-rozrobnykiv-ta-sh/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-predstavyla-noodles-spilnyy-prostir-dlya-rozrobnykiv-ta-sh/</guid>
-      <pubDate>Wed, 16 Dec 2026 09:57:27 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Компанія GitHub викотила новий браузерний інструмент GitHub Noodles, який об&#x27;єднує планування проєктів, створення прототипів та фіксацію технічних рішень безпосередньо поруч із кодом.</description>
     </item>
   </channel>
 </rss>

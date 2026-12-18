@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41325,
+      "slug": "tekhnolohiyi-yaki-my-vtratyly-mekhanichna-podviyna-diafrahma",
+      "title": "Технології, які ми втратили: Механічна подвійна діафрагма",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-18T12:50:28Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": null,
+      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
+      "summary": "Пам'ятаєте час, коли смартфони вміли змінювати геометрію оптики прямо на ваших очах? У 2018 році Samsung Galaxy S9 отримав унікальну фічу — фізичну подвійну діафрагму f/1.5-f/2.4. Це було справжнє диво механіки в мініатюрному корпусі.",
+      "reading_time": "2 хв",
+      "featured": false,
+      "breaking": false,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41283,
       "slug": "opencode-perekhodyt-na-rust-reliz-versiyi-260-ta-vidmova-vid-elec",
       "title": "OpenCode переходить на Rust: реліз версії 2.6.0 та відмова від Electron",
@@ -1233,27 +1254,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
       "image_caption": "Матеріали The Verge / Офіційний реліз",
       "summary": "Користувачі консолей Microsoft зіткнулися з масовими блокуваннями через ігрові ачівки у грі Grand Theft Auto VI, але компанія вже вирішила проблему та знімає обмеження.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 38025,
-      "slug": "marketpleysy-intehruyut-perevirku-prodavtsiv-cherez-diyu-shcho-va",
-      "title": "Маркетплейси інтегрують перевірку продавців через «Дію»: що важливо знати",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-14T07:57:31Z",
-      "date_formatted": "14 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://dev.ua/storage/images/94/47/68/27/derived/2b522cca1dc8af6f638049acd3e7edcc.webp",
-      "image_caption": "Матеріали dev.ua / Офіційний реліз",
-      "summary": "Українські цифрові платформи готуються до масштабних змін у роботі з продавцями завдяки інтеграції державних сервісів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
