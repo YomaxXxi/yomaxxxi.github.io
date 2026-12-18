@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:05:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:29:52 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>iPhone Duo завоював звання «Смартфон року» за версією MKBHD</title>
+      <link>https://yomaxxxi.github.io/news/iphone-duo-zavoyuvav-zvannya-smartfon-roku-za-versiyeyu-mkbhd/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/iphone-duo-zavoyuvav-zvannya-smartfon-roku-za-versiyeyu-mkbhd/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:29:52 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Популярний техноблогер Маркес Браунлі (MKBHD) випустив традиційне щорічне відео зі своїми Smartphone Awards, де головну нагороду несподівано забрав гнучкий iPhone Duo.</description>
+    </item>
     <item>
       <title>GTA 6 стала найбільшим ігровим запуском в історії США</title>
       <link>https://yomaxxxi.github.io/news/gta-6-stala-naybilshym-ihrovym-zapuskom-v-istoriyi-ssha/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 15:50:01 +0000</pubDate>
       <category>Open Source</category>
       <description>Проєкт закриває біль розробників та ентузіастів, які шукають єдиний уніфікований інтерфейс для роботи з різними типами медіаконтенту без зайвої реклами та трекерів. Це потужна альтернатива закритим платним веб-платформам і зграям небезпечних мобільних додатків.</description>
-    </item>
-    <item>
-      <title>ChatGPT проти Dark Souls: українець навчив нейромережу грати у хардкорну RPG</title>
-      <link>https://yomaxxxi.github.io/news/chatgpt-proty-dark-souls-ukrayinets-navchyv-neyromerezhu-hraty-u-/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/chatgpt-proty-dark-souls-ukrayinets-navchyv-neyromerezhu-hraty-u-/</guid>
-      <pubDate>Tue, 15 Dec 2026 15:01:56 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Автор українського Telegram-каналу «Ооо нейромережеве» провів незвичний експеримент, змусивши мовну модель ChatGPT грати у хардкорну екшн-RPG Dark Souls: Prepare to Die Edition за допомогою віртуальної клавіатури.</description>
     </item>
   </channel>
 </rss>

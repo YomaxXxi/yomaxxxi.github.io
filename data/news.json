@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41013,
+      "slug": "iphone-duo-zavoyuvav-zvannya-smartfon-roku-za-versiyeyu-mkbhd",
+      "title": "iPhone Duo завоював звання «Смартфон року» за версією MKBHD",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-18T06:29:52Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mkbhd-duo.jpg?quality=82&strip=all&resize=1200,628",
+      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
+      "summary": "Популярний техноблогер Маркес Браунлі (MKBHD) випустив традиційне щорічне відео зі своїми Smartphone Awards, де головну нагороду несподівано забрав гнучкий iPhone Duo.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 40775,
       "slug": "gta-6-stala-naybilshym-ihrovym-zapuskom-v-istoriyi-ssha",
       "title": "GTA 6 стала найбільшим ігровим запуском в історії США",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали Mezha.ua / Офіційний реліз",
       "summary": "Довгоочікуваний блокбастер від Rockstar Games встановив історичний рекорд, перевершивши всі попередні релізи на ринку США та очоливши чарти продажів на PlayStation 5 і Xbox Series X|S.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Apple випустила оновлення iOS 27.3, яке принесло потужне покращення для застосунку Apple Photos та можливостей штучного інтелекту Siri.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://www.engadget.com/img/gallery/how-the-iphone-user-experience-has-changed-from-2007-to-today/l-intro-1796331326.jpg",
       "image_caption": "Матеріали Engadget / Офіційний реліз",
       "summary": "Майже нічого у користуванні сучасним смартфоном від Apple не працює так, як це було на початку шляху.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 37678,
-      "slug": "xiaomi-18-proty-xiaomi-18-pro-shcho-obraty-z-novynok",
-      "title": "Xiaomi 18 проти Xiaomi 18 Pro: що обрати з новинок?",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-13T10:22:31Z",
-      "date_formatted": "13 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/-952x498w6/gsmarena_000.jpg",
-      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
-      "summary": "Компанія представила базову модель серії, яка зовні та внутрішньо дуже нагадує старшу версію, проте має кілька ключових відмінностей у дисплеї та ціні.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
