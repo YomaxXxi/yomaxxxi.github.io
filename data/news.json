@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41283,
+      "slug": "opencode-perekhodyt-na-rust-reliz-versiyi-260-ta-vidmova-vid-elec",
+      "title": "OpenCode переходить на Rust: реліз версії 2.6.0 та відмова від Electron",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-18T12:07:20Z",
+      "date_formatted": "18 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://dev.ua/storage/images/29/72/43/27/derived/88ebfd64115c7ab9e39b42c6fa5d66ba.webp",
+      "image_caption": "Матеріали dev.ua / Офіційний реліз",
+      "summary": "Популярний інструмент випустив масштабне оновлення OpenCode 2.6.0, у якому розробники повністю замінили важкий фреймворк Electron на нативний десктопний застосунок на базі Rust і фреймворку Rune.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41219,
       "slug": "meta-vidkryla-dostup-rozrobnykam-do-holosovoyi-modeli-muse-realti",
       "title": "Meta відкрила доступ розробникам до голосової моделі Muse Realtime Voice: вона дешевша за Gemini Live від Google",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Компанія Meta зробила важливий крок на ринку розмовного штучного інтелекту, надали розробникам повний доступ до своєї передової моделі мовлення Muse Realtime Voice.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "PHP залишається фундаментом сучасного вебпрограмування, живлячи все — від невеликих блогів на WordPress до величезних платформ типу Wikipedia. Цей репозиторій містить вихідний код та інтерпретатор мови, дозволяючи зазирнути під капот виконання скриптів.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": "https://github.com/php/php-src",
       "github_repo": "php/php-src"
     },
@@ -1233,27 +1254,6 @@
       "image": "https://dev.ua/storage/images/94/47/68/27/derived/2b522cca1dc8af6f638049acd3e7edcc.webp",
       "image_caption": "Матеріали dev.ua / Офіційний реліз",
       "summary": "Українські цифрові платформи готуються до масштабних змін у роботі з продавцями завдяки інтеграції державних сервісів.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 38026,
-      "slug": "forward-tree-rozshyrennya-shcho-ryatuye-istoriyu-vkladok",
-      "title": "Forward Tree — розширення, що рятує історію вкладок",
-      "category": "Штучний Інтелект",
-      "category_slug": "ai",
-      "date": "2026-12-14T07:34:19Z",
-      "date_formatted": "14 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://1vcian.me/ForwardTree/img/icon.png",
-      "image_caption": "Матеріали Hacker News (Show HN Tools) / Офіційний реліз",
-      "summary": "Класична кнопка «Вперед» у браузерах часто стає марною, коли ви робите кілька кроків назад і відкриваєте нові посилання. Стандартний алгоритм стирає альтернативні гілки пошуку, змушуючи втрачати важливі результати. Новий проєкт Forward Tree вирішує цю проблему раз і назавжди, фіксуючи кожну відкриту сторінку у вигляді зручного дерева переходів.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

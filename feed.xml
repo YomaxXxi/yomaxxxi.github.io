@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:58:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:07:20 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenCode переходить на Rust: реліз версії 2.6.0 та відмова від Electron</title>
+      <link>https://yomaxxxi.github.io/news/opencode-perekhodyt-na-rust-reliz-versiyi-260-ta-vidmova-vid-elec/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/opencode-perekhodyt-na-rust-reliz-versiyi-260-ta-vidmova-vid-elec/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:07:20 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Популярний інструмент випустив масштабне оновлення OpenCode 2.6.0, у якому розробники повністю замінили важкий фреймворк Electron на нативний десктопний застосунок на базі Rust і фреймворку Rune.</description>
+    </item>
     <item>
       <title>Meta відкрила доступ розробникам до голосової моделі Muse Realtime Voice: вона дешевша за Gemini Live від Google</title>
       <link>https://yomaxxxi.github.io/news/meta-vidkryla-dostup-rozrobnykam-do-holosovoyi-modeli-muse-realti/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 09:57:27 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Компанія GitHub викотила новий браузерний інструмент GitHub Noodles, який об&#x27;єднує планування проєктів, створення прототипів та фіксацію технічних рішень безпосередньо поруч із кодом.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: shanraisshan/claude-code-best-practice — вичерпний збірник паттернів від vibe coding до agentic engineering</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-shanraisshanclaude-code-best-practice-vycherp/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-shanraisshanclaude-code-best-practice-vycherp/</guid>
-      <pubDate>Wed, 16 Dec 2026 09:20:01 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Сучасні AI-агенти пишуть код швидко, але часто хаотично, перетворюючи розробку на «vibe coding». Цей репозиторій закриває біль інженерів, які прагнуть контролювати поведінку Claude Code та будувати надійні агенти.</description>
     </item>
   </channel>
 </rss>
