@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:29:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:34:13 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CodeSculpt: новий 3D-моделер для AI-агентів замість важкого Blender</title>
+      <link>https://yomaxxxi.github.io/news/codesculpt-novyy-3d-modeler-dlya-ai-ahentiv-zamist-vazhkoho-blend/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/codesculpt-novyy-3d-modeler-dlya-ai-ahentiv-zamist-vazhkoho-blend/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:34:13 +0000</pubDate>
+      <category>Open Source</category>
+      <description>Екосистема інструментів для автономних LLM-агентів стрімко еволюціонує: розробники представили CodeSculpt — спеціалізований бінарник розміром усього 4.6 МБ, створений як альтернатива громіздким САПР та Blender. Проєкт є форком Sculta та пропонує розширений набор інструментів для проєктування, генерації рендерів та підготовки моделей до 3D-друку без використання графічного інтерфейсу.</description>
+    </item>
     <item>
       <title>iPhone Duo завоював звання «Смартфон року» за версією MKBHD</title>
       <link>https://yomaxxxi.github.io/news/iphone-duo-zavoyuvav-zvannya-smartfon-roku-za-versiyeyu-mkbhd/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 17:02:29 +0000</pubDate>
       <category>Техніка</category>
       <description>Випущено свіже оновлення iOS 27.3, яке принесло одразу дві суттєві зміни для екосистеми розумного дому, роблячи керування пристроями значно гнучкішим.</description>
-    </item>
-    <item>
-      <title>GitHub-перлина дня: twobirdsfly/Hentai-Park — кросплатформний мультимедійний клієнт для агрегації контенту з розширеними можливостями пошуку та захисту приватності</title>
-      <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-twobirdsflyhentai-park-krosplatformnyy-multym/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/github-perlyna-dnya-twobirdsflyhentai-park-krosplatformnyy-multym/</guid>
-      <pubDate>Tue, 15 Dec 2026 15:50:01 +0000</pubDate>
-      <category>Open Source</category>
-      <description>Проєкт закриває біль розробників та ентузіастів, які шукають єдиний уніфікований інтерфейс для роботи з різними типами медіаконтенту без зайвої реклами та трекерів. Це потужна альтернатива закритим платним веб-платформам і зграям небезпечних мобільних додатків.</description>
     </item>
   </channel>
 </rss>
