@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:25:47 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Redmi Note 18 Pro Max: офіційно підтверджено батарею на 10 080 мА·год</title>
+      <link>https://yomaxxxi.github.io/news/redmi-note-18-pro-max-ofitsiyno-pidtverdzheno-batareyu-na-10-080-/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/redmi-note-18-pro-max-ofitsiyno-pidtverdzheno-batareyu-na-10-080-/</guid>
+      <pubDate>Sat, 19 Dec 2026 04:25:47 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Бренд Redmi готується до анонсу нової серії смартфонів і розкриває ключові характеристики топової моделі.</description>
+    </item>
     <item>
       <title>GitHub-перлина дня: fastrepl/anarlog — потужний open-source блокнот для приватних зустрічей на базі ШІ без ботів у мітах</title>
       <link>https://yomaxxxi.github.io/news/github-perlyna-dnya-fastreplanarlog-potuzhnyy-open-source-bloknot/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 14:51:42 +0000</pubDate>
       <category>Штучний Інтелект</category>
       <description>Створення якісної графіки та векторів тепер не вимагає складного софту.</description>
-    </item>
-    <item>
-      <title>ViewSonic VX2726: ігровий монітор із частотою 240 Гц за ціною миші</title>
-      <link>https://yomaxxxi.github.io/news/viewsonic-vx2726-ihrovyy-monitor-iz-chastotoyu-240-hts-za-tsinoyu/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/viewsonic-vx2726-ihrovyy-monitor-iz-chastotoyu-240-hts-za-tsinoyu/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:44:58 +0000</pubDate>
-      <category>Геймінг</category>
-      <description>Новий бюджетний монітор від ViewSonic доводить, що висока продуктивність у геймінгу більше не вимагає величезних витрат.</description>
     </item>
   </channel>
 </rss>

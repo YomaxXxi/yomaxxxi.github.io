@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41757,
+      "slug": "redmi-note-18-pro-max-ofitsiyno-pidtverdzheno-batareyu-na-10-080-",
+      "title": "Redmi Note 18 Pro Max: офіційно підтверджено батарею на 10 080 мА·год",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-19T04:25:47Z",
+      "date_formatted": "19 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-note-18-pro-max-battery/-952x498w6/gsmarena_000.jpg",
+      "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
+      "summary": "Бренд Redmi готується до анонсу нової серії смартфонів і розкриває ключові характеристики топової моделі.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41525,
       "slug": "github-perlyna-dnya-fastreplanarlog-potuzhnyy-open-source-bloknot",
       "title": "GitHub-перлина дня: fastrepl/anarlog — потужний open-source блокнот для приватних зустрічей на базі ШІ без ботів у мітах",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GitHub Trending / Офіційний реліз",
       "summary": "Роздратовані тим, що сторонні AI-боти постійно вриваються в Zoom, Meet чи Teams записувати розмови? Anarlog вирішує це радикально: він слухає аудіо на рівні вашої ОС, транскрибує все локально та повністю замінює дорогі платні SaaS-сервіси на кшталт Granola. Жодних чужих ботів на дзвінках — повна конфіденційність.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": "https://github.com/fastrepl/anarlog",
       "github_repo": "fastrepl/anarlog"
@@ -59,7 +80,7 @@
       "summary": "Забудьте про дорогі підписки на закордонні редактори. Цей інструмент безплатно виконує глибоку перевірку орфографії, шукає тавтологію, перевіряє унікальність і робить повноцінний SEO-аналіз тексту за кілька кліків прямо у браузері.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": null,
       "image_caption": "Матеріали Retro Tech / Офіційний реліз",
       "summary": "Ця інженерна фіча у легендарних бізнес-ноутбукахThinkPad дарувала справжню свободу без розетки. Система поєднувала вбудований та другий знімний акумулятор, що забезпечувало до 20 годин автономності.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 38203,
-      "slug": "apple-hotuye-try-novi-macbook-pro-na-2027-rik-shcho-vidomo-pro-ma",
-      "title": "Apple готує три нові MacBook Pro на 2027 рік: що відомо про майбутній реліз",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-14T12:26:14Z",
-      "date_formatted": "14 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-hero-angle-2.jpg?quality=82&strip=all&resize=1200,628",
-      "image_caption": "Матеріали 9to5Mac (Apple) / Офіційний реліз",
-      "summary": "Інсайдерські звіти розкривають агресивні плани компанії на наступний рік, які принесуть суттєві зміни у лінійку професійних ноутбуків.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,
