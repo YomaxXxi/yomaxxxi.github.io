@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": 41744,
+      "slug": "meta-pochynaye-vykorystovuvaty-rozmovy-z-muse-dlya-personalizatsi",
+      "title": "Meta починає використовувати розмови з Muse для персоналізації реклами",
+      "category": "Техніка",
+      "category_slug": "tech",
+      "date": "2026-12-19T06:04:25Z",
+      "date_formatted": "19 грудня 2026",
+      "author": {
+        "name": "Михайло Поливаний",
+        "role": "Головний редактор"
+      },
+      "image": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg",
+      "image_caption": "Матеріали Engadget / Офіційний реліз",
+      "summary": "Компанія запускає новий інструмент зв'язку Interests, який передаватиме зведення ваших діалогів між додатками екосистеми.",
+      "reading_time": "2 хв",
+      "featured": true,
+      "breaking": true,
+      "github_url": null,
+      "github_repo": null
+    },
+    {
       "id": 41757,
       "slug": "redmi-note-18-pro-max-ofitsiyno-pidtverdzheno-batareyu-na-10-080-",
       "title": "Redmi Note 18 Pro Max: офіційно підтверджено батарею на 10 080 мА·год",
@@ -16,7 +37,7 @@
       "image_caption": "Матеріали GSM Arena (Смартфони) / Офіційний реліз",
       "summary": "Бренд Redmi готується до анонсу нової серії смартфонів і розкриває ключові характеристики топової моделі.",
       "reading_time": "2 хв",
-      "featured": true,
+      "featured": false,
       "breaking": true,
       "github_url": null,
       "github_repo": null
@@ -59,7 +80,7 @@
       "summary": "Компанія Sony розкрила секрети брутального стрес-тестування своїх пристроїв на підприємстві SGMO Kisarazu Site. Виявляється, інженери випробовують залізо найнесподіванішими методами.",
       "reading_time": "2 хв",
       "featured": false,
-      "breaking": true,
+      "breaking": false,
       "github_url": null,
       "github_repo": null
     },
@@ -1233,27 +1254,6 @@
       "image": "https://cdn4.telesco.pe/file/agQpLb-UFkSbegmP7HxRLj3aFhFxW0kwHRY5y4sp9Hu94R_3oO1BO_spfifO5iphqO7ZC_Kk_-X5MFelE6enj64BwpqgCFz_0RhJf0B2dmHmzRJGBrfMDu--ypruicndcia4on1qpiIiz0PH7nKz_9b3w_E7IGDzrsYL9RhM3EJbrCdtAisG5-iTKSVv9S6prKlv5jZBtMNrlycnETL0LCotig7Ey8Jd1Sxv-XPkVMkuV2yZp_1O5c4Bq6rBfeuK52-MkWfflORCBN_Jor2d9tDTsp7i_v1RgDNgEY-4R_yKd7EoOvGockuv4yOONJ6qgp92vrPe_WJ7l_G51S-FQQ.jpg",
       "image_caption": "Матеріали ITC.ua (TG) (Telegram) / Офіційний реліз",
       "summary": "Обіцяна ініціатива з 15 грудня зіткнулася з фінансовими та організаційними перешкодами в КМДА.",
-      "reading_time": "2 хв",
-      "featured": false,
-      "breaking": false,
-      "github_url": null,
-      "github_repo": null
-    },
-    {
-      "id": 38252,
-      "slug": "tekhnolohiyi-yaki-my-vtratyly-podviyni-batareyi-power-bridge",
-      "title": "Технології, які ми втратили: Подвійні батареї Power Bridge",
-      "category": "Техніка",
-      "category_slug": "tech",
-      "date": "2026-12-14T12:50:28Z",
-      "date_formatted": "14 грудня 2026",
-      "author": {
-        "name": "Михайло Поливаний",
-        "role": "Головний редактор"
-      },
-      "image": null,
-      "image_caption": "Матеріали Retro Tech / Офіційний реліз",
-      "summary": "Ця інженерна фіча у легендарних бізнес-ноутбукахThinkPad дарувала справжню свободу без розетки. Система поєднувала вбудований та другий знімний акумулятор, що забезпечувало до 20 годин автономності.",
       "reading_time": "2 хв",
       "featured": false,
       "breaking": false,

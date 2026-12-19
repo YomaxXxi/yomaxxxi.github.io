@@ -5,8 +5,16 @@
     <link>https://yomaxxxi.github.io/</link>
     <description>Новини AI, технологій та геймінгу українською</description>
     <language>uk</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:25:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:04:25 +0000</lastBuildDate>
     <atom:link href="https://yomaxxxi.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta починає використовувати розмови з Muse для персоналізації реклами</title>
+      <link>https://yomaxxxi.github.io/news/meta-pochynaye-vykorystovuvaty-rozmovy-z-muse-dlya-personalizatsi/</link>
+      <guid isPermaLink="true">https://yomaxxxi.github.io/news/meta-pochynaye-vykorystovuvaty-rozmovy-z-muse-dlya-personalizatsi/</guid>
+      <pubDate>Sat, 19 Dec 2026 06:04:25 +0000</pubDate>
+      <category>Техніка</category>
+      <description>Компанія запускає новий інструмент зв&#x27;язку Interests, який передаватиме зведення ваших діалогів між додатками екосистеми.</description>
+    </item>
     <item>
       <title>Redmi Note 18 Pro Max: офіційно підтверджено батарею на 10 080 мА·год</title>
       <link>https://yomaxxxi.github.io/news/redmi-note-18-pro-max-ofitsiyno-pidtverdzheno-batareyu-na-10-080-/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 15:50:01 +0000</pubDate>
       <category>Open Source</category>
       <description>Розробники на Go часто стикаються з дилемою: стандартний net/http простий, але потребує багато бойлерплейту для створення повноцінного API, а важкі фреймворки роздувають бізнес-логіку. Fiber закриває цей біль, пропонуючи знайомий синтаксис Express із Node.js, але на надпотужному рушії Fasthttp.</description>
-    </item>
-    <item>
-      <title>Мікро-ШІ дня: Recraft.ai — створює вектори та ілюстрації без обмежень</title>
-      <link>https://yomaxxxi.github.io/news/mikro-shi-dnya-recraftai-stvoryuye-vektory-ta-ilyustratsiyi-bez-o/</link>
-      <guid isPermaLink="true">https://yomaxxxi.github.io/news/mikro-shi-dnya-recraftai-stvoryuye-vektory-ta-ilyustratsiyi-bez-o/</guid>
-      <pubDate>Wed, 16 Dec 2026 14:51:42 +0000</pubDate>
-      <category>Штучний Інтелект</category>
-      <description>Створення якісної графіки та векторів тепер не вимагає складного софту.</description>
     </item>
   </channel>
 </rss>
